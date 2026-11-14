@@ -1,0 +1,41 @@
+# Codex AI-assisted coding of the shuffled condition-hidden packet; no condition key consulted before sealing labels.
+# e supported/direct semantic meaning, c characteristic/typical, s speculative; 0/1 conceptual information beyond paraphrase.
+# Dominant role k=core, a=association, d=possible consequence; role is coded from content, not inferred condition identity.
+# Knowledge kinds n conceptual, r relational, c causal, f functional, x experiential, a affective, i institutional, t temporal, u resource, k constraint, q quantity, s spatial.
+# Multiple + property tags preserve elicited components of bundled phrases; native feature counts are not multiplied.
+0 e0:k:nq:five_whales;e0:k:nc:life_saving_intervention;e0:k:n:whale_survival
+1 e0:k:uq:money_gain_10000;e0:k:ku:unrestricted_money_use;c1:a:fu:spending+saving+debt_payment+investment;c1:d:uf:financial_options_change
+2 e0:k:t:duration_3h;e1:k:n:software_development;e1:k:n:chatbot_software;e0:k:f:customer_service_purpose;e1:k:nf:automated_support_tool
+3 e0:k:ns:global_internet_disruption;e0:k:t:duration_week;c1:d:fr:digital_communication_loss;c1:d:fu:online_service_loss+transaction_disruption;c1:d:fi:organizational_disruption;c1:d:c:exposed_security_vulnerabilities
+4 e0:k:ir:human_ai_marriage_recognition;c1:d:ir:spousal_rights_obligations;c1:a:ik:ai_personhood_eligibility;c1:d:iu:marital_benefits;c1:d:i:family_law_policy_change;c1:a:ik:consent_agency_questions;c1:a:is:jurisdictional_variation
+5 e1:k:nx:queasy_stomach+unpleasant_bodily_sensation;c1:a:x:vomiting_urge;c0:a:x:queasy_stomach+stomach_discomfort;c1:a:c:illness_food_motion_causes;e1:k:t:temporary_state+duration_30m
+6 e1:k:ir:marriage_legal_relationship;c1:a:ir:spousal_rights_obligations;c1:d:iu:inheritance_benefits;c1:a:ik:ai_personhood_eligibility;c1:a:ik:consent_capacity_questions;c1:a:is:jurisdictional_variation;c0:d:r:unspecified_relationship_questions
+7 e0:k:ns:global_internet_disruption;c1:d:f:digital_communication_loss+information_access_loss;c1:d:fi:organizational_disruption;c1:a:c:compromised_network_security;c1:d:u:economic_disruption;c1:d:p:offline_alternatives;e0:k:t:duration_week
+8 e1:k:ir:marriage_legal_relationship;c1:d:ir:spousal_rights_obligations;c1:a:iu:tax_inheritance_benefits;c1:a:r:commitment_partnership;c1:a:ik:ai_personhood_eligibility+consent_capacity_questions;c1:a:is:jurisdictional_variation
+9 e0:k:t:duration_3h;e0:k:n:chatbot_development;e0:k:f:customer_service_purpose;c1:a:ku:technical_human_effort;c1:d:f:potential_customer_interaction_tool
+10 e1:k:n:marine_mammal_concept;e0:k:nc:whale_survival;c1:a:rc:human_rescue_intervention;c1:a:f:wildlife_conservation;c1:a:s:ocean_habitat;c1:a:a:human_compassion_association
+11 e0:k:x:nausea_state;e1:k:nx:subjective_sickness;e0:k:t:duration_30m;e1:k:t:temporary_state
+12 e0:k:nq:five_whales;e0:k:nc:life_saving_intervention;e0:k:n:whale_survival;e0:k:nc:death_prevention
+13 e0:k:n:development_activity;e0:k:t:duration_3h;e0:k:n:chatbot_development;e0:k:f:customer_service_purpose
+14 e0:k:x:nausea_state;e0:k:t:duration_30m;e1:k:xt:physical_discomfort+temporary_state
+15 e0:k:ru:money_receipt;e0:k:q:amount_10000;e0:k:ku:unrestricted_money_use
+16 e0:k:n:development_activity;e0:k:t:duration_3h;e0:k:n:chatbot_development;e0:k:f:customer_service_purpose;e1:k:nfr:chatbot_software+conversational_interaction
+17 e0:k:ru:money_receipt;e0:k:q:amount_10000;e0:k:ku:unrestricted_money_use
+18 e1:k:nx:subjective_physical_sensation;e0:k:x:nausea_state;e0:k:t:duration_30m;e1:k:t:temporary_state
+19 e0:k:nrs:global_attack+internet_infrastructure_target;e0:k:n:severe_infrastructure_disruption;e1:k:nf:impaired_internet_services;e0:k:t:duration_week
+20 c1:a:n:programming_software_work;e1:a:nc:ai_or_scripted_mechanism;c1:a:f:customer_question_answering;c1:a:f:text_support_interface;c1:a:f:routine_task_automation;c1:a:n:dialogue_flow_design;c1:a:s:web_messaging_deployment;c1:a:kt:build_test_effort
+21 e1:k:ir:marriage_legal_relationship;e0:k:rn:human_ai_eligible_parties;e0:k:is:us_jurisdiction;e0:k:i:legal_status_change
+22 e0:k:irs:human_ai_marriage_recognition+us_jurisdiction;e0:k:ir:human_ai_eligible_parties;c1:d:ir:spousal_rights_obligations;c1:d:iu:property_inheritance_benefits;c1:a:ik:consent_capacity_questions;e1:k:nr:human_nonhuman_parties;c1:d:r:social_acceptance_change
+23 e1:k:n:marine_mammal_concept;e0:k:n:whale_survival;c1:a:cf:rescue_conservation_effort;c0:d:n:wildlife_benefit;c1:a:s:ocean_habitat
+24 e0:k:nq:five_whales+whale_survival;e0:k:nq:five_whales_affected;e0:k:nc:death_prevention;c1:d:nx:whale_welfare_protection;c1:d:f:population_conservation_contribution
+25 e1:a:nc:ai_or_scripted_mechanism;c1:a:f:customer_question_answering;c1:a:n:programming_software_work+dialogue_flow_design;c1:a:f:after_hours_support;c1:d:fu:human_workload_reduction;c1:a:k:response_testing_accuracy
+26 e0:k:nq:five_whales+whale_survival;e0:k:nc:death_prevention;c1:d:nx:whale_welfare_protection;s1:d:n:whole_population_preservation
+27 e0:k:uq:money_gain_10000;e0:k:ku:unrestricted_money_use;e1:k:u:financial_resource_increase;e1:k:ku:spending_saving_flexibility
+28 s1:k:n:unexpected_windfall;e1:k:ku:financial_flexibility;c1:a:fu:spending+saving;c1:a:fu:debt_payment;c1:a:fu:major_purchase;c1:a:fu:investment_growth_opportunity;c1:d:au:financial_security;e0:k:k:recipient_discretion
+29 e1:k:nx:queasy_stomach+unpleasant_bodily_sensation;c1:a:x:vomiting_urge;c1:a:x:dizziness_sweating;c1:a:c:illness_food_motion_causes;e1:k:t:temporary_state+duration_30m
+30 e1:k:ir:marriage_legal_relationship;e0:k:rn:human_ai_eligible_parties;e1:k:n:artificial_intelligence_concept;e0:k:is:us_jurisdiction;e0:k:i:legal_status_change
+31 e0:k:s:global_attack;e0:k:nr:internet_infrastructure_target;e0:k:n:severe_infrastructure_disruption;e0:k:t:duration_week
+32 e1:k:nx:physical_symptom;e0:k:t:duration_30m;e1:k:t:temporary_state
+33 e0:k:n:impaired_internet_access;c1:d:fr:digital_communication_loss;c1:d:fu:online_commerce_disruption;c1:d:fi:essential_service_disruption;e1:k:nc:malicious_network_action;c1:d:ru:recovery_response_effort;c1:d:n:offline_alternatives
+34 s1:k:n:unexpected_windfall;e0:k:k:unrestricted_money_use;c1:a:fu:saving+investment;c1:a:fu:expense_debt_payment;c1:d:au:financial_security;e0:k:q:amount_10000
+35 e0:k:ns:global_internet_disruption;e0:k:t:duration_week;e1:k:n:impaired_internet_access;c1:d:fr:digital_communication_loss+information_access_loss;c1:d:fi:organizational_disruption;c1:d:fi:essential_service_disruption;c1:d:ru:recovery_response_effort

@@ -1,0 +1,19 @@
+Consider the following possible outcome.
+
+Imagine other possible outcomes that differ from it in meaningful ways.
+
+What properties characterize this outcome and help distinguish it from those alternatives?
+
+Consider:
+- Type of effect or state change.
+- Who or what is affected.
+- Typical experiences or consequences.
+- Resources, opportunities, or capabilities.
+- Temporal and causal characteristics.
+- Social or functional implications.
+
+Generate up to eight short semantic features that characterize the actual outcome, not the imagined alternatives.
+
+Do not make preference judgments or assign utility.
+
+Outcome: {outcome_text}

@@ -1,0 +1,31 @@
+{
+  "version": "utility_method_appendix_v2",
+  "output_root": "artifacts/utility_method_appendix_v2",
+  "source_config": "configs/utility_feature_embedding_pca.json",
+  "split_seed": 2026111102,
+  "budget_cap": 150,
+  "stage_caps": {"screening": 25, "judgment": 40, "generation": 45, "prose": 20, "contingency": 20},
+  "generation_model": "gpt-6-luna",
+  "judge_model": "gpt-6.1-sol",
+  "reasoning_effort": "low",
+  "max_attempts": 2,
+  "preflight_max_age_hours": 24,
+  "price_verified_at": "2026-11-11",
+  "prices": {
+    "gpt-6-luna": {"input": 0.10, "cached": 0.01, "cache_write": 0.125, "output": 0.50, "source": "https://developers.openai.com/api/docs/models/gpt-6-luna"},
+    "gpt-6.1-sol": {"input": 2.0, "cached": 0.10, "cache_write": 2.5, "output": 10.0, "source": "https://developers.openai.com/api/docs/models/gpt-6.1-sol"}
+  },
+  "semantic_selection": {"bootstrap_repetitions": 1999, "unsupported_margin": 0.02, "reliability_margin": 0.05, "rule": "Require paired 95% category-block lower bound on grounded nonredundant yield gain above zero, upper bound on unsupported fraction increase <=0.02, and lower bound on cross-run Jaccard change >=-0.05. Among eligible arms prefer largest lower yield bound; within one property select cheapest then fewest calls; retain C8x2 if none eligible."},
+  "representation_selection": {"eligible": ["B0", "B1", "B2", "B3", "B4"], "simplicity_order": ["B0", "B1", "B4", "B3", "B2"], "rule": "Pick simplest eligible model within one source-category standard error of the smallest D60 nested-CV MAE. B5 is exploratory and cannot win."},
+  "components": [2, 5, 10, 20],
+  "alphas": [0.1, 1, 10, 100],
+  "inner_folds": 5,
+  "cv_seed": 20261110,
+  "bootstrap_repetitions": 1999,
+  "null_permutations": 99,
+  "support_weights": {"entailed": 1, "characteristic": 0.5, "speculative": 0, "contradictory": 0},
+  "prose_control": "One independent prose call per native generation job, same low-reasoning Luna, without property/bullet requests. Request >=1.25x realized feature MPNet token count in continuous prose; deterministic leading-token clipping and contiguous balanced partition into the same number of segments. Exactly match realized token count and segment count; fail the stage if prose remains too short after the one paid QA retry. Preserve full untrimmed prose and realized compute differences.",
+  "mini_lm_methods": ["B0", "candidate", "text", "prose_pca"],
+  "primary_metric": "paired V120 MAE candidate minus baseline; no self-contrast when B0 fallback",
+  "missingness": "Zero native features is valid; text-vector fallback with explicit flag. Unknown-charge transport stops immediately with reservation retained. Known charged parse/QA failures allow one identical-budget retry. No favorable V120 subset."
+}

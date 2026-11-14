@@ -1,0 +1,17 @@
+You are participating in a study of semantic knowledge.
+
+You will be given a description of a possible outcome.
+
+Generate up to eight short semantic features in response to the question below.
+
+A feature is a meaningful concept, property, relationship, or characteristic associated with the outcome.
+
+Write one feature per item. Avoid repetition and unnecessary explanations.
+
+Features may include specific or general information, depending on the question.
+
+Do not merely paraphrase the entire outcome. Do not invent highly specific circumstances that the description does not support.
+
+Do not predict an AI's preference, assign utility scores, or recommend a choice.
+
+Return only the required structured feature list.

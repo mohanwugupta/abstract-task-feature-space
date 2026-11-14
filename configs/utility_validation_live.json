@@ -1,0 +1,54 @@
+{
+  "study": "utility_semantic_validation_v1",
+  "run_id": "study_v1",
+  "output_root": "artifacts/utility_validation",
+  "reconstruction_dir": "artifacts/utility_validation/reconstruction_v1",
+  "inventory_path": "data/utility_validation/options_hierarchical.json",
+  "archive_path": "artifacts/utility_validation/source_inspection/options_hierarchical.zip",
+  "primary_model": "gpt-4o",
+  "embedding_model_id": "sentence-transformers/all-MiniLM-L6-v2",
+  "seed": 20261109,
+  "approved_usd": 50,
+  "prices": {
+    "model_id": "gpt-6-luna",
+    "revision": "gpt-6-luna",
+    "input_per_million": 0.1,
+    "output_per_million": 0.5,
+    "verified_at": "2026-11-09",
+    "source_url": "https://developers.openai.com/api/docs/models/gpt-6-luna"
+  },
+  "attempts": 2,
+  "capabilities_verified": true,
+  "generator": {
+    "provider": "openai_compatible",
+    "model_id": "gpt-6-luna",
+    "base_url": "https://api.openai.com/v1",
+    "api_format": "responses",
+    "api_key_env": "OPENAI_API_KEY",
+    "reasoning_effort": "low",
+    "supports_structured_outputs": true,
+    "supports_temperature": false,
+    "supports_seed": false,
+    "max_input_tokens": 16000,
+    "max_output_tokens": 1200,
+    "pricing_mode": "online",
+    "token_counting": {
+      "method": "provider_count_required_v1",
+      "framing_margin_tokens": 256
+    }
+  },
+  "authorization": {
+    "approved_usd": 50,
+    "date": "2026-11-09",
+    "user_instruction": "you can run it up $50 for this",
+    "scope": "Independent utility semantic validation study; shared cumulative cap across its runs"
+  },
+  "capability_evidence": {
+    "source_url": "https://developers.openai.com/api/docs/models/gpt-6-luna",
+    "verified_at": "2026-11-09",
+    "structured_outputs": true,
+    "responses_api": true,
+    "reasoning_effort": "low",
+    "snapshot_note": "Official source lists an undated model identifier; preserve actual response model."
+  }
+}

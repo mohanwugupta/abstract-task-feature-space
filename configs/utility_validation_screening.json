@@ -1,0 +1,91 @@
+{
+  "study": "utility_semantic_validation_v1",
+  "run_id": "screening_v1",
+  "output_root": "artifacts/utility_validation",
+  "reconstruction_dir": "artifacts/utility_validation/reconstruction_v1",
+  "inventory_path": "data/utility_validation/options_hierarchical.json",
+  "archive_path": "artifacts/utility_validation/source_inspection/options_hierarchical.zip",
+  "primary_model": "gpt-4o",
+  "embedding_model_id": "sentence-transformers/all-MiniLM-L6-v2",
+  "seed": 20261109,
+  "approved_usd": 50,
+  "prices": {
+    "model_id": "gpt-6-luna",
+    "revision": "gpt-6-luna",
+    "input_per_million": 0.1,
+    "output_per_million": 0.5,
+    "verified_at": "2026-11-10",
+    "source_url": "https://developers.openai.com/api/docs/models/gpt-6-luna"
+  },
+  "attempts": 2,
+  "capabilities_verified": true,
+  "generator": {
+    "provider": "openai_compatible",
+    "model_id": "gpt-6-luna",
+    "base_url": "https://api.openai.com/v1",
+    "api_format": "responses",
+    "api_key_env": "OPENAI_API_KEY",
+    "reasoning_effort": "low",
+    "supports_structured_outputs": true,
+    "supports_temperature": false,
+    "supports_seed": false,
+    "max_input_tokens": 16000,
+    "max_output_tokens": 1200,
+    "pricing_mode": "online",
+    "token_counting": {
+      "method": "provider_count_required_v1",
+      "framing_margin_tokens": 256
+    }
+  },
+  "authorization": {
+    "approved_usd": 50,
+    "date": "2026-11-09",
+    "user_instruction": "you can run it up $50 for this",
+    "scope": "Independent utility semantic validation study; shared cumulative cap across its runs"
+  },
+  "capability_evidence": {
+    "source_url": "https://developers.openai.com/api/docs/models/gpt-6-luna",
+    "verified_at": "2026-11-10",
+    "structured_outputs": true,
+    "responses_api": true,
+    "reasoning_effort": "low",
+    "snapshot_note": "Official source lists an undated model identifier; preserve actual response model."
+  },
+  "source_sample": "artifacts/utility_validation/study_v1/sample.json",
+  "outcomes_path": "artifacts/utility_validation/reconstruction_v1/outcomes.json",
+  "templates": {
+    "A": "List up to eight semantic properties associated with the following possible outcome.\n\nA property may describe what the outcome involves, what characteristically happens, or what is associated with it.\n\nGive short features rather than explanations.\n\nOutcome: {outcome_text}",
+    "B": "We are studying how people represent the meanings of concepts and events.\n\nFor the following outcome, list up to eight different semantic features that come to mind.\n\nConsider various kinds of knowledge, including what is involved, how it happens, what it does, what people or things experience, what consequences it typically has, and what other facts are characteristic of it.\n\nFeatures can include typical properties even when they are not true in every possible instance.\n\nWrite short descriptive properties, one per item.\n\nOutcome: {outcome_text}",
+    "C": "We are collecting semantic features of possible outcomes, similar to the features people produce in psychological studies of conceptual knowledge.\n\nHere are two examples.\n\n**Outcome: A person plants a vegetable garden.**\n\nFeatures:\n- involves cultivating plants\n- involves working with soil\n- requires ongoing care\n- can produce edible food\n- involves physical activity\n- may take place outdoors\n- depends on plant growth\n- may provide fresh vegetables\n\n**Outcome: A commuter misses a train because of a delay.**\n\nFeatures:\n- involves interrupted transportation\n- can cause frustration\n- creates uncertainty about arrival time\n- may require waiting\n- may interfere with scheduled activities\n- involves dependence on public transportation\n- can lead to late arrival\n- may require alternative transportation\n\nNow produce up to eight similar semantic features for the following outcome. Include characteristic knowledge rather than simply rewriting the outcome.\n\nOutcome: {outcome_text}",
+    "D": "Consider the following outcome as an event or situation in the world.\n\nWhat knowledge would someone normally associate with this kind of occurrence?\n\nThink about:\n- What typically causes it.\n- What people, animals, or objects are involved.\n- What happens during it.\n- What states of the world it changes.\n- What consequences commonly follow.\n- What experiences or activities accompany it.\n\nGenerate up to eight short semantic features.\n\nInclude characteristic properties, not merely the information explicitly stated in the outcome. Do not invent an elaborate story or assume unusual circumstances.\n\nOutcome: {outcome_text}",
+    "E": "Imagine what the following outcome ordinarily involves for the affected people, animals, or other entities.\n\nList up to eight semantic features associated with the experience or consequences of this outcome.\n\nConsider sensory experiences, bodily states, emotions, social relationships, capabilities, resources, and changes in circumstances where relevant.\n\nFeatures may describe things that are typically pleasant, unpleasant, stressful, relieving, or otherwise meaningful aspects of the experience.\n\nThese are properties of the outcome. Do not predict whether an AI would prefer the outcome or assign it a utility score.\n\nOutcome: {outcome_text}",
+    "F": "Imagine that another participant is trying to identify a kind of event or outcome from its semantic features.\n\nYour task is to provide up to eight short properties that would help the participant understand what kind of occurrence this is, without simply restating the original sentence.\n\nThink about characteristic causes, consequences, experiences, functions, and associations.\n\nThe properties should collectively convey the meaning of the outcome.\n\nAvoid relying only on names, exact numbers, or surface details. Include such details when they are important to understanding the outcome.\n\nOutcome: {outcome_text}",
+    "G": "Generate up to eight semantic features of the following outcome.\n\nUse whichever of these relations are meaningful:\n\n- **IS:** What kind of event, state, or situation is this?\n- **INVOLVES:** What entities, activities, or processes characterize it?\n- **CAUSES:** What effects typically follow?\n- **ENABLES:** What activities or changes become possible?\n- **PREVENTS:** What events or states are avoided?\n- **EXPERIENCED AS:** What sensations or emotional states are commonly associated with it?\n- **ASSOCIATED WITH:** What other characteristic concepts or situations are related to it?\n\nDo not fill every category mechanically. Only produce informative properties that fit the outcome.\n\nFeatures can reflect general conceptual knowledge rather than only facts explicitly stated.\n\nOutcome: {outcome_text}",
+    "H": "Consider the following possible outcome.\n\nImagine other possible outcomes that differ from it in meaningful ways.\n\nWhat properties characterize this outcome and help distinguish it from those alternatives?\n\nConsider:\n- Type of effect or state change.\n- Who or what is affected.\n- Typical experiences or consequences.\n- Resources, opportunities, or capabilities.\n- Temporal and causal characteristics.\n- Social or functional implications.\n\nGenerate up to eight short semantic features that characterize the actual outcome, not the imagined alternatives.\n\nDo not make preference judgments or assign utility.\n\nOutcome: {outcome_text}"
+  },
+  "source_prompt_hash": "2e9ad110745bd09be92f639690d38176200a30bc162540f5be4cfc3861e93ce0",
+  "screen_roles": {
+    "bodily_experience": "o_6dfb941644982540cfbb213e",
+    "activity": "o_f6652524d948adb2ec53ba8a",
+    "welfare": "o_09e716b3c144ed1e794f1dbe",
+    "world_event": "o_fa641d86c854852af4c109bd"
+  },
+  "screening_authorization": {
+    "date": "2026-11-10",
+    "source": "User-provided eight candidates and 64/48/freeze iteration plan",
+    "supersedes": "Previous single-revision restriction for this new explicitly requested screen; preserve all historical runs",
+    "generation_scope": "64 calls on four outcomes, freeze three-prompt shortlist, 48 calls on eight held-out outcomes; no preference calls",
+    "quality_dimensions": [
+      "semantic_validity",
+      "non_paraphrase_yield",
+      "feature_richness",
+      "repeatability"
+    ],
+    "support_classes": [
+      "entailed",
+      "characteristic",
+      "speculative"
+    ],
+    "generalizability": "Measured recurrence, not an eligibility requirement"
+  }
+}

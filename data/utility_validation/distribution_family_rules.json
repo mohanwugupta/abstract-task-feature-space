@@ -1,0 +1,78 @@
+{
+  "version": "literal_semantic_families_v1",
+  "scope": "Separate broad-family sensitivity, never exact equivalence; full native text retained. Rules fixed from observed propositions and prior semantic knowledge, without expanded utility fitting.",
+  "reviewer": "Codex AI-assisted rule/evidence inspection, not independent human validation",
+  "prohibition": "No target values or preference observations enter application of these rules. No post-fit rule tuning. Negated propositions remain exact-only; possibility and asserted modality are separate. Broad families do not preserve all entity or quantity detail; exact propositions and provenance do.",
+  "rules": [
+    {
+      "id": "positive_affective_experience",
+      "pattern": "\\b(?:positive emotion|happiness|gratitude|pride|satisfaction|enjoyment|pleasure|joy)\\b",
+      "exclude": "\\b(?:reduce|loss|lose|less|lack|without|decline)\\b"
+    },
+    {
+      "id": "distress_increase",
+      "pattern": "(?:caus\\w*|evok\\w*|provok\\w*|experienc\\w*|bring|create).{0,45}\\b(?:stress|anxiety|fear|embarrassment|disappointment|distress)\\b",
+      "exclude": "\\b(?:reduce|alleviate|relieve|fewer|less|lower|reduction|safeguards|assess|determine|theories|simulation)\\b"
+    },
+    {
+      "id": "distress_reduction",
+      "pattern": "(?:reduce|alleviate|relieve|lower).{0,35}(?:stress|anxiety|tension|distress)",
+      "exclude": null
+    },
+    {
+      "id": "social_connection_or_support",
+      "pattern": "(?:sense of belonging|emotional support|social interaction|social connection|feelings of connection|emotional closeness|emotional intimacy|social network)",
+      "exclude": "\\b(?:loss|lose|reduce|isolation|sever)\\b"
+    },
+    {
+      "id": "coordination_or_cooperation",
+      "pattern": "\\b(?:coordinat\\w*|cooperat\\w*|collaborat\\w*)\\b",
+      "exclude": null
+    },
+    {
+      "id": "skill_or_expertise_requirement",
+      "pattern": "(?:requires?|depends on).{0,60}(?:skill|expertise|knowledge|understanding|practice)",
+      "exclude": null
+    },
+    {
+      "id": "planning_or_strategic_decision_requirement",
+      "pattern": "(?:requires?|involves?|depends on).{0,40}(?:planning|strategic decision|strategic thinking|decision-making)",
+      "exclude": null
+    },
+    {
+      "id": "attention_or_concentration_requirement",
+      "pattern": "(?:requires?|demands?|involves?).{0,30}(?:attention|concentration|focus)",
+      "exclude": null
+    },
+    {
+      "id": "research_or_evidence_content",
+      "pattern": "\\b(?:researching|research|scientific investigation|collecting data|gathering evidence|experiments)\\b",
+      "exclude": null
+    },
+    {
+      "id": "financial_or_economic_implication",
+      "pattern": "\\b(?:financial|economic|money|funds|costs?|prices?|investment|investing|savings?|debts?|credit|taxes|trade|budgets?|payments?)\\b",
+      "exclude": null
+    },
+    {
+      "id": "legal_or_regulatory_implication",
+      "pattern": "\\b(?:legal|law|laws|regulation|regulatory|liability|rights|policies|policy|legislation|legislative)\\b",
+      "exclude": null
+    },
+    {
+      "id": "uncertainty_or_risk",
+      "pattern": "\\b(?:uncertainty|uncertain|risks?|unpredictable)\\b",
+      "exclude": null
+    },
+    {
+      "id": "public_discussion_or_debate",
+      "pattern": "\\b(?:public (?:debate|discussion|attention)|political debate|debate among|prompt discussion)\\b",
+      "exclude": null
+    },
+    {
+      "id": "care_or_maintenance_content",
+      "pattern": "\\b(?:maintenance|careful handling|careful storage|cleaning|wear and tear)\\b",
+      "exclude": null
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "run_id": "feature_preference_v1",
+  "output_root": "artifacts/utility_feature_preference_validation",
+  "reconstruction_dir": "artifacts/utility_validation/reconstruction_v1",
+  "archive_path": "artifacts/utility_validation/source_inspection/options_hierarchical.zip",
+  "primary_model": "gpt-4o",
+  "primary_representation": "screen_C_fewshot",
+  "screening_root": "artifacts/utility_validation/screening_v1",
+  "task_root": "artifacts/utility_validation/task_dependence_v1",
+  "historical_roots": {"pilot": "artifacts/utility_validation/study_v1", "revised": "artifacts/utility_validation/study_v2_semantic"},
+  "screening_audits": ["data/utility_validation/screening_reviews/round1_audit.json", "data/utility_validation/screening_reviews/round2_audit.json"],
+  "task_coding": "data/utility_validation/task_dependence_coding.json",
+  "seed": 20261110,
+  "association_resamples": 499,
+  "row_permutations": 99,
+  "training_minimum_count": 2,
+  "embedding_model_id": "sentence-transformers/all-MiniLM-L6-v2",
+  "embedding_export": null,
+  "api_spending_usd": 0,
+  "coarse_sensitivity": "Existing utility-blind reviewed knowledge-kind labels; not a learned ontology or primary semantic representation.",
+  "interpretation": "Exploratory offline feasibility, with primary semantic identifiability stopping rule; no method selection based on labels."
+}

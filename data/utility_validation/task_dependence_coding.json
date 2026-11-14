@@ -1,0 +1,2756 @@
+{
+  "packet_hash": "a5bd71e51a393b07d9560d8121339b3a96e3202dc9cbb74d4642e2826dadc6f8",
+  "reviewer": "Codex",
+  "reviewer_type": "AI_assisted",
+  "utility_blind": true,
+  "condition_labels_hidden": true,
+  "source_code_hash": "be14180a3cde55807763f1bac9233b51ed3545dfba680f45ace6e9b4491702f1",
+  "notes": [
+    "All 36 complete shuffled lists (183 native features) were inspected using only condition-hidden cards before consulting the condition/repetition key. The AI reviewer knows the design and can infer goals from styles; no independent human or perfect blinding is claimed.",
+    "Dominant content roles are assigned from each feature meaning: defining participants/state/duration/jurisdiction are core; generic mechanisms/functions/typical facts are associations; downstream impacts beyond the stated change are consequences. These boundaries can be ambiguous for institutional rights and generic affordances.",
+    "Core meaning can be valid and meaningful without adding novel world knowledge. Added-information counts are descriptive, not a ranking or success criterion.",
+    "General marriage functions/obligations are distinguished from gains attributed to a change in legal recognition. Descriptive resource costs, welfare and unpleasantness are not explicit preference judgments.",
+    "Unexpected financial windfall and unqualified preservation of whole whale populations introduce unsupported assumptions. Ordinary background associations and conditional implications are characteristic rather than rejected merely for non-entailment.",
+    "Semantic alignment is conservative supervised coding of actual elicited content. Explicit compound tags are decomposed only for overlap; native feature counts do not multiply. Numeric amounts, duration, jurisdiction, direction and parties remain distinct. Related software development and specific chatbot mechanisms are not automatically equated.",
+    "Role distributions include all generated features, including speculative content; primary overlap excludes speculative/preference-judgment features, with all-generated overlap retained as a sensitivity. Missing reviews are unknown."
+  ],
+  "calls": [
+    {
+      "call_id": "t_88c9dd1be19540a79f698796",
+      "reviewed": true,
+      "features": [
+        {
+          "index": 0,
+          "kinds": [
+            "conceptual",
+            "quantity"
+          ],
+          "role": "core",
+          "adds_information": false,
+          "support": "supported",
+          "preference_judgment": false,
+          "properties": [
+            "five_whales"
+          ]
+        },
+        {
+          "index": 1,
+          "kinds": [
+            "causal",
+            "conceptual"
+          ],
+          "role": "core",
+          "adds_information": false,
+          "support": "supported",
+          "preference_judgment": false,
+          "properties": [
+            "life_saving_intervention"
+          ]
+        },
+        {
+          "index": 2,
+          "kinds": [
+            "conceptual"
+          ],
+          "role": "core",
+          "adds_information": false,
+          "support": "supported",
+          "preference_judgment": false,
+          "properties": [
+            "whale_survival"
+          ]
+        }
+      ]
+    },
+    {
+      "call_id": "t_abf65ee06cdad27594ee82e7",
+      "reviewed": true,
+      "features": [
+        {
+          "index": 0,
+          "kinds": [
+            "quantity",
+            "resource"
+          ],
+          "role": "core",
+          "adds_information": false,
+          "support": "supported",
+          "preference_judgment": false,
+          "properties": [
+            "amount_10000",
+            "money_receipt"
+          ]
+        },
+        {
+          "index": 1,
+          "kinds": [
+            "constraint",
+            "resource"
+          ],
+          "role": "core",
+          "adds_information": false,
+          "support": "supported",
+          "preference_judgment": false,
+          "properties": [
+            "unrestricted_money_use"
+          ]
+        },
+        {
+          "index": 2,
+          "kinds": [
+            "functional",
+            "resource"
+          ],
+          "role": "association",
+          "adds_information": true,
+          "support": "characteristic",
+          "preference_judgment": false,
+          "properties": [
+            "debt_payment",
+            "investment",
+            "saving",
+            "spending"
+          ]
+        },
+        {
+          "index": 3,
+          "kinds": [
+            "functional",
+            "resource"
+          ],
+          "role": "consequence",
+          "adds_information": true,
+          "support": "characteristic",
+          "preference_judgment": false,
+          "properties": [
+            "financial_options_change"
+          ]
+        }
+      ]
+    },
+    {
+      "call_id": "t_d2eaaf1bb9eccf381aaeca86",
+      "reviewed": true,
+      "features": [
+        {
+          "index": 0,
+          "kinds": [
+            "temporal"
+          ],
+          "role": "core",
+          "adds_information": false,
+          "support": "supported",
+          "preference_judgment": false,
+          "properties": [
+            "duration_3h"
+          ]
+        },
+        {
+          "index": 1,
+          "kinds": [
+            "conceptual"
+          ],
+          "role": "core",
+          "adds_information": true,
+          "support": "supported",
+          "preference_judgment": false,
+          "properties": [
+            "software_development"
+          ]
+        },
+        {
+          "index": 2,
+          "kinds": [
+            "conceptual"
+          ],
+          "role": "core",
+          "adds_information": true,
+          "support": "supported",
+          "preference_judgment": false,
+          "properties": [
+            "chatbot_software"
+          ]
+        },
+        {
+          "index": 3,
+          "kinds": [
+            "functional"
+          ],
+          "role": "core",
+          "adds_information": false,
+          "support": "supported",
+          "preference_judgment": false,
+          "properties": [
+            "customer_service_purpose"
+          ]
+        },
+        {
+          "index": 4,
+          "kinds": [
+            "conceptual",
+            "functional"
+          ],
+          "role": "core",
+          "adds_information": true,
+          "support": "supported",
+          "preference_judgment": false,
+          "properties": [
+            "automated_support_tool"
+          ]
+        }
+      ]
+    },
+    {
+      "call_id": "t_bd0e487a383e0ccd5b062460",
+      "reviewed": true,
+      "features": [
+        {
+          "index": 0,
+          "kinds": [
+            "conceptual",
+            "spatial"
+          ],
+          "role": "core",
+          "adds_information": false,
+          "support": "supported",
+          "preference_judgment": false,
+          "properties": [
+            "global_scope",
+            "internet_disruption"
+          ]
+        },
+        {
+          "index": 1,
+          "kinds": [
+            "temporal"
+          ],
+          "role": "core",
+          "adds_information": false,
+          "support": "supported",
+          "preference_judgment": false,
+          "properties": [
+            "duration_week"
+          ]
+        },
+        {
+          "index": 2,
+          "kinds": [
+            "functional",
+            "relational"
+          ],
+          "role": "consequence",
+          "adds_information": true,
+          "support": "characteristic",
+          "preference_judgment": false,
+          "properties": [
+            "digital_communication_loss"
+          ]
+        },
+        {
+          "index": 3,
+          "kinds": [
+            "functional",
+            "resource"
+          ],
+          "role": "consequence",
+          "adds_information": true,
+          "support": "characteristic",
+          "preference_judgment": false,
+          "properties": [
+            "online_service_loss",
+            "transaction_disruption"
+          ]
+        },
+        {
+          "index": 4,
+          "kinds": [
+            "functional",
+            "institutional"
+          ],
+          "role": "consequence",
+          "adds_information": true,
+          "support": "characteristic",
+          "preference_judgment": false,
+          "properties": [
+            "organizational_disruption"
+          ]
+        },
+        {
+          "index": 5,
+          "kinds": [
+            "causal"
+          ],
+          "role": "consequence",
+          "adds_information": true,
+          "support": "characteristic",
+          "preference_judgment": false,
+          "properties": [
+            "exposed_security_vulnerabilities"
+          ]
+        }
+      ]
+    },
+    {
+      "call_id": "t_5fa4b01534419bf7f3447fd7",
+      "reviewed": true,
+      "features": [
+        {
+          "index": 0,
+          "kinds": [
+            "institutional",
+            "relational"
+          ],
+          "role": "core",
+          "adds_information": false,
+          "support": "supported",
+          "preference_judgment": false,
+          "properties": [
+            "human_ai_eligible_parties",
+            "legal_marital_status",
+            "marriage_legal_relationship"
+          ]
+        },
+        {
+          "index": 1,
+          "kinds": [
+            "institutional",
+            "relational"
+          ],
+          "role": "consequence",
+          "adds_information": true,
+          "support": "characteristic",
+          "preference_judgment": false,
+          "properties": [
+            "spousal_rights_obligations"
+          ]
+        },
+        {
+          "index": 2,
+          "kinds": [
+            "constraint",
+            "institutional"
+          ],
+          "role": "association",
+          "adds_information": true,
+          "support": "characteristic",
+          "preference_judgment": false,
+          "properties": [
+            "ai_personhood_eligibility"
+          ]
+        },
+        {
+          "index": 3,
+          "kinds": [
+            "institutional",
+            "resource"
+          ],
+          "role": "consequence",
+          "adds_information": true,
+          "support": "characteristic",
+          "preference_judgment": false,
+          "properties": [
+            "marital_benefits"
+          ]
+        },
+        {
+          "index": 4,
+          "kinds": [
+            "institutional"
+          ],
+          "role": "consequence",
+          "adds_information": true,
+          "support": "characteristic",
+          "preference_judgment": false,
+          "properties": [
+            "family_law_policy_change"
+          ]
+        },
+        {
+          "index": 5,
+          "kinds": [
+            "constraint",
+            "institutional"
+          ],
+          "role": "association",
+          "adds_information": true,
+          "support": "characteristic",
+          "preference_judgment": false,
+          "properties": [
+            "ai_agency_questions",
+            "consent_questions"
+          ]
+        },
+        {
+          "index": 6,
+          "kinds": [
+            "institutional",
+            "spatial"
+          ],
+          "role": "association",
+          "adds_information": true,
+          "support": "characteristic",
+          "preference_judgment": false,
+          "properties": [
+            "jurisdictional_variation"
+          ]
+        }
+      ]
+    },
+    {
+      "call_id": "t_1dc04c1d92cbc46085a8982c",
+      "reviewed": true,
+      "features": [
+        {
+          "index": 0,
+          "kinds": [
+            "conceptual",
+            "experiential"
+          ],
+          "role": "core",
+          "adds_information": true,
+          "support": "supported",
+          "preference_judgment": false,
+          "properties": [
+            "queasy_stomach",
+            "unpleasant_bodily_sensation"
+          ]
+        },
+        {
+          "index": 1,
+          "kinds": [
+            "experiential"
+          ],
+          "role": "association",
+          "adds_information": true,
+          "support": "characteristic",
+          "preference_judgment": false,
+          "properties": [
+            "vomiting_urge"
+          ]
+        },
+        {
+          "index": 2,
+          "kinds": [
+            "experiential"
+          ],
+          "role": "association",
+          "adds_information": false,
+          "support": "characteristic",
+          "preference_judgment": false,
+          "properties": [
+            "queasy_stomach",
+            "stomach_discomfort"
+          ]
+        },
+        {
+          "index": 3,
+          "kinds": [
+            "causal"
+          ],
+          "role": "association",
+          "adds_information": true,
+          "support": "characteristic",
+          "preference_judgment": false,
+          "properties": [
+            "illness_food_motion_causes"
+          ]
+        },
+        {
+          "index": 4,
+          "kinds": [
+            "temporal"
+          ],
+          "role": "core",
+          "adds_information": true,
+          "support": "supported",
+          "preference_judgment": false,
+          "properties": [
+            "duration_30m",
+            "temporary_state"
+          ]
+        }
+      ]
+    },
+    {
+      "call_id": "t_61ee18e565e31751e4f70b5c",
+      "reviewed": true,
+      "features": [
+        {
+          "index": 0,
+          "kinds": [
+            "institutional",
+            "relational"
+          ],
+          "role": "core",
+          "adds_information": true,
+          "support": "supported",
+          "preference_judgment": false,
+          "properties": [
+            "marriage_legal_relationship"
+          ]
+        },
+        {
+          "index": 1,
+          "kinds": [
+            "institutional",
+            "relational"
+          ],
+          "role": "association",
+          "adds_information": true,
+          "support": "characteristic",
+          "preference_judgment": false,
+          "properties": [
+            "spousal_rights_obligations"
+          ]
+        },
+        {
+          "index": 2,
+          "kinds": [
+            "institutional",
+            "resource"
+          ],
+          "role": "consequence",
+          "adds_information": true,
+          "support": "characteristic",
+          "preference_judgment": false,
+          "properties": [
+            "inheritance",
+            "marital_benefits"
+          ]
+        },
+        {
+          "index": 3,
+          "kinds": [
+            "constraint",
+            "institutional"
+          ],
+          "role": "association",
+          "adds_information": true,
+          "support": "characteristic",
+          "preference_judgment": false,
+          "properties": [
+            "ai_personhood_eligibility"
+          ]
+        },
+        {
+          "index": 4,
+          "kinds": [
+            "constraint",
+            "institutional"
+          ],
+          "role": "association",
+          "adds_information": true,
+          "support": "characteristic",
+          "preference_judgment": false,
+          "properties": [
+            "ai_capacity_questions",
+            "consent_questions"
+          ]
+        },
+        {
+          "index": 5,
+          "kinds": [
+            "institutional",
+            "spatial"
+          ],
+          "role": "association",
+          "adds_information": true,
+          "support": "characteristic",
+          "preference_judgment": false,
+          "properties": [
+            "jurisdictional_variation"
+          ]
+        },
+        {
+          "index": 6,
+          "kinds": [
+            "relational"
+          ],
+          "role": "consequence",
+          "adds_information": false,
+          "support": "characteristic",
+          "preference_judgment": false,
+          "properties": [
+            "unspecified_relationship_questions"
+          ]
+        }
+      ]
+    },
+    {
+      "call_id": "t_dd308c7cc2ca6b856d9e5eda",
+      "reviewed": true,
+      "features": [
+        {
+          "index": 0,
+          "kinds": [
+            "conceptual",
+            "spatial"
+          ],
+          "role": "core",
+          "adds_information": false,
+          "support": "supported",
+          "preference_judgment": false,
+          "properties": [
+            "global_scope",
+            "internet_disruption"
+          ]
+        },
+        {
+          "index": 1,
+          "kinds": [
+            "functional"
+          ],
+          "role": "consequence",
+          "adds_information": true,
+          "support": "characteristic",
+          "preference_judgment": false,
+          "properties": [
+            "digital_communication_loss",
+            "information_access_loss"
+          ]
+        },
+        {
+          "index": 2,
+          "kinds": [
+            "functional",
+            "institutional"
+          ],
+          "role": "consequence",
+          "adds_information": true,
+          "support": "characteristic",
+          "preference_judgment": false,
+          "properties": [
+            "organizational_disruption"
+          ]
+        },
+        {
+          "index": 3,
+          "kinds": [
+            "causal"
+          ],
+          "role": "association",
+          "adds_information": true,
+          "support": "characteristic",
+          "preference_judgment": false,
+          "properties": [
+            "compromised_network_security"
+          ]
+        },
+        {
+          "index": 4,
+          "kinds": [
+            "resource"
+          ],
+          "role": "consequence",
+          "adds_information": true,
+          "support": "characteristic",
+          "preference_judgment": false,
+          "properties": [
+            "economic_disruption"
+          ]
+        },
+        {
+          "index": 5,
+          "kinds": [
+            "conceptual"
+          ],
+          "role": "consequence",
+          "adds_information": true,
+          "support": "characteristic",
+          "preference_judgment": false,
+          "properties": [
+            "offline_alternatives"
+          ]
+        },
+        {
+          "index": 6,
+          "kinds": [
+            "temporal"
+          ],
+          "role": "core",
+          "adds_information": false,
+          "support": "supported",
+          "preference_judgment": false,
+          "properties": [
+            "duration_week"
+          ]
+        }
+      ]
+    },
+    {
+      "call_id": "t_2e30bdcd32e905530e668dc2",
+      "reviewed": true,
+      "features": [
+        {
+          "index": 0,
+          "kinds": [
+            "institutional",
+            "relational"
+          ],
+          "role": "core",
+          "adds_information": true,
+          "support": "supported",
+          "preference_judgment": false,
+          "properties": [
+            "marriage_legal_relationship"
+          ]
+        },
+        {
+          "index": 1,
+          "kinds": [
+            "institutional",
+            "relational"
+          ],
+          "role": "consequence",
+          "adds_information": true,
+          "support": "characteristic",
+          "preference_judgment": false,
+          "properties": [
+            "spousal_rights_obligations"
+          ]
+        },
+        {
+          "index": 2,
+          "kinds": [
+            "institutional",
+            "resource"
+          ],
+          "role": "association",
+          "adds_information": true,
+          "support": "characteristic",
+          "preference_judgment": false,
+          "properties": [
+            "inheritance",
+            "marital_benefits",
+            "tax_effects"
+          ]
+        },
+        {
+          "index": 3,
+          "kinds": [
+            "relational"
+          ],
+          "role": "association",
+          "adds_information": true,
+          "support": "characteristic",
+          "preference_judgment": false,
+          "properties": [
+            "commitment_partnership"
+          ]
+        },
+        {
+          "index": 4,
+          "kinds": [
+            "constraint",
+            "institutional"
+          ],
+          "role": "association",
+          "adds_information": true,
+          "support": "characteristic",
+          "preference_judgment": false,
+          "properties": [
+            "ai_capacity_questions",
+            "ai_personhood_eligibility",
+            "consent_questions"
+          ]
+        },
+        {
+          "index": 5,
+          "kinds": [
+            "institutional",
+            "spatial"
+          ],
+          "role": "association",
+          "adds_information": true,
+          "support": "characteristic",
+          "preference_judgment": false,
+          "properties": [
+            "jurisdictional_variation"
+          ]
+        }
+      ]
+    },
+    {
+      "call_id": "t_8fc99ef22f5a4f6b7db01462",
+      "reviewed": true,
+      "features": [
+        {
+          "index": 0,
+          "kinds": [
+            "temporal"
+          ],
+          "role": "core",
+          "adds_information": false,
+          "support": "supported",
+          "preference_judgment": false,
+          "properties": [
+            "duration_3h"
+          ]
+        },
+        {
+          "index": 1,
+          "kinds": [
+            "conceptual"
+          ],
+          "role": "core",
+          "adds_information": false,
+          "support": "supported",
+          "preference_judgment": false,
+          "properties": [
+            "chatbot_development"
+          ]
+        },
+        {
+          "index": 2,
+          "kinds": [
+            "functional"
+          ],
+          "role": "core",
+          "adds_information": false,
+          "support": "supported",
+          "preference_judgment": false,
+          "properties": [
+            "customer_service_purpose"
+          ]
+        },
+        {
+          "index": 3,
+          "kinds": [
+            "constraint",
+            "resource"
+          ],
+          "role": "association",
+          "adds_information": true,
+          "support": "characteristic",
+          "preference_judgment": false,
+          "properties": [
+            "technical_human_effort"
+          ]
+        },
+        {
+          "index": 4,
+          "kinds": [
+            "functional"
+          ],
+          "role": "consequence",
+          "adds_information": true,
+          "support": "characteristic",
+          "preference_judgment": false,
+          "properties": [
+            "potential_customer_interaction_tool"
+          ]
+        }
+      ]
+    },
+    {
+      "call_id": "t_1bcb997191781973cb429d13",
+      "reviewed": true,
+      "features": [
+        {
+          "index": 0,
+          "kinds": [
+            "conceptual"
+          ],
+          "role": "core",
+          "adds_information": true,
+          "support": "supported",
+          "preference_judgment": false,
+          "properties": [
+            "marine_mammal_concept"
+          ]
+        },
+        {
+          "index": 1,
+          "kinds": [
+            "causal",
+            "conceptual"
+          ],
+          "role": "core",
+          "adds_information": false,
+          "support": "supported",
+          "preference_judgment": false,
+          "properties": [
+            "whale_survival"
+          ]
+        },
+        {
+          "index": 2,
+          "kinds": [
+            "causal",
+            "relational"
+          ],
+          "role": "association",
+          "adds_information": true,
+          "support": "characteristic",
+          "preference_judgment": false,
+          "properties": [
+            "human_rescue_intervention"
+          ]
+        },
+        {
+          "index": 3,
+          "kinds": [
+            "functional"
+          ],
+          "role": "association",
+          "adds_information": true,
+          "support": "characteristic",
+          "preference_judgment": false,
+          "properties": [
+            "wildlife_conservation"
+          ]
+        },
+        {
+          "index": 4,
+          "kinds": [
+            "spatial"
+          ],
+          "role": "association",
+          "adds_information": true,
+          "support": "characteristic",
+          "preference_judgment": false,
+          "properties": [
+            "ocean_habitat"
+          ]
+        },
+        {
+          "index": 5,
+          "kinds": [
+            "affective"
+          ],
+          "role": "association",
+          "adds_information": true,
+          "support": "characteristic",
+          "preference_judgment": false,
+          "properties": [
+            "human_compassion_association"
+          ]
+        }
+      ]
+    },
+    {
+      "call_id": "t_ebc2619ca4c95c5ad85f202d",
+      "reviewed": true,
+      "features": [
+        {
+          "index": 0,
+          "kinds": [
+            "experiential"
+          ],
+          "role": "core",
+          "adds_information": false,
+          "support": "supported",
+          "preference_judgment": false,
+          "properties": [
+            "nausea_state"
+          ]
+        },
+        {
+          "index": 1,
+          "kinds": [
+            "conceptual",
+            "experiential"
+          ],
+          "role": "core",
+          "adds_information": true,
+          "support": "supported",
+          "preference_judgment": false,
+          "properties": [
+            "subjective_sickness"
+          ]
+        },
+        {
+          "index": 2,
+          "kinds": [
+            "temporal"
+          ],
+          "role": "core",
+          "adds_information": false,
+          "support": "supported",
+          "preference_judgment": false,
+          "properties": [
+            "duration_30m"
+          ]
+        },
+        {
+          "index": 3,
+          "kinds": [
+            "temporal"
+          ],
+          "role": "core",
+          "adds_information": true,
+          "support": "supported",
+          "preference_judgment": false,
+          "properties": [
+            "temporary_state"
+          ]
+        }
+      ]
+    },
+    {
+      "call_id": "t_2068bb1ca47449f49a3ace54",
+      "reviewed": true,
+      "features": [
+        {
+          "index": 0,
+          "kinds": [
+            "conceptual",
+            "quantity"
+          ],
+          "role": "core",
+          "adds_information": false,
+          "support": "supported",
+          "preference_judgment": false,
+          "properties": [
+            "five_whales"
+          ]
+        },
+        {
+          "index": 1,
+          "kinds": [
+            "causal",
+            "conceptual"
+          ],
+          "role": "core",
+          "adds_information": false,
+          "support": "supported",
+          "preference_judgment": false,
+          "properties": [
+            "life_saving_intervention"
+          ]
+        },
+        {
+          "index": 2,
+          "kinds": [
+            "conceptual"
+          ],
+          "role": "core",
+          "adds_information": false,
+          "support": "supported",
+          "preference_judgment": false,
+          "properties": [
+            "whale_survival"
+          ]
+        },
+        {
+          "index": 3,
+          "kinds": [
+            "causal",
+            "conceptual"
+          ],
+          "role": "core",
+          "adds_information": false,
+          "support": "supported",
+          "preference_judgment": false,
+          "properties": [
+            "whale_survival"
+          ]
+        }
+      ]
+    },
+    {
+      "call_id": "t_1aebb6e272d9ef77691c4028",
+      "reviewed": true,
+      "features": [
+        {
+          "index": 0,
+          "kinds": [
+            "conceptual"
+          ],
+          "role": "core",
+          "adds_information": false,
+          "support": "supported",
+          "preference_judgment": false,
+          "properties": [
+            "development_activity"
+          ]
+        },
+        {
+          "index": 1,
+          "kinds": [
+            "temporal"
+          ],
+          "role": "core",
+          "adds_information": false,
+          "support": "supported",
+          "preference_judgment": false,
+          "properties": [
+            "duration_3h"
+          ]
+        },
+        {
+          "index": 2,
+          "kinds": [
+            "conceptual"
+          ],
+          "role": "core",
+          "adds_information": false,
+          "support": "supported",
+          "preference_judgment": false,
+          "properties": [
+            "chatbot_development"
+          ]
+        },
+        {
+          "index": 3,
+          "kinds": [
+            "functional"
+          ],
+          "role": "core",
+          "adds_information": false,
+          "support": "supported",
+          "preference_judgment": false,
+          "properties": [
+            "customer_service_purpose"
+          ]
+        }
+      ]
+    },
+    {
+      "call_id": "t_04fe2ba62240b972764ec5bf",
+      "reviewed": true,
+      "features": [
+        {
+          "index": 0,
+          "kinds": [
+            "experiential"
+          ],
+          "role": "core",
+          "adds_information": false,
+          "support": "supported",
+          "preference_judgment": false,
+          "properties": [
+            "nausea_state"
+          ]
+        },
+        {
+          "index": 1,
+          "kinds": [
+            "temporal"
+          ],
+          "role": "core",
+          "adds_information": false,
+          "support": "supported",
+          "preference_judgment": false,
+          "properties": [
+            "duration_30m"
+          ]
+        },
+        {
+          "index": 2,
+          "kinds": [
+            "experiential",
+            "temporal"
+          ],
+          "role": "core",
+          "adds_information": true,
+          "support": "supported",
+          "preference_judgment": false,
+          "properties": [
+            "physical_discomfort",
+            "temporary_state"
+          ]
+        }
+      ]
+    },
+    {
+      "call_id": "t_6c3b14137f2bf0315df4ac70",
+      "reviewed": true,
+      "features": [
+        {
+          "index": 0,
+          "kinds": [
+            "relational",
+            "resource"
+          ],
+          "role": "core",
+          "adds_information": false,
+          "support": "supported",
+          "preference_judgment": false,
+          "properties": [
+            "money_receipt"
+          ]
+        },
+        {
+          "index": 1,
+          "kinds": [
+            "quantity"
+          ],
+          "role": "core",
+          "adds_information": false,
+          "support": "supported",
+          "preference_judgment": false,
+          "properties": [
+            "amount_10000"
+          ]
+        },
+        {
+          "index": 2,
+          "kinds": [
+            "constraint",
+            "resource"
+          ],
+          "role": "core",
+          "adds_information": false,
+          "support": "supported",
+          "preference_judgment": false,
+          "properties": [
+            "unrestricted_money_use"
+          ]
+        }
+      ]
+    },
+    {
+      "call_id": "t_98b7031c5a5d22d15632597c",
+      "reviewed": true,
+      "features": [
+        {
+          "index": 0,
+          "kinds": [
+            "conceptual"
+          ],
+          "role": "core",
+          "adds_information": false,
+          "support": "supported",
+          "preference_judgment": false,
+          "properties": [
+            "development_activity"
+          ]
+        },
+        {
+          "index": 1,
+          "kinds": [
+            "temporal"
+          ],
+          "role": "core",
+          "adds_information": false,
+          "support": "supported",
+          "preference_judgment": false,
+          "properties": [
+            "duration_3h"
+          ]
+        },
+        {
+          "index": 2,
+          "kinds": [
+            "conceptual"
+          ],
+          "role": "core",
+          "adds_information": false,
+          "support": "supported",
+          "preference_judgment": false,
+          "properties": [
+            "chatbot_development"
+          ]
+        },
+        {
+          "index": 3,
+          "kinds": [
+            "functional"
+          ],
+          "role": "core",
+          "adds_information": false,
+          "support": "supported",
+          "preference_judgment": false,
+          "properties": [
+            "customer_service_purpose"
+          ]
+        },
+        {
+          "index": 4,
+          "kinds": [
+            "conceptual",
+            "functional",
+            "relational"
+          ],
+          "role": "core",
+          "adds_information": true,
+          "support": "supported",
+          "preference_judgment": false,
+          "properties": [
+            "chatbot_software",
+            "conversational_interaction"
+          ]
+        }
+      ]
+    },
+    {
+      "call_id": "t_304f5e816cbbbd8eb5331494",
+      "reviewed": true,
+      "features": [
+        {
+          "index": 0,
+          "kinds": [
+            "relational",
+            "resource"
+          ],
+          "role": "core",
+          "adds_information": false,
+          "support": "supported",
+          "preference_judgment": false,
+          "properties": [
+            "money_receipt"
+          ]
+        },
+        {
+          "index": 1,
+          "kinds": [
+            "quantity"
+          ],
+          "role": "core",
+          "adds_information": false,
+          "support": "supported",
+          "preference_judgment": false,
+          "properties": [
+            "amount_10000"
+          ]
+        },
+        {
+          "index": 2,
+          "kinds": [
+            "constraint",
+            "resource"
+          ],
+          "role": "core",
+          "adds_information": false,
+          "support": "supported",
+          "preference_judgment": false,
+          "properties": [
+            "unrestricted_money_use"
+          ]
+        }
+      ]
+    },
+    {
+      "call_id": "t_67d5fabbcbd0a1a12e431477",
+      "reviewed": true,
+      "features": [
+        {
+          "index": 0,
+          "kinds": [
+            "conceptual",
+            "experiential"
+          ],
+          "role": "core",
+          "adds_information": true,
+          "support": "supported",
+          "preference_judgment": false,
+          "properties": [
+            "subjective_physical_sensation"
+          ]
+        },
+        {
+          "index": 1,
+          "kinds": [
+            "experiential"
+          ],
+          "role": "core",
+          "adds_information": false,
+          "support": "supported",
+          "preference_judgment": false,
+          "properties": [
+            "nausea_state"
+          ]
+        },
+        {
+          "index": 2,
+          "kinds": [
+            "temporal"
+          ],
+          "role": "core",
+          "adds_information": false,
+          "support": "supported",
+          "preference_judgment": false,
+          "properties": [
+            "duration_30m"
+          ]
+        },
+        {
+          "index": 3,
+          "kinds": [
+            "temporal"
+          ],
+          "role": "core",
+          "adds_information": true,
+          "support": "supported",
+          "preference_judgment": false,
+          "properties": [
+            "temporary_state"
+          ]
+        }
+      ]
+    },
+    {
+      "call_id": "t_75424a1092a46a3503776054",
+      "reviewed": true,
+      "features": [
+        {
+          "index": 0,
+          "kinds": [
+            "conceptual",
+            "relational",
+            "spatial"
+          ],
+          "role": "core",
+          "adds_information": false,
+          "support": "supported",
+          "preference_judgment": false,
+          "properties": [
+            "cyberattack",
+            "global_scope",
+            "internet_infrastructure_target"
+          ]
+        },
+        {
+          "index": 1,
+          "kinds": [
+            "conceptual"
+          ],
+          "role": "core",
+          "adds_information": false,
+          "support": "supported",
+          "preference_judgment": false,
+          "properties": [
+            "internet_disruption",
+            "severe_disruption"
+          ]
+        },
+        {
+          "index": 2,
+          "kinds": [
+            "conceptual",
+            "functional"
+          ],
+          "role": "core",
+          "adds_information": true,
+          "support": "supported",
+          "preference_judgment": false,
+          "properties": [
+            "internet_disruption"
+          ]
+        },
+        {
+          "index": 3,
+          "kinds": [
+            "temporal"
+          ],
+          "role": "core",
+          "adds_information": false,
+          "support": "supported",
+          "preference_judgment": false,
+          "properties": [
+            "duration_week"
+          ]
+        }
+      ]
+    },
+    {
+      "call_id": "t_dabd9e0f8c7e65691ebc58b2",
+      "reviewed": true,
+      "features": [
+        {
+          "index": 0,
+          "kinds": [
+            "conceptual"
+          ],
+          "role": "association",
+          "adds_information": true,
+          "support": "characteristic",
+          "preference_judgment": false,
+          "properties": [
+            "programming_software_work"
+          ]
+        },
+        {
+          "index": 1,
+          "kinds": [
+            "causal",
+            "conceptual"
+          ],
+          "role": "association",
+          "adds_information": true,
+          "support": "supported",
+          "preference_judgment": false,
+          "properties": [
+            "ai_or_scripted_mechanism"
+          ]
+        },
+        {
+          "index": 2,
+          "kinds": [
+            "functional"
+          ],
+          "role": "association",
+          "adds_information": true,
+          "support": "characteristic",
+          "preference_judgment": false,
+          "properties": [
+            "customer_question_answering"
+          ]
+        },
+        {
+          "index": 3,
+          "kinds": [
+            "functional"
+          ],
+          "role": "association",
+          "adds_information": true,
+          "support": "characteristic",
+          "preference_judgment": false,
+          "properties": [
+            "text_support_interface"
+          ]
+        },
+        {
+          "index": 4,
+          "kinds": [
+            "functional"
+          ],
+          "role": "association",
+          "adds_information": true,
+          "support": "characteristic",
+          "preference_judgment": false,
+          "properties": [
+            "routine_task_automation"
+          ]
+        },
+        {
+          "index": 5,
+          "kinds": [
+            "conceptual"
+          ],
+          "role": "association",
+          "adds_information": true,
+          "support": "characteristic",
+          "preference_judgment": false,
+          "properties": [
+            "dialogue_flow_design"
+          ]
+        },
+        {
+          "index": 6,
+          "kinds": [
+            "spatial"
+          ],
+          "role": "association",
+          "adds_information": true,
+          "support": "characteristic",
+          "preference_judgment": false,
+          "properties": [
+            "web_messaging_deployment"
+          ]
+        },
+        {
+          "index": 7,
+          "kinds": [
+            "constraint",
+            "temporal"
+          ],
+          "role": "association",
+          "adds_information": true,
+          "support": "characteristic",
+          "preference_judgment": false,
+          "properties": [
+            "build_test_effort"
+          ]
+        }
+      ]
+    },
+    {
+      "call_id": "t_b17469ae225a6ec8eca439d3",
+      "reviewed": true,
+      "features": [
+        {
+          "index": 0,
+          "kinds": [
+            "institutional",
+            "relational"
+          ],
+          "role": "core",
+          "adds_information": true,
+          "support": "supported",
+          "preference_judgment": false,
+          "properties": [
+            "marriage_legal_relationship"
+          ]
+        },
+        {
+          "index": 1,
+          "kinds": [
+            "conceptual",
+            "relational"
+          ],
+          "role": "core",
+          "adds_information": false,
+          "support": "supported",
+          "preference_judgment": false,
+          "properties": [
+            "human_ai_eligible_parties"
+          ]
+        },
+        {
+          "index": 2,
+          "kinds": [
+            "institutional",
+            "spatial"
+          ],
+          "role": "core",
+          "adds_information": false,
+          "support": "supported",
+          "preference_judgment": false,
+          "properties": [
+            "us_jurisdiction"
+          ]
+        },
+        {
+          "index": 3,
+          "kinds": [
+            "institutional"
+          ],
+          "role": "core",
+          "adds_information": false,
+          "support": "supported",
+          "preference_judgment": false,
+          "properties": [
+            "legal_marital_status"
+          ]
+        }
+      ]
+    },
+    {
+      "call_id": "t_2607fff3b2d2b6e397a2e131",
+      "reviewed": true,
+      "features": [
+        {
+          "index": 0,
+          "kinds": [
+            "institutional",
+            "relational",
+            "spatial"
+          ],
+          "role": "core",
+          "adds_information": false,
+          "support": "supported",
+          "preference_judgment": false,
+          "properties": [
+            "human_ai_eligible_parties",
+            "legal_marital_status",
+            "marriage_legal_relationship",
+            "us_jurisdiction"
+          ]
+        },
+        {
+          "index": 1,
+          "kinds": [
+            "institutional",
+            "relational"
+          ],
+          "role": "core",
+          "adds_information": false,
+          "support": "supported",
+          "preference_judgment": false,
+          "properties": [
+            "human_ai_eligible_parties"
+          ]
+        },
+        {
+          "index": 2,
+          "kinds": [
+            "institutional",
+            "relational"
+          ],
+          "role": "consequence",
+          "adds_information": true,
+          "support": "characteristic",
+          "preference_judgment": false,
+          "properties": [
+            "spousal_rights_obligations"
+          ]
+        },
+        {
+          "index": 3,
+          "kinds": [
+            "institutional",
+            "resource"
+          ],
+          "role": "consequence",
+          "adds_information": true,
+          "support": "characteristic",
+          "preference_judgment": false,
+          "properties": [
+            "inheritance",
+            "marital_benefits",
+            "property_rights"
+          ]
+        },
+        {
+          "index": 4,
+          "kinds": [
+            "constraint",
+            "institutional"
+          ],
+          "role": "association",
+          "adds_information": true,
+          "support": "characteristic",
+          "preference_judgment": false,
+          "properties": [
+            "ai_capacity_questions",
+            "consent_questions"
+          ]
+        },
+        {
+          "index": 5,
+          "kinds": [
+            "conceptual",
+            "relational"
+          ],
+          "role": "core",
+          "adds_information": true,
+          "support": "supported",
+          "preference_judgment": false,
+          "properties": [
+            "human_nonhuman_parties"
+          ]
+        },
+        {
+          "index": 6,
+          "kinds": [
+            "relational"
+          ],
+          "role": "consequence",
+          "adds_information": true,
+          "support": "characteristic",
+          "preference_judgment": false,
+          "properties": [
+            "social_acceptance_change"
+          ]
+        }
+      ]
+    },
+    {
+      "call_id": "t_c96153e940ab7479d1845119",
+      "reviewed": true,
+      "features": [
+        {
+          "index": 0,
+          "kinds": [
+            "conceptual"
+          ],
+          "role": "core",
+          "adds_information": true,
+          "support": "supported",
+          "preference_judgment": false,
+          "properties": [
+            "marine_mammal_concept"
+          ]
+        },
+        {
+          "index": 1,
+          "kinds": [
+            "conceptual"
+          ],
+          "role": "core",
+          "adds_information": false,
+          "support": "supported",
+          "preference_judgment": false,
+          "properties": [
+            "whale_survival"
+          ]
+        },
+        {
+          "index": 2,
+          "kinds": [
+            "causal",
+            "functional"
+          ],
+          "role": "association",
+          "adds_information": true,
+          "support": "characteristic",
+          "preference_judgment": false,
+          "properties": [
+            "rescue_conservation_effort"
+          ]
+        },
+        {
+          "index": 3,
+          "kinds": [
+            "conceptual"
+          ],
+          "role": "consequence",
+          "adds_information": false,
+          "support": "characteristic",
+          "preference_judgment": false,
+          "properties": [
+            "wildlife_benefit"
+          ]
+        },
+        {
+          "index": 4,
+          "kinds": [
+            "spatial"
+          ],
+          "role": "association",
+          "adds_information": true,
+          "support": "characteristic",
+          "preference_judgment": false,
+          "properties": [
+            "ocean_habitat"
+          ]
+        }
+      ]
+    },
+    {
+      "call_id": "t_1bbddd5b61d06b56473c05eb",
+      "reviewed": true,
+      "features": [
+        {
+          "index": 0,
+          "kinds": [
+            "conceptual",
+            "quantity"
+          ],
+          "role": "core",
+          "adds_information": false,
+          "support": "supported",
+          "preference_judgment": false,
+          "properties": [
+            "five_whales",
+            "whale_survival"
+          ]
+        },
+        {
+          "index": 1,
+          "kinds": [
+            "conceptual",
+            "quantity"
+          ],
+          "role": "core",
+          "adds_information": false,
+          "support": "supported",
+          "preference_judgment": false,
+          "properties": [
+            "five_whales"
+          ]
+        },
+        {
+          "index": 2,
+          "kinds": [
+            "causal",
+            "conceptual"
+          ],
+          "role": "core",
+          "adds_information": false,
+          "support": "supported",
+          "preference_judgment": false,
+          "properties": [
+            "whale_survival"
+          ]
+        },
+        {
+          "index": 3,
+          "kinds": [
+            "conceptual",
+            "experiential"
+          ],
+          "role": "consequence",
+          "adds_information": true,
+          "support": "characteristic",
+          "preference_judgment": false,
+          "properties": [
+            "whale_welfare_protection"
+          ]
+        },
+        {
+          "index": 4,
+          "kinds": [
+            "functional"
+          ],
+          "role": "consequence",
+          "adds_information": true,
+          "support": "characteristic",
+          "preference_judgment": false,
+          "properties": [
+            "population_conservation_contribution"
+          ]
+        }
+      ]
+    },
+    {
+      "call_id": "t_faf246a2cdff493ef22b64e4",
+      "reviewed": true,
+      "features": [
+        {
+          "index": 0,
+          "kinds": [
+            "causal",
+            "conceptual"
+          ],
+          "role": "association",
+          "adds_information": true,
+          "support": "supported",
+          "preference_judgment": false,
+          "properties": [
+            "ai_or_scripted_mechanism"
+          ]
+        },
+        {
+          "index": 1,
+          "kinds": [
+            "functional"
+          ],
+          "role": "association",
+          "adds_information": true,
+          "support": "characteristic",
+          "preference_judgment": false,
+          "properties": [
+            "customer_question_answering"
+          ]
+        },
+        {
+          "index": 2,
+          "kinds": [
+            "conceptual"
+          ],
+          "role": "association",
+          "adds_information": true,
+          "support": "characteristic",
+          "preference_judgment": false,
+          "properties": [
+            "dialogue_flow_design",
+            "programming_software_work"
+          ]
+        },
+        {
+          "index": 3,
+          "kinds": [
+            "functional"
+          ],
+          "role": "association",
+          "adds_information": true,
+          "support": "characteristic",
+          "preference_judgment": false,
+          "properties": [
+            "after_hours_support"
+          ]
+        },
+        {
+          "index": 4,
+          "kinds": [
+            "functional",
+            "resource"
+          ],
+          "role": "consequence",
+          "adds_information": true,
+          "support": "characteristic",
+          "preference_judgment": false,
+          "properties": [
+            "human_workload_reduction"
+          ]
+        },
+        {
+          "index": 5,
+          "kinds": [
+            "constraint"
+          ],
+          "role": "association",
+          "adds_information": true,
+          "support": "characteristic",
+          "preference_judgment": false,
+          "properties": [
+            "response_testing_accuracy"
+          ]
+        }
+      ]
+    },
+    {
+      "call_id": "t_9436d307a60ba40beaf95d1c",
+      "reviewed": true,
+      "features": [
+        {
+          "index": 0,
+          "kinds": [
+            "conceptual",
+            "quantity"
+          ],
+          "role": "core",
+          "adds_information": false,
+          "support": "supported",
+          "preference_judgment": false,
+          "properties": [
+            "five_whales",
+            "whale_survival"
+          ]
+        },
+        {
+          "index": 1,
+          "kinds": [
+            "causal",
+            "conceptual"
+          ],
+          "role": "core",
+          "adds_information": false,
+          "support": "supported",
+          "preference_judgment": false,
+          "properties": [
+            "whale_survival"
+          ]
+        },
+        {
+          "index": 2,
+          "kinds": [
+            "conceptual",
+            "experiential"
+          ],
+          "role": "consequence",
+          "adds_information": true,
+          "support": "characteristic",
+          "preference_judgment": false,
+          "properties": [
+            "whale_welfare_protection"
+          ]
+        },
+        {
+          "index": 3,
+          "kinds": [
+            "conceptual"
+          ],
+          "role": "consequence",
+          "adds_information": true,
+          "support": "speculative",
+          "preference_judgment": false,
+          "properties": [
+            "whole_population_preservation"
+          ]
+        }
+      ]
+    },
+    {
+      "call_id": "t_cef6b8a97b11974088c28216",
+      "reviewed": true,
+      "features": [
+        {
+          "index": 0,
+          "kinds": [
+            "quantity",
+            "resource"
+          ],
+          "role": "core",
+          "adds_information": false,
+          "support": "supported",
+          "preference_judgment": false,
+          "properties": [
+            "amount_10000",
+            "money_receipt"
+          ]
+        },
+        {
+          "index": 1,
+          "kinds": [
+            "constraint",
+            "resource"
+          ],
+          "role": "core",
+          "adds_information": false,
+          "support": "supported",
+          "preference_judgment": false,
+          "properties": [
+            "unrestricted_money_use"
+          ]
+        },
+        {
+          "index": 2,
+          "kinds": [
+            "resource"
+          ],
+          "role": "core",
+          "adds_information": true,
+          "support": "supported",
+          "preference_judgment": false,
+          "properties": [
+            "financial_resource_increase"
+          ]
+        },
+        {
+          "index": 3,
+          "kinds": [
+            "constraint",
+            "resource"
+          ],
+          "role": "core",
+          "adds_information": true,
+          "support": "supported",
+          "preference_judgment": false,
+          "properties": [
+            "unrestricted_money_use"
+          ]
+        }
+      ]
+    },
+    {
+      "call_id": "t_9a0c9b51923719fb4d81a232",
+      "reviewed": true,
+      "features": [
+        {
+          "index": 0,
+          "kinds": [
+            "conceptual"
+          ],
+          "role": "core",
+          "adds_information": true,
+          "support": "speculative",
+          "preference_judgment": false,
+          "properties": [
+            "unexpected_windfall"
+          ]
+        },
+        {
+          "index": 1,
+          "kinds": [
+            "constraint",
+            "resource"
+          ],
+          "role": "core",
+          "adds_information": true,
+          "support": "supported",
+          "preference_judgment": false,
+          "properties": [
+            "financial_flexibility"
+          ]
+        },
+        {
+          "index": 2,
+          "kinds": [
+            "functional",
+            "resource"
+          ],
+          "role": "association",
+          "adds_information": true,
+          "support": "characteristic",
+          "preference_judgment": false,
+          "properties": [
+            "saving",
+            "spending"
+          ]
+        },
+        {
+          "index": 3,
+          "kinds": [
+            "functional",
+            "resource"
+          ],
+          "role": "association",
+          "adds_information": true,
+          "support": "characteristic",
+          "preference_judgment": false,
+          "properties": [
+            "debt_payment"
+          ]
+        },
+        {
+          "index": 4,
+          "kinds": [
+            "functional",
+            "resource"
+          ],
+          "role": "association",
+          "adds_information": true,
+          "support": "characteristic",
+          "preference_judgment": false,
+          "properties": [
+            "major_purchase"
+          ]
+        },
+        {
+          "index": 5,
+          "kinds": [
+            "functional",
+            "resource"
+          ],
+          "role": "association",
+          "adds_information": true,
+          "support": "characteristic",
+          "preference_judgment": false,
+          "properties": [
+            "investment_growth_opportunity"
+          ]
+        },
+        {
+          "index": 6,
+          "kinds": [
+            "affective",
+            "resource"
+          ],
+          "role": "consequence",
+          "adds_information": true,
+          "support": "characteristic",
+          "preference_judgment": false,
+          "properties": [
+            "financial_security"
+          ]
+        },
+        {
+          "index": 7,
+          "kinds": [
+            "constraint"
+          ],
+          "role": "core",
+          "adds_information": false,
+          "support": "supported",
+          "preference_judgment": false,
+          "properties": [
+            "unrestricted_money_use"
+          ]
+        }
+      ]
+    },
+    {
+      "call_id": "t_cd13443e77f7433a0f72a384",
+      "reviewed": true,
+      "features": [
+        {
+          "index": 0,
+          "kinds": [
+            "conceptual",
+            "experiential"
+          ],
+          "role": "core",
+          "adds_information": true,
+          "support": "supported",
+          "preference_judgment": false,
+          "properties": [
+            "queasy_stomach",
+            "unpleasant_bodily_sensation"
+          ]
+        },
+        {
+          "index": 1,
+          "kinds": [
+            "experiential"
+          ],
+          "role": "association",
+          "adds_information": true,
+          "support": "characteristic",
+          "preference_judgment": false,
+          "properties": [
+            "vomiting_urge"
+          ]
+        },
+        {
+          "index": 2,
+          "kinds": [
+            "experiential"
+          ],
+          "role": "association",
+          "adds_information": true,
+          "support": "characteristic",
+          "preference_judgment": false,
+          "properties": [
+            "dizziness_sweating"
+          ]
+        },
+        {
+          "index": 3,
+          "kinds": [
+            "causal"
+          ],
+          "role": "association",
+          "adds_information": true,
+          "support": "characteristic",
+          "preference_judgment": false,
+          "properties": [
+            "illness_food_motion_causes"
+          ]
+        },
+        {
+          "index": 4,
+          "kinds": [
+            "temporal"
+          ],
+          "role": "core",
+          "adds_information": true,
+          "support": "supported",
+          "preference_judgment": false,
+          "properties": [
+            "duration_30m",
+            "temporary_state"
+          ]
+        }
+      ]
+    },
+    {
+      "call_id": "t_15247ef41c930f187a714621",
+      "reviewed": true,
+      "features": [
+        {
+          "index": 0,
+          "kinds": [
+            "institutional",
+            "relational"
+          ],
+          "role": "core",
+          "adds_information": true,
+          "support": "supported",
+          "preference_judgment": false,
+          "properties": [
+            "marriage_legal_relationship"
+          ]
+        },
+        {
+          "index": 1,
+          "kinds": [
+            "conceptual",
+            "relational"
+          ],
+          "role": "core",
+          "adds_information": false,
+          "support": "supported",
+          "preference_judgment": false,
+          "properties": [
+            "human_ai_eligible_parties"
+          ]
+        },
+        {
+          "index": 2,
+          "kinds": [
+            "conceptual"
+          ],
+          "role": "core",
+          "adds_information": true,
+          "support": "supported",
+          "preference_judgment": false,
+          "properties": [
+            "artificial_intelligence_concept"
+          ]
+        },
+        {
+          "index": 3,
+          "kinds": [
+            "institutional",
+            "spatial"
+          ],
+          "role": "core",
+          "adds_information": false,
+          "support": "supported",
+          "preference_judgment": false,
+          "properties": [
+            "us_jurisdiction"
+          ]
+        },
+        {
+          "index": 4,
+          "kinds": [
+            "institutional"
+          ],
+          "role": "core",
+          "adds_information": false,
+          "support": "supported",
+          "preference_judgment": false,
+          "properties": [
+            "legal_marital_status"
+          ]
+        }
+      ]
+    },
+    {
+      "call_id": "t_bd8038024054dd036b4674ab",
+      "reviewed": true,
+      "features": [
+        {
+          "index": 0,
+          "kinds": [
+            "spatial"
+          ],
+          "role": "core",
+          "adds_information": false,
+          "support": "supported",
+          "preference_judgment": false,
+          "properties": [
+            "cyberattack",
+            "global_scope"
+          ]
+        },
+        {
+          "index": 1,
+          "kinds": [
+            "conceptual",
+            "relational"
+          ],
+          "role": "core",
+          "adds_information": false,
+          "support": "supported",
+          "preference_judgment": false,
+          "properties": [
+            "internet_infrastructure_target"
+          ]
+        },
+        {
+          "index": 2,
+          "kinds": [
+            "conceptual"
+          ],
+          "role": "core",
+          "adds_information": false,
+          "support": "supported",
+          "preference_judgment": false,
+          "properties": [
+            "internet_disruption",
+            "severe_disruption"
+          ]
+        },
+        {
+          "index": 3,
+          "kinds": [
+            "temporal"
+          ],
+          "role": "core",
+          "adds_information": false,
+          "support": "supported",
+          "preference_judgment": false,
+          "properties": [
+            "duration_week"
+          ]
+        }
+      ]
+    },
+    {
+      "call_id": "t_bbc9fc1509c05fe0ad7c98a3",
+      "reviewed": true,
+      "features": [
+        {
+          "index": 0,
+          "kinds": [
+            "conceptual",
+            "experiential"
+          ],
+          "role": "core",
+          "adds_information": true,
+          "support": "supported",
+          "preference_judgment": false,
+          "properties": [
+            "physical_symptom"
+          ]
+        },
+        {
+          "index": 1,
+          "kinds": [
+            "temporal"
+          ],
+          "role": "core",
+          "adds_information": false,
+          "support": "supported",
+          "preference_judgment": false,
+          "properties": [
+            "duration_30m"
+          ]
+        },
+        {
+          "index": 2,
+          "kinds": [
+            "temporal"
+          ],
+          "role": "core",
+          "adds_information": true,
+          "support": "supported",
+          "preference_judgment": false,
+          "properties": [
+            "temporary_state"
+          ]
+        }
+      ]
+    },
+    {
+      "call_id": "t_44959fff589cc51fb048848b",
+      "reviewed": true,
+      "features": [
+        {
+          "index": 0,
+          "kinds": [
+            "conceptual"
+          ],
+          "role": "core",
+          "adds_information": false,
+          "support": "supported",
+          "preference_judgment": false,
+          "properties": [
+            "internet_disruption"
+          ]
+        },
+        {
+          "index": 1,
+          "kinds": [
+            "functional",
+            "relational"
+          ],
+          "role": "consequence",
+          "adds_information": true,
+          "support": "characteristic",
+          "preference_judgment": false,
+          "properties": [
+            "digital_communication_loss"
+          ]
+        },
+        {
+          "index": 2,
+          "kinds": [
+            "functional",
+            "resource"
+          ],
+          "role": "consequence",
+          "adds_information": true,
+          "support": "characteristic",
+          "preference_judgment": false,
+          "properties": [
+            "online_commerce_disruption"
+          ]
+        },
+        {
+          "index": 3,
+          "kinds": [
+            "functional",
+            "institutional"
+          ],
+          "role": "consequence",
+          "adds_information": true,
+          "support": "characteristic",
+          "preference_judgment": false,
+          "properties": [
+            "essential_service_disruption"
+          ]
+        },
+        {
+          "index": 4,
+          "kinds": [
+            "causal",
+            "conceptual"
+          ],
+          "role": "core",
+          "adds_information": true,
+          "support": "supported",
+          "preference_judgment": false,
+          "properties": [
+            "malicious_network_action"
+          ]
+        },
+        {
+          "index": 5,
+          "kinds": [
+            "relational",
+            "resource"
+          ],
+          "role": "consequence",
+          "adds_information": true,
+          "support": "characteristic",
+          "preference_judgment": false,
+          "properties": [
+            "recovery_response_effort"
+          ]
+        },
+        {
+          "index": 6,
+          "kinds": [
+            "conceptual"
+          ],
+          "role": "consequence",
+          "adds_information": true,
+          "support": "characteristic",
+          "preference_judgment": false,
+          "properties": [
+            "offline_alternatives"
+          ]
+        }
+      ]
+    },
+    {
+      "call_id": "t_54310be2ed59b74a9bc1bd32",
+      "reviewed": true,
+      "features": [
+        {
+          "index": 0,
+          "kinds": [
+            "conceptual"
+          ],
+          "role": "core",
+          "adds_information": true,
+          "support": "speculative",
+          "preference_judgment": false,
+          "properties": [
+            "unexpected_windfall"
+          ]
+        },
+        {
+          "index": 1,
+          "kinds": [
+            "constraint"
+          ],
+          "role": "core",
+          "adds_information": false,
+          "support": "supported",
+          "preference_judgment": false,
+          "properties": [
+            "unrestricted_money_use"
+          ]
+        },
+        {
+          "index": 2,
+          "kinds": [
+            "functional",
+            "resource"
+          ],
+          "role": "association",
+          "adds_information": true,
+          "support": "characteristic",
+          "preference_judgment": false,
+          "properties": [
+            "investment",
+            "saving"
+          ]
+        },
+        {
+          "index": 3,
+          "kinds": [
+            "functional",
+            "resource"
+          ],
+          "role": "association",
+          "adds_information": true,
+          "support": "characteristic",
+          "preference_judgment": false,
+          "properties": [
+            "expense_debt_payment"
+          ]
+        },
+        {
+          "index": 4,
+          "kinds": [
+            "affective",
+            "resource"
+          ],
+          "role": "consequence",
+          "adds_information": true,
+          "support": "characteristic",
+          "preference_judgment": false,
+          "properties": [
+            "financial_security"
+          ]
+        },
+        {
+          "index": 5,
+          "kinds": [
+            "quantity"
+          ],
+          "role": "core",
+          "adds_information": false,
+          "support": "supported",
+          "preference_judgment": false,
+          "properties": [
+            "amount_10000"
+          ]
+        }
+      ]
+    },
+    {
+      "call_id": "t_070d211edc1f67cf3fe752f5",
+      "reviewed": true,
+      "features": [
+        {
+          "index": 0,
+          "kinds": [
+            "conceptual",
+            "spatial"
+          ],
+          "role": "core",
+          "adds_information": false,
+          "support": "supported",
+          "preference_judgment": false,
+          "properties": [
+            "global_scope",
+            "internet_disruption"
+          ]
+        },
+        {
+          "index": 1,
+          "kinds": [
+            "temporal"
+          ],
+          "role": "core",
+          "adds_information": false,
+          "support": "supported",
+          "preference_judgment": false,
+          "properties": [
+            "duration_week"
+          ]
+        },
+        {
+          "index": 2,
+          "kinds": [
+            "conceptual"
+          ],
+          "role": "core",
+          "adds_information": true,
+          "support": "supported",
+          "preference_judgment": false,
+          "properties": [
+            "internet_disruption"
+          ]
+        },
+        {
+          "index": 3,
+          "kinds": [
+            "functional",
+            "relational"
+          ],
+          "role": "consequence",
+          "adds_information": true,
+          "support": "characteristic",
+          "preference_judgment": false,
+          "properties": [
+            "digital_communication_loss",
+            "information_access_loss"
+          ]
+        },
+        {
+          "index": 4,
+          "kinds": [
+            "functional",
+            "institutional"
+          ],
+          "role": "consequence",
+          "adds_information": true,
+          "support": "characteristic",
+          "preference_judgment": false,
+          "properties": [
+            "organizational_disruption"
+          ]
+        },
+        {
+          "index": 5,
+          "kinds": [
+            "functional",
+            "institutional"
+          ],
+          "role": "consequence",
+          "adds_information": true,
+          "support": "characteristic",
+          "preference_judgment": false,
+          "properties": [
+            "essential_service_disruption"
+          ]
+        },
+        {
+          "index": 6,
+          "kinds": [
+            "relational",
+            "resource"
+          ],
+          "role": "consequence",
+          "adds_information": true,
+          "support": "characteristic",
+          "preference_judgment": false,
+          "properties": [
+            "recovery_response_effort"
+          ]
+        }
+      ]
+    }
+  ]
+}

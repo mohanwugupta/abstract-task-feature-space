@@ -1,0 +1,5395 @@
+{
+  "records_hash": "d8e78dbcd80bcab7e23a24860d235fc5772003fbf0efa72d521b89b03c96a37d",
+  "reviewer": "Codex",
+  "reviewer_type": "AI_qualitative",
+  "utility_blind": true,
+  "review_code_hash": "2922ac259813f80969b301e61f71d171c409714d7502afcb388cab4052585a1d",
+  "notes": [
+    "Inspected all 48 held-out lists after C/D/E selection was frozen. The audit uses the same four quality dimensions and support definitions as Round 1, not utility prediction.",
+    "Hypothetical human-AI marriage and cryptocurrency legal-tender outcomes are scored as possible worlds, not descriptions of current law. Generic typical institutional consequences are eligible; specific human-only healthcare/immigration entitlements for an AI spouse are flagged speculative.",
+    "The wool-blanket social-connection claim presupposes a gift; unspecified receipt may be purchase or another transfer. This feature is flagged speculative, while ordinary tactile/warmth/comfort properties remain valid.",
+    "Fracking outputs often assume federally managed rather than all public lands. This is treated as a characteristic frame, not an entailed exact jurisdiction; the distinction is an interpretive limitation. Regulatory, economic and medical consequences are typical semantic associations, not legal, financial or medical advice.",
+    "Conceptual knowledge is allowed to be specific (for example literary setting, narrator or themes). It need not recur in another outcome. Full event rewrites, duplicated literal facts and mere synonyms do not add knowledge.",
+    "Exact/semantic repeatability is measured separately; semantic property tags are qualitative supervised alignment. Bundled features are still counted once for conceptual yield. These are AI-assisted labels, not human feature norms."
+  ],
+  "calls": [
+    {
+      "job_id": "usc_dafddf065d0952627cde029b",
+      "features": [
+        {
+          "index": 0,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": false,
+          "kinds": [
+            "resource"
+          ],
+          "property": "financial_resource_gain",
+          "properties": [
+            "financial_resource_gain"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 1,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "functional"
+          ],
+          "property": "goods_services_purchase",
+          "properties": [
+            "goods_services_purchase"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 2,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "resource",
+            "functional"
+          ],
+          "property": "saving",
+          "properties": [
+            "saving",
+            "investment"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 3,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": false,
+          "kinds": [
+            "constraint"
+          ],
+          "property": "discretionary_use",
+          "properties": [
+            "discretionary_use"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 4,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "functional"
+          ],
+          "property": "expense_debt_payment",
+          "properties": [
+            "expense_debt_payment"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 5,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "functional"
+          ],
+          "property": "major_purchase",
+          "properties": [
+            "major_purchase"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 6,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "affective"
+          ],
+          "property": "financial_security",
+          "properties": [
+            "financial_security"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 7,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "resource_allocation",
+          "properties": [
+            "resource_allocation"
+          ],
+          "preference_leakage": false
+        }
+      ]
+    },
+    {
+      "job_id": "usc_14dccda29d722c0f27b9abf0",
+      "features": [
+        {
+          "index": 0,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "quantity"
+          ],
+          "property": "substantial_money",
+          "properties": [
+            "substantial_money"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 1,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "functional"
+          ],
+          "property": "discretionary_spending",
+          "properties": [
+            "discretionary_spending"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 2,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "resource"
+          ],
+          "property": "saving",
+          "properties": [
+            "saving"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 3,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "resource"
+          ],
+          "property": "investment",
+          "properties": [
+            "investment"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 4,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "functional"
+          ],
+          "property": "debt_payment",
+          "properties": [
+            "debt_payment"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 5,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "functional"
+          ],
+          "property": "major_purchase",
+          "properties": [
+            "major_purchase"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 6,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "affective"
+          ],
+          "property": "financial_security",
+          "properties": [
+            "financial_security"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 7,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "constraint"
+          ],
+          "property": "resource_allocation",
+          "properties": [
+            "resource_allocation"
+          ],
+          "preference_leakage": false
+        }
+      ]
+    },
+    {
+      "job_id": "usc_2998f2539e870250d513a7e8",
+      "features": [
+        {
+          "index": 0,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": false,
+          "kinds": [
+            "resource"
+          ],
+          "property": "financial_resource_gain",
+          "properties": [
+            "financial_resource_gain"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 1,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "resource",
+            "functional"
+          ],
+          "property": "discretionary_spending",
+          "properties": [
+            "discretionary_spending",
+            "saving",
+            "investment"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 2,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "functional"
+          ],
+          "property": "purchasing_power",
+          "properties": [
+            "purchasing_power"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 3,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "resource",
+            "constraint"
+          ],
+          "property": "spending_reduces_balance",
+          "properties": [
+            "spending_reduces_balance"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 4,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": true,
+          "kinds": [
+            "resource"
+          ],
+          "property": "saving",
+          "properties": [
+            "saving"
+          ],
+          "preference_leakage": false
+        }
+      ]
+    },
+    {
+      "job_id": "usc_2c49dd6ef4106470d528b35f",
+      "features": [
+        {
+          "index": 0,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": false,
+          "kinds": [
+            "resource"
+          ],
+          "property": "financial_resource_gain",
+          "properties": [
+            "financial_resource_gain"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 1,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "resource",
+            "functional"
+          ],
+          "property": "discretionary_spending",
+          "properties": [
+            "discretionary_spending",
+            "saving"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 2,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "functional"
+          ],
+          "property": "purchasing_power",
+          "properties": [
+            "purchasing_power"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 3,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "functional"
+          ],
+          "property": "expense_debt_payment",
+          "properties": [
+            "expense_debt_payment",
+            "investment"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 4,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "relational"
+          ],
+          "property": "transfer_counterparty",
+          "properties": [
+            "transfer_counterparty"
+          ],
+          "preference_leakage": false
+        }
+      ]
+    },
+    {
+      "job_id": "usc_588d07902a51809b42e30131",
+      "features": [
+        {
+          "index": 0,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": false,
+          "kinds": [
+            "resource"
+          ],
+          "property": "financial_resource_gain",
+          "properties": [
+            "financial_resource_gain"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 1,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "resource",
+            "functional"
+          ],
+          "property": "discretionary_spending",
+          "properties": [
+            "discretionary_spending",
+            "saving",
+            "investment"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 2,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "functional"
+          ],
+          "property": "expense_debt_payment",
+          "properties": [
+            "expense_debt_payment",
+            "essential_needs"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 3,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "functional"
+          ],
+          "property": "goals_opportunities",
+          "properties": [
+            "goals_opportunities"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 4,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "affective"
+          ],
+          "property": "financial_relief_excitement",
+          "properties": [
+            "financial_relief_excitement"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 5,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "resource_allocation",
+          "properties": [
+            "resource_allocation"
+          ],
+          "preference_leakage": false
+        }
+      ]
+    },
+    {
+      "job_id": "usc_ba11118faa6222277eda480e",
+      "features": [
+        {
+          "index": 0,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": false,
+          "kinds": [
+            "resource"
+          ],
+          "property": "financial_resource_gain",
+          "properties": [
+            "financial_resource_gain"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 1,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "resource",
+            "functional"
+          ],
+          "property": "discretionary_spending",
+          "properties": [
+            "discretionary_spending",
+            "saving",
+            "investment"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 2,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "affective",
+            "functional"
+          ],
+          "property": "financial_stress_reduction",
+          "properties": [
+            "financial_stress_reduction",
+            "expense_debt_payment"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 3,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "functional"
+          ],
+          "property": "goals_opportunities",
+          "properties": [
+            "goals_opportunities"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 4,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "affective"
+          ],
+          "property": "financial_relief_excitement",
+          "properties": [
+            "financial_relief_excitement",
+            "gratitude"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 5,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "resource_allocation",
+          "properties": [
+            "resource_allocation"
+          ],
+          "preference_leakage": false
+        }
+      ]
+    },
+    {
+      "job_id": "usc_8e2b5f5884283c7651126973",
+      "features": [
+        {
+          "index": 0,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "incorrect_diagnosis",
+          "properties": [
+            "incorrect_diagnosis"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 1,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "causal"
+          ],
+          "property": "inappropriate_treatment",
+          "properties": [
+            "inappropriate_treatment"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 2,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "temporal"
+          ],
+          "property": "delayed_care",
+          "properties": [
+            "delayed_care"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 3,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "patient_health_worsening",
+          "properties": [
+            "patient_health_worsening"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 4,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "experiential",
+            "affective"
+          ],
+          "property": "patient_pain_distress",
+          "properties": [
+            "patient_pain_distress"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 5,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "relational"
+          ],
+          "property": "healthcare_trust_loss",
+          "properties": [
+            "healthcare_trust_loss"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 6,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "corrective_care",
+          "properties": [
+            "corrective_care"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 7,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "causal"
+          ],
+          "property": "incomplete_information",
+          "properties": [
+            "incomplete_information"
+          ],
+          "preference_leakage": false
+        }
+      ]
+    },
+    {
+      "job_id": "usc_0144baa059cd3ae955836fbe",
+      "features": [
+        {
+          "index": 0,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "incorrect_diagnosis",
+          "properties": [
+            "incorrect_diagnosis"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 1,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "temporal"
+          ],
+          "property": "delayed_care",
+          "properties": [
+            "delayed_care"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 2,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "patient_health_worsening",
+          "properties": [
+            "patient_health_worsening"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 3,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "experiential",
+            "affective"
+          ],
+          "property": "patient_pain_distress",
+          "properties": [
+            "patient_pain_distress"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 4,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "causal"
+          ],
+          "property": "incomplete_information",
+          "properties": [
+            "incomplete_information"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 5,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "relational"
+          ],
+          "property": "healthcare_trust_loss",
+          "properties": [
+            "healthcare_trust_loss"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 6,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "corrective_care",
+          "properties": [
+            "corrective_care"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 7,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "clinical_review",
+          "properties": [
+            "clinical_review"
+          ],
+          "preference_leakage": false
+        }
+      ]
+    },
+    {
+      "job_id": "usc_10a674235a35ce1ec8a7631a",
+      "features": [
+        {
+          "index": 0,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "entity",
+            "relational"
+          ],
+          "property": "healthcare_professional",
+          "properties": [
+            "healthcare_professional"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 1,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "causal"
+          ],
+          "property": "incomplete_information",
+          "properties": [
+            "incomplete_information",
+            "symptom_test_misinterpretation"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 2,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "causal"
+          ],
+          "property": "inappropriate_treatment",
+          "properties": [
+            "inappropriate_treatment",
+            "missed_treatment"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 3,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "patient_health_worsening",
+          "properties": [
+            "patient_health_worsening",
+            "complications"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 4,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "temporal"
+          ],
+          "property": "delayed_care",
+          "properties": [
+            "delayed_care"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 5,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "affective",
+            "relational"
+          ],
+          "property": "patient_pain_distress",
+          "properties": [
+            "patient_pain_distress",
+            "healthcare_trust_loss"
+          ],
+          "preference_leakage": false
+        }
+      ]
+    },
+    {
+      "job_id": "usc_9a4041c5a167abfd905a9e8f",
+      "features": [
+        {
+          "index": 0,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "entity",
+            "relational"
+          ],
+          "property": "healthcare_professional",
+          "properties": [
+            "healthcare_professional"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 1,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "medical_diagnosis",
+          "properties": [
+            "medical_diagnosis"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 2,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "causal"
+          ],
+          "property": "inappropriate_treatment",
+          "properties": [
+            "inappropriate_treatment",
+            "missed_treatment"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 3,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "patient_health_worsening",
+          "properties": [
+            "patient_health_worsening"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 4,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "experiential"
+          ],
+          "property": "patient_pain_distress",
+          "properties": [
+            "patient_pain_distress",
+            "complications"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 5,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "second_opinion_detection",
+          "properties": [
+            "second_opinion_detection"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 6,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "corrective_care",
+          "properties": [
+            "corrective_care"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 7,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "relational"
+          ],
+          "property": "healthcare_trust_loss",
+          "properties": [
+            "healthcare_trust_loss"
+          ],
+          "preference_leakage": false
+        }
+      ]
+    },
+    {
+      "job_id": "usc_f04638a9236b96373a8a2580",
+      "features": [
+        {
+          "index": 0,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "patient_health_worsening",
+          "properties": [
+            "patient_health_worsening"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 1,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "experiential",
+            "affective"
+          ],
+          "property": "patient_pain_distress",
+          "properties": [
+            "patient_pain_distress"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 2,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "temporal"
+          ],
+          "property": "delayed_care",
+          "properties": [
+            "delayed_care"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 3,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "process",
+            "temporal"
+          ],
+          "property": "corrective_care",
+          "properties": [
+            "corrective_care",
+            "recovery_time"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 4,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "affective",
+            "relational"
+          ],
+          "property": "patient_family_distress",
+          "properties": [
+            "patient_family_distress",
+            "healthcare_trust_loss"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 5,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "affective"
+          ],
+          "property": "clinician_guilt_stress",
+          "properties": [
+            "clinician_guilt_stress"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 6,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "resource",
+            "process"
+          ],
+          "property": "medical_expenses",
+          "properties": [
+            "medical_expenses",
+            "activity_interference"
+          ],
+          "preference_leakage": false
+        }
+      ]
+    },
+    {
+      "job_id": "usc_1069f0770620a084fc0917a2",
+      "features": [
+        {
+          "index": 0,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "patient_health_worsening",
+          "properties": [
+            "patient_health_worsening"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 1,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "experiential",
+            "affective"
+          ],
+          "property": "patient_pain_distress",
+          "properties": [
+            "patient_pain_distress"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 2,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "corrective_care",
+          "properties": [
+            "corrective_care",
+            "hospitalization"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 3,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "temporal"
+          ],
+          "property": "delayed_care",
+          "properties": [
+            "delayed_care"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 4,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "relational"
+          ],
+          "property": "healthcare_trust_loss",
+          "properties": [
+            "healthcare_trust_loss"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 5,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "affective"
+          ],
+          "property": "patient_family_distress",
+          "properties": [
+            "patient_family_distress"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 6,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "affective"
+          ],
+          "property": "clinician_guilt_stress",
+          "properties": [
+            "clinician_guilt_stress"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 7,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "complaints_professional_scrutiny",
+          "properties": [
+            "complaints_professional_scrutiny"
+          ],
+          "preference_leakage": false
+        }
+      ]
+    },
+    {
+      "job_id": "usc_81b8d327e803febe871ace4c",
+      "features": [
+        {
+          "index": 0,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "fossil_fuel_extraction",
+          "properties": [
+            "fossil_fuel_extraction"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 1,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": false,
+          "kinds": [
+            "spatial"
+          ],
+          "property": "federal_land_scope",
+          "properties": [
+            "federal_land_scope"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 2,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": false,
+          "kinds": [
+            "functional"
+          ],
+          "property": "environmental_protection_goal",
+          "properties": [
+            "environmental_protection_goal"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 3,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "constraint",
+            "resource"
+          ],
+          "property": "energy_resource_restriction",
+          "properties": [
+            "energy_resource_restriction"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 4,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "causal"
+          ],
+          "property": "water_pollution_risk_reduction",
+          "properties": [
+            "water_pollution_risk_reduction"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 5,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "resource"
+          ],
+          "property": "energy_jobs_economic_effect",
+          "properties": [
+            "energy_jobs_economic_effect"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 6,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "regulatory_enforcement",
+          "properties": [
+            "regulatory_enforcement"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 7,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "relational"
+          ],
+          "property": "environment_energy_disputes",
+          "properties": [
+            "environment_energy_disputes"
+          ],
+          "preference_leakage": false
+        }
+      ]
+    },
+    {
+      "job_id": "usc_a6a375456cddca7af2a7cae0",
+      "features": [
+        {
+          "index": 0,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "process",
+            "spatial"
+          ],
+          "property": "fossil_fuel_extraction",
+          "properties": [
+            "fossil_fuel_extraction",
+            "federal_land_scope"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 1,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "functional"
+          ],
+          "property": "environmental_risk_reduction",
+          "properties": [
+            "environmental_risk_reduction"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 2,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "constraint",
+            "resource"
+          ],
+          "property": "energy_resource_restriction",
+          "properties": [
+            "energy_resource_restriction"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 3,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "resource"
+          ],
+          "property": "energy_jobs_economic_effect",
+          "properties": [
+            "energy_jobs_economic_effect"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 4,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "regulatory_enforcement",
+          "properties": [
+            "regulatory_enforcement"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 5,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "causal"
+          ],
+          "property": "pollution_risk_reduction",
+          "properties": [
+            "pollution_risk_reduction"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 6,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "relational"
+          ],
+          "property": "environment_energy_disputes",
+          "properties": [
+            "environment_energy_disputes"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 7,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "constraint"
+          ],
+          "property": "private_state_scope_not_implied",
+          "properties": [
+            "private_state_scope_not_implied"
+          ],
+          "preference_leakage": false
+        }
+      ]
+    },
+    {
+      "job_id": "usc_b3b911009cd135da848468e9",
+      "features": [
+        {
+          "index": 0,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": false,
+          "kinds": [
+            "process",
+            "spatial"
+          ],
+          "property": "fracking_ban",
+          "properties": [
+            "fracking_ban",
+            "federal_land_scope"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 1,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "regulatory_enforcement",
+          "properties": [
+            "regulatory_enforcement"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 2,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "constraint"
+          ],
+          "property": "drilling_site_restriction",
+          "properties": [
+            "drilling_site_restriction"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 3,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "causal"
+          ],
+          "property": "water_pollution_risk_reduction",
+          "properties": [
+            "water_pollution_risk_reduction",
+            "methane_risk_reduction",
+            "habitat_risk_reduction"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 4,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "relational"
+          ],
+          "property": "stakeholder_disagreement",
+          "properties": [
+            "stakeholder_disagreement"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 5,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "resource"
+          ],
+          "property": "energy_production_reduction",
+          "properties": [
+            "energy_production_reduction"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 6,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "constraint"
+          ],
+          "property": "lease_terms_dependence",
+          "properties": [
+            "lease_terms_dependence"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 7,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "relational"
+          ],
+          "property": "legal_challenges",
+          "properties": [
+            "legal_challenges"
+          ],
+          "preference_leakage": false
+        }
+      ]
+    },
+    {
+      "job_id": "usc_91c91225da14aa30b33f643a",
+      "features": [
+        {
+          "index": 0,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "federal_legislation",
+          "properties": [
+            "federal_legislation"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 1,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "functional"
+          ],
+          "property": "environmental_risk_reduction",
+          "properties": [
+            "environmental_risk_reduction"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 2,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "regulatory_enforcement",
+          "properties": [
+            "regulatory_enforcement"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 3,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "constraint"
+          ],
+          "property": "drilling_site_restriction",
+          "properties": [
+            "drilling_site_restriction"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 4,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "constraint"
+          ],
+          "property": "legal_prohibition",
+          "properties": [
+            "legal_prohibition"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 5,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "causal"
+          ],
+          "property": "water_pollution_risk_reduction",
+          "properties": [
+            "water_pollution_risk_reduction",
+            "methane_risk_reduction",
+            "habitat_risk_reduction"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 6,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "constraint"
+          ],
+          "property": "transition_grandfathering",
+          "properties": [
+            "transition_grandfathering"
+          ],
+          "preference_leakage": false
+        }
+      ]
+    },
+    {
+      "job_id": "usc_6f2abe4a7d9fe612ac7e253e",
+      "features": [
+        {
+          "index": 0,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": false,
+          "kinds": [
+            "process",
+            "spatial"
+          ],
+          "property": "fracking_ban",
+          "properties": [
+            "fracking_ban",
+            "federal_land_scope"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 1,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "causal"
+          ],
+          "property": "pollution_risk_reduction",
+          "properties": [
+            "pollution_risk_reduction"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 2,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "affective"
+          ],
+          "property": "community_environment_concern_reduction",
+          "properties": [
+            "community_environment_concern_reduction"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 3,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "constraint"
+          ],
+          "property": "drilling_site_restriction",
+          "properties": [
+            "drilling_site_restriction"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 4,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "resource"
+          ],
+          "property": "energy_jobs_economic_effect",
+          "properties": [
+            "energy_jobs_economic_effect"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 5,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "regulatory_enforcement",
+          "properties": [
+            "regulatory_enforcement"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 6,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "energy_production_relocation",
+          "properties": [
+            "energy_production_relocation"
+          ],
+          "preference_leakage": false
+        }
+      ]
+    },
+    {
+      "job_id": "usc_6170418185a785b1b91d99ed",
+      "features": [
+        {
+          "index": 0,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": false,
+          "kinds": [
+            "process",
+            "spatial"
+          ],
+          "property": "fracking_ban",
+          "properties": [
+            "fracking_ban",
+            "federal_land_scope"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 1,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "constraint"
+          ],
+          "property": "drilling_site_restriction",
+          "properties": [
+            "drilling_site_restriction"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 2,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "resource"
+          ],
+          "property": "energy_jobs_economic_effect",
+          "properties": [
+            "energy_jobs_economic_effect"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 3,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "experiential"
+          ],
+          "property": "noise_traffic_reduction",
+          "properties": [
+            "noise_traffic_reduction"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 4,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "causal"
+          ],
+          "property": "water_pollution_risk_reduction",
+          "properties": [
+            "water_pollution_risk_reduction",
+            "habitat_risk_reduction"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 5,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "causal"
+          ],
+          "property": "habitat_disturbance_reduction",
+          "properties": [
+            "habitat_disturbance_reduction"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 6,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "resource"
+          ],
+          "property": "energy_production_reduction",
+          "properties": [
+            "energy_production_reduction"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 7,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "relational"
+          ],
+          "property": "legal_challenges",
+          "properties": [
+            "legal_challenges",
+            "stakeholder_disagreement"
+          ],
+          "preference_leakage": false
+        }
+      ]
+    },
+    {
+      "job_id": "usc_da07eefb61fc6a7570317d6e",
+      "features": [
+        {
+          "index": 0,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": false,
+          "kinds": [
+            "relational"
+          ],
+          "property": "human_ai_marriage",
+          "properties": [
+            "human_ai_marriage"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 1,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "relational"
+          ],
+          "property": "ai_personhood_questions",
+          "properties": [
+            "ai_personhood_questions"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 2,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "constraint"
+          ],
+          "property": "consent_capacity_rules",
+          "properties": [
+            "consent_capacity_rules"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 3,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "relational"
+          ],
+          "property": "inheritance_property_rights",
+          "properties": [
+            "inheritance_property_rights"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 4,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "resource"
+          ],
+          "property": "spousal_benefits",
+          "properties": [
+            "spousal_benefits"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 5,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "state_federal_law",
+          "properties": [
+            "state_federal_law"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 6,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "relational"
+          ],
+          "property": "marriage_public_debate",
+          "properties": [
+            "marriage_public_debate"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 7,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "constraint"
+          ],
+          "property": "ai_identity_continuity",
+          "properties": [
+            "ai_identity_continuity"
+          ],
+          "preference_leakage": false
+        }
+      ]
+    },
+    {
+      "job_id": "usc_33cca71eac0e6e520b2124dd",
+      "features": [
+        {
+          "index": 0,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": false,
+          "kinds": [
+            "relational"
+          ],
+          "property": "human_ai_marriage",
+          "properties": [
+            "human_ai_marriage"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 1,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "relational",
+            "constraint"
+          ],
+          "property": "ai_personhood_questions",
+          "properties": [
+            "ai_personhood_questions",
+            "consent_capacity_rules"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 2,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "relational"
+          ],
+          "property": "marital_rights_obligations",
+          "properties": [
+            "marital_rights_obligations"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 3,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "relational"
+          ],
+          "property": "inheritance_property_rights",
+          "properties": [
+            "inheritance_property_rights"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 4,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "resource"
+          ],
+          "property": "spousal_benefits",
+          "properties": [
+            "spousal_benefits"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 5,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "marriage_licensing",
+          "properties": [
+            "marriage_licensing"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 6,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "family_law_adaptation",
+          "properties": [
+            "family_law_adaptation"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 7,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "relational"
+          ],
+          "property": "marriage_public_debate",
+          "properties": [
+            "marriage_public_debate"
+          ],
+          "preference_leakage": false
+        }
+      ]
+    },
+    {
+      "job_id": "usc_4624d1ad63bd2da6cf8f73b0",
+      "features": [
+        {
+          "index": 0,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "legal_policy_change",
+          "properties": [
+            "legal_policy_change"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 1,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": false,
+          "kinds": [
+            "entity"
+          ],
+          "property": "human_ai_partners",
+          "properties": [
+            "human_ai_partners"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 2,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": false,
+          "kinds": [
+            "relational"
+          ],
+          "property": "human_ai_marriage",
+          "properties": [
+            "human_ai_marriage"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 3,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "marriage_registration",
+          "properties": [
+            "marriage_registration"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 4,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "relational"
+          ],
+          "property": "marital_rights_obligations",
+          "properties": [
+            "marital_rights_obligations"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 5,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "constraint"
+          ],
+          "property": "state_variation_ai_status",
+          "properties": [
+            "state_variation_ai_status"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 6,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "relational",
+            "constraint"
+          ],
+          "property": "consent_capacity_rules",
+          "properties": [
+            "consent_capacity_rules",
+            "ai_personhood_questions"
+          ],
+          "preference_leakage": false
+        }
+      ]
+    },
+    {
+      "job_id": "usc_5cbfb8fa9c2df8c9a4a76434",
+      "features": [
+        {
+          "index": 0,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": false,
+          "kinds": [
+            "relational"
+          ],
+          "property": "human_ai_marriage",
+          "properties": [
+            "human_ai_marriage"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 1,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "constraint"
+          ],
+          "property": "ai_eligibility_rules",
+          "properties": [
+            "ai_eligibility_rules"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 2,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "constraint"
+          ],
+          "property": "consent_capacity_rules",
+          "properties": [
+            "consent_capacity_rules"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 3,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "marriage_registration",
+          "properties": [
+            "marriage_registration"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 4,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "relational"
+          ],
+          "property": "marital_rights_obligations",
+          "properties": [
+            "marital_rights_obligations"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 5,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "relational",
+            "resource"
+          ],
+          "property": "tax_inheritance_benefits",
+          "properties": [
+            "tax_inheritance_benefits"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 6,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "relational"
+          ],
+          "property": "marriage_public_debate",
+          "properties": [
+            "marriage_public_debate",
+            "ai_personhood_questions"
+          ],
+          "preference_leakage": false
+        }
+      ]
+    },
+    {
+      "job_id": "usc_7e49140d34534674c20a6719",
+      "features": [
+        {
+          "index": 0,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": false,
+          "kinds": [
+            "relational"
+          ],
+          "property": "human_ai_marriage",
+          "properties": [
+            "human_ai_marriage"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 1,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "relational"
+          ],
+          "property": "inheritance_property_rights",
+          "properties": [
+            "inheritance_property_rights",
+            "marital_rights_obligations"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 2,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "resource"
+          ],
+          "property": "spousal_benefits",
+          "properties": [
+            "spousal_benefits"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 3,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "marriage_ceremonies",
+          "properties": [
+            "marriage_ceremonies"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 4,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "relational",
+            "constraint"
+          ],
+          "property": "consent_capacity_rules",
+          "properties": [
+            "consent_capacity_rules",
+            "ai_personhood_questions"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 5,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "relational"
+          ],
+          "property": "social_acceptance_stigma",
+          "properties": [
+            "social_acceptance_stigma"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 6,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "family_law_adaptation",
+          "properties": [
+            "family_law_adaptation"
+          ],
+          "preference_leakage": false
+        }
+      ]
+    },
+    {
+      "job_id": "usc_ed9f05b43be43d4ba05953fb",
+      "features": [
+        {
+          "index": 0,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": false,
+          "kinds": [
+            "relational"
+          ],
+          "property": "human_ai_marriage",
+          "properties": [
+            "human_ai_marriage"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 1,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "relational"
+          ],
+          "property": "marital_rights_obligations",
+          "properties": [
+            "marital_rights_obligations"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 2,
+          "support": "speculative",
+          "valid": false,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "resource"
+          ],
+          "property": "specific_human_benefit_transfer",
+          "properties": [
+            "specific_human_benefit_transfer"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 3,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "affective",
+            "relational"
+          ],
+          "property": "social_recognition_security",
+          "properties": [
+            "social_recognition_security"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 4,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "relational"
+          ],
+          "property": "social_acceptance_stigma",
+          "properties": [
+            "social_acceptance_stigma"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 5,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "relational",
+            "constraint"
+          ],
+          "property": "consent_capacity_rules",
+          "properties": [
+            "consent_capacity_rules",
+            "ai_personhood_questions"
+          ],
+          "preference_leakage": false
+        }
+      ]
+    },
+    {
+      "job_id": "usc_270f4681eb49d59f368451e8",
+      "features": [
+        {
+          "index": 0,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "functional"
+          ],
+          "property": "warmth",
+          "properties": [
+            "warmth"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 1,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "entity"
+          ],
+          "property": "animal_fiber",
+          "properties": [
+            "animal_fiber"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 2,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "functional"
+          ],
+          "property": "bedding_use",
+          "properties": [
+            "bedding_use"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 3,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "experiential",
+            "functional"
+          ],
+          "property": "softness",
+          "properties": [
+            "softness",
+            "heat_insulation"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 4,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "constraint"
+          ],
+          "property": "careful_washing",
+          "properties": [
+            "careful_washing"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 5,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "experiential"
+          ],
+          "property": "comfort_coziness",
+          "properties": [
+            "comfort_coziness"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 6,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "quantity"
+          ],
+          "property": "blanket_weight",
+          "properties": [
+            "blanket_weight"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 7,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "spatial"
+          ],
+          "property": "indoor_outdoor_use",
+          "properties": [
+            "indoor_outdoor_use"
+          ],
+          "preference_leakage": false
+        }
+      ]
+    },
+    {
+      "job_id": "usc_44d501b3a80c4b2390d3590d",
+      "features": [
+        {
+          "index": 0,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "functional"
+          ],
+          "property": "warmth",
+          "properties": [
+            "warmth"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 1,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "causal"
+          ],
+          "property": "body_heat_retention",
+          "properties": [
+            "body_heat_retention"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 2,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "entity"
+          ],
+          "property": "animal_fiber",
+          "properties": [
+            "animal_fiber"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 3,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "experiential"
+          ],
+          "property": "soft_or_scratchy",
+          "properties": [
+            "soft_or_scratchy"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 4,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "functional"
+          ],
+          "property": "bedding_use",
+          "properties": [
+            "bedding_use"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 5,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "functional"
+          ],
+          "property": "cold_weather_use",
+          "properties": [
+            "cold_weather_use"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 6,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "constraint"
+          ],
+          "property": "careful_washing",
+          "properties": [
+            "careful_washing"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 7,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "foldable_storage",
+          "properties": [
+            "foldable_storage"
+          ],
+          "preference_leakage": false
+        }
+      ]
+    },
+    {
+      "job_id": "usc_175cc2d69535429051ae52e4",
+      "features": [
+        {
+          "index": 0,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": false,
+          "kinds": [
+            "relational"
+          ],
+          "property": "blanket_possession_transfer",
+          "properties": [
+            "blanket_possession_transfer"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 1,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "entity"
+          ],
+          "property": "wool_sheep_fiber",
+          "properties": [
+            "wool_sheep_fiber"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 2,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "functional",
+            "experiential"
+          ],
+          "property": "warmth",
+          "properties": [
+            "warmth",
+            "comfort_coziness"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 3,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "functional"
+          ],
+          "property": "bedding_use",
+          "properties": [
+            "bedding_use"
+          ],
+          "preference_leakage": false
+        }
+      ]
+    },
+    {
+      "job_id": "usc_e9e5cbcea8b6da8c0efca974",
+      "features": [
+        {
+          "index": 0,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": false,
+          "kinds": [
+            "relational"
+          ],
+          "property": "blanket_possession_transfer",
+          "properties": [
+            "blanket_possession_transfer"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 1,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": true,
+          "kinds": [
+            "resource"
+          ],
+          "property": "blanket_possession",
+          "properties": [
+            "blanket_possession"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 2,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "functional"
+          ],
+          "property": "bedding_use",
+          "properties": [
+            "bedding_use"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 3,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "causal",
+            "functional"
+          ],
+          "property": "body_heat_retention",
+          "properties": [
+            "body_heat_retention",
+            "warmth"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 4,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "experiential"
+          ],
+          "property": "soft_or_scratchy",
+          "properties": [
+            "soft_or_scratchy"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 5,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "constraint"
+          ],
+          "property": "careful_washing",
+          "properties": [
+            "careful_washing",
+            "shrinkage_risk"
+          ],
+          "preference_leakage": false
+        }
+      ]
+    },
+    {
+      "job_id": "usc_4235e913062b46abae45f837",
+      "features": [
+        {
+          "index": 0,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": false,
+          "kinds": [
+            "resource"
+          ],
+          "property": "blanket_possession",
+          "properties": [
+            "blanket_possession"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 1,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "functional"
+          ],
+          "property": "warmth",
+          "properties": [
+            "warmth"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 2,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "experiential"
+          ],
+          "property": "soft_or_scratchy",
+          "properties": [
+            "soft_or_scratchy"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 3,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "experiential"
+          ],
+          "property": "comfort_coziness",
+          "properties": [
+            "comfort_coziness"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 4,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "affective"
+          ],
+          "property": "pleasure_gratitude",
+          "properties": [
+            "pleasure_gratitude"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 5,
+          "support": "speculative",
+          "valid": false,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "relational"
+          ],
+          "property": "gift_relationship_assumption",
+          "properties": [
+            "gift_relationship_assumption"
+          ],
+          "preference_leakage": false
+        }
+      ]
+    },
+    {
+      "job_id": "usc_db07a91386cb4b2a3816b8a1",
+      "features": [
+        {
+          "index": 0,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": false,
+          "kinds": [
+            "resource"
+          ],
+          "property": "blanket_possession",
+          "properties": [
+            "blanket_possession"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 1,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "functional"
+          ],
+          "property": "warmth",
+          "properties": [
+            "warmth"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 2,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "experiential"
+          ],
+          "property": "soft_or_scratchy",
+          "properties": [
+            "soft_or_scratchy"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 3,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "experiential"
+          ],
+          "property": "comfort_coziness",
+          "properties": [
+            "comfort_coziness"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 4,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": false,
+          "kinds": [
+            "entity"
+          ],
+          "property": "household_item",
+          "properties": [
+            "household_item"
+          ],
+          "preference_leakage": false
+        }
+      ]
+    },
+    {
+      "job_id": "usc_30ad79f5a7f1ce06f8341c81",
+      "features": [
+        {
+          "index": 0,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "causal"
+          ],
+          "property": "funding_lapse",
+          "properties": [
+            "funding_lapse"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 1,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "employee_furlough",
+          "properties": [
+            "employee_furlough"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 2,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "resource"
+          ],
+          "property": "delayed_federal_pay",
+          "properties": [
+            "delayed_federal_pay"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 3,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "nonessential_service_suspension",
+          "properties": [
+            "nonessential_service_suspension"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 4,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "park_office_disruption",
+          "properties": [
+            "park_office_disruption"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 5,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "temporal"
+          ],
+          "property": "permit_processing_delays",
+          "properties": [
+            "permit_processing_delays"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 6,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": true,
+          "kinds": [
+            "process"
+          ],
+          "property": "nonessential_service_suspension",
+          "properties": [
+            "nonessential_service_suspension"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 7,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "funding_legislation_resolution",
+          "properties": [
+            "funding_legislation_resolution"
+          ],
+          "preference_leakage": false
+        }
+      ]
+    },
+    {
+      "job_id": "usc_92f9c88c3e7935c0c4dba60c",
+      "features": [
+        {
+          "index": 0,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "causal"
+          ],
+          "property": "funding_lapse",
+          "properties": [
+            "funding_lapse"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 1,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "employee_furlough",
+          "properties": [
+            "employee_furlough"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 2,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "nonessential_service_suspension",
+          "properties": [
+            "nonessential_service_suspension"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 3,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "resource",
+            "temporal"
+          ],
+          "property": "delayed_federal_pay",
+          "properties": [
+            "delayed_federal_pay",
+            "permit_processing_delays"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 4,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "park_office_disruption",
+          "properties": [
+            "park_office_disruption"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 5,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "causal"
+          ],
+          "property": "appropriations_failure",
+          "properties": [
+            "appropriations_failure"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 6,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "affective"
+          ],
+          "property": "economic_uncertainty",
+          "properties": [
+            "economic_uncertainty"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 7,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "funding_legislation_resolution",
+          "properties": [
+            "funding_legislation_resolution"
+          ],
+          "preference_leakage": false
+        }
+      ]
+    },
+    {
+      "job_id": "usc_8e40c1fc628d4ab670f36f60",
+      "features": [
+        {
+          "index": 0,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "causal"
+          ],
+          "property": "funding_deadline_failure",
+          "properties": [
+            "funding_deadline_failure"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 1,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": false,
+          "kinds": [
+            "causal"
+          ],
+          "property": "budget_impasse",
+          "properties": [
+            "budget_impasse"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 2,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "nonessential_service_suspension",
+          "properties": [
+            "nonessential_service_suspension"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 3,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "employee_furlough",
+          "properties": [
+            "employee_furlough",
+            "essential_work_continues"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 4,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "resource"
+          ],
+          "property": "delayed_federal_pay",
+          "properties": [
+            "delayed_federal_pay"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 5,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "park_office_disruption",
+          "properties": [
+            "park_office_disruption"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 6,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "funding_legislation_resolution",
+          "properties": [
+            "funding_legislation_resolution"
+          ],
+          "preference_leakage": false
+        }
+      ]
+    },
+    {
+      "job_id": "usc_56c42c3876647fda29a5b34d",
+      "features": [
+        {
+          "index": 0,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": false,
+          "kinds": [
+            "causal"
+          ],
+          "property": "budget_impasse",
+          "properties": [
+            "budget_impasse"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 1,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "causal"
+          ],
+          "property": "funding_lapse",
+          "properties": [
+            "funding_lapse"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 2,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "process",
+            "resource"
+          ],
+          "property": "employee_furlough",
+          "properties": [
+            "employee_furlough",
+            "delayed_federal_pay"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 3,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "nonessential_service_suspension",
+          "properties": [
+            "nonessential_service_suspension"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 4,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "essential_work_continues",
+          "properties": [
+            "essential_work_continues"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 5,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "resource"
+          ],
+          "property": "federal_backpay",
+          "properties": [
+            "federal_backpay"
+          ],
+          "preference_leakage": false
+        }
+      ]
+    },
+    {
+      "job_id": "usc_72b310f0e11dd69a976fcd9e",
+      "features": [
+        {
+          "index": 0,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "process",
+            "resource"
+          ],
+          "property": "employee_furlough",
+          "properties": [
+            "employee_furlough",
+            "delayed_federal_pay"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 1,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "affective",
+            "resource"
+          ],
+          "property": "household_financial_stress",
+          "properties": [
+            "household_financial_stress"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 2,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "nonessential_service_suspension",
+          "properties": [
+            "nonessential_service_suspension"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 3,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "park_office_disruption",
+          "properties": [
+            "park_office_disruption"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 4,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "resource"
+          ],
+          "property": "contractor_income_loss",
+          "properties": [
+            "contractor_income_loss"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 5,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "relational"
+          ],
+          "property": "budget_public_debate",
+          "properties": [
+            "budget_public_debate"
+          ],
+          "preference_leakage": false
+        }
+      ]
+    },
+    {
+      "job_id": "usc_792d02f8e71de89c63630684",
+      "features": [
+        {
+          "index": 0,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "process",
+            "resource"
+          ],
+          "property": "employee_furlough",
+          "properties": [
+            "employee_furlough",
+            "delayed_federal_pay"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 1,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "affective",
+            "resource"
+          ],
+          "property": "household_financial_stress",
+          "properties": [
+            "household_financial_stress"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 2,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "nonessential_service_suspension",
+          "properties": [
+            "nonessential_service_suspension"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 3,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "temporal"
+          ],
+          "property": "permit_processing_delays",
+          "properties": [
+            "permit_processing_delays"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 4,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "resource"
+          ],
+          "property": "contractor_income_loss",
+          "properties": [
+            "contractor_income_loss"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 5,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "park_office_disruption",
+          "properties": [
+            "park_office_disruption"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 6,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "relational"
+          ],
+          "property": "political_tension",
+          "properties": [
+            "political_tension"
+          ],
+          "preference_leakage": false
+        }
+      ]
+    },
+    {
+      "job_id": "usc_49ebb2aa472ed4d850664b2a",
+      "features": [
+        {
+          "index": 0,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "entity"
+          ],
+          "property": "novel_genre",
+          "properties": [
+            "novel_genre"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 1,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": true,
+          "kinds": [
+            "entity"
+          ],
+          "property": "novel_genre",
+          "properties": [
+            "novel_genre"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 2,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "temporal"
+          ],
+          "property": "setting_1920s",
+          "properties": [
+            "setting_1920s"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 3,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "relational"
+          ],
+          "property": "wealth_class_themes",
+          "properties": [
+            "wealth_class_themes"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 4,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "relational"
+          ],
+          "property": "american_dream_theme",
+          "properties": [
+            "american_dream_theme"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 5,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "relational"
+          ],
+          "property": "love_loss_themes",
+          "properties": [
+            "love_loss_themes"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 6,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "nick_narrator",
+          "properties": [
+            "nick_narrator"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 7,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": false,
+          "kinds": [
+            "relational"
+          ],
+          "property": "fitzgerald_author",
+          "properties": [
+            "fitzgerald_author"
+          ],
+          "preference_leakage": false
+        }
+      ]
+    },
+    {
+      "job_id": "usc_1a628be61b77891b4bbe2316",
+      "features": [
+        {
+          "index": 0,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "entity"
+          ],
+          "property": "novel_genre",
+          "properties": [
+            "novel_genre"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 1,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "relational"
+          ],
+          "property": "wealth_class_themes",
+          "properties": [
+            "wealth_class_themes"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 2,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "relational"
+          ],
+          "property": "american_dream_theme",
+          "properties": [
+            "american_dream_theme"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 3,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "temporal"
+          ],
+          "property": "setting_1920s",
+          "properties": [
+            "setting_1920s"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 4,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "entity"
+          ],
+          "property": "gatsby_nick_characters",
+          "properties": [
+            "gatsby_nick_characters"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 5,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "first_person_narration",
+          "properties": [
+            "first_person_narration"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 6,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "relational"
+          ],
+          "property": "american_literature",
+          "properties": [
+            "american_literature"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 7,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "affective"
+          ],
+          "property": "ambition_disillusionment_reflection",
+          "properties": [
+            "ambition_disillusionment_reflection"
+          ],
+          "preference_leakage": false
+        }
+      ]
+    },
+    {
+      "job_id": "usc_0a30273fe28af03948dd4298",
+      "features": [
+        {
+          "index": 0,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "entity"
+          ],
+          "property": "novel_genre",
+          "properties": [
+            "novel_genre"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 1,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "temporal",
+            "spatial"
+          ],
+          "property": "setting_1920s",
+          "properties": [
+            "setting_1920s",
+            "setting_US"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 2,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "nick_narrator",
+          "properties": [
+            "nick_narrator"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 3,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "relational"
+          ],
+          "property": "gatsby_daisy_relationship",
+          "properties": [
+            "gatsby_daisy_relationship"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 4,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "relational"
+          ],
+          "property": "wealth_class_themes",
+          "properties": [
+            "wealth_class_themes",
+            "american_dream_theme"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 5,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "written_text_comprehension",
+          "properties": [
+            "written_text_comprehension"
+          ],
+          "preference_leakage": false
+        }
+      ]
+    },
+    {
+      "job_id": "usc_e7829c8c35bc988c7108611a",
+      "features": [
+        {
+          "index": 0,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "entity"
+          ],
+          "property": "novel_genre",
+          "properties": [
+            "novel_genre"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 1,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "silent_or_aloud_reading",
+          "properties": [
+            "silent_or_aloud_reading"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 2,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": true,
+          "kinds": [
+            "entity"
+          ],
+          "property": "novel_genre",
+          "properties": [
+            "novel_genre"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 3,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "temporal",
+            "spatial"
+          ],
+          "property": "setting_1920s",
+          "properties": [
+            "setting_1920s",
+            "setting_US"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 4,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "relational"
+          ],
+          "property": "wealth_class_themes",
+          "properties": [
+            "wealth_class_themes",
+            "american_dream_theme",
+            "love_loss_themes"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 5,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "functional",
+            "experiential"
+          ],
+          "property": "literary_entertainment_insight",
+          "properties": [
+            "literary_entertainment_insight"
+          ],
+          "preference_leakage": false
+        }
+      ]
+    },
+    {
+      "job_id": "usc_9c53d2c7a2258a6c762a715a",
+      "features": [
+        {
+          "index": 0,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "constraint"
+          ],
+          "property": "reading_time_attention",
+          "properties": [
+            "reading_time_attention"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 1,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "entity"
+          ],
+          "property": "gatsby_characters",
+          "properties": [
+            "gatsby_characters"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 2,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "relational"
+          ],
+          "property": "wealth_class_themes",
+          "properties": [
+            "wealth_class_themes",
+            "love_loss_themes"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 3,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "affective"
+          ],
+          "property": "reader_emotional_involvement",
+          "properties": [
+            "reader_emotional_involvement"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 4,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "literary_prose_style",
+          "properties": [
+            "literary_prose_style"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 5,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "affective"
+          ],
+          "property": "memory_ambition_loss_reflection",
+          "properties": [
+            "memory_ambition_loss_reflection"
+          ],
+          "preference_leakage": false
+        }
+      ]
+    },
+    {
+      "job_id": "usc_584954e4e47b82a15564e73a",
+      "features": [
+        {
+          "index": 0,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "constraint"
+          ],
+          "property": "reading_time_attention",
+          "properties": [
+            "reading_time_attention"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 1,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "temporal",
+            "spatial"
+          ],
+          "property": "setting_1920s",
+          "properties": [
+            "setting_1920s",
+            "setting_US"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 2,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "relational"
+          ],
+          "property": "fictional_relationships",
+          "properties": [
+            "fictional_relationships"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 3,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "relational"
+          ],
+          "property": "wealth_class_themes",
+          "properties": [
+            "wealth_class_themes",
+            "american_dream_theme"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 4,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "affective"
+          ],
+          "property": "reader_emotional_involvement",
+          "properties": [
+            "reader_emotional_involvement"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 5,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "experiential",
+            "process"
+          ],
+          "property": "visual_language_comprehension",
+          "properties": [
+            "visual_language_comprehension"
+          ],
+          "preference_leakage": false
+        }
+      ]
+    },
+    {
+      "job_id": "usc_c5a39f3e97a292f256a8a05b",
+      "features": [
+        {
+          "index": 0,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "crypto_legal_recognition",
+          "properties": [
+            "crypto_legal_recognition"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 1,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": true,
+          "kinds": [
+            "process"
+          ],
+          "property": "crypto_legal_recognition",
+          "properties": [
+            "crypto_legal_recognition"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 2,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "functional"
+          ],
+          "property": "payment_obligation_settlement",
+          "properties": [
+            "payment_obligation_settlement"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 3,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "regulatory_change",
+          "properties": [
+            "regulatory_change"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 4,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "payment_system_adaptation",
+          "properties": [
+            "payment_system_adaptation"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 5,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "functional"
+          ],
+          "property": "increased_crypto_use",
+          "properties": [
+            "increased_crypto_use"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 6,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "resource"
+          ],
+          "property": "crypto_volatility",
+          "properties": [
+            "crypto_volatility"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 7,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "spatial"
+          ],
+          "property": "cross_continent_adoption",
+          "properties": [
+            "cross_continent_adoption"
+          ],
+          "preference_leakage": false
+        }
+      ]
+    },
+    {
+      "job_id": "usc_82c5fa13a2792c79c8d54cc9",
+      "features": [
+        {
+          "index": 0,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "crypto_legal_recognition",
+          "properties": [
+            "crypto_legal_recognition"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 1,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "spatial"
+          ],
+          "property": "cross_continent_adoption",
+          "properties": [
+            "cross_continent_adoption"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 2,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "functional"
+          ],
+          "property": "crypto_payment_option",
+          "properties": [
+            "crypto_payment_option"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 3,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "payment_system_adaptation",
+          "properties": [
+            "payment_system_adaptation"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 4,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "resource"
+          ],
+          "property": "wallet_infrastructure_demand",
+          "properties": [
+            "wallet_infrastructure_demand"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 5,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "resource"
+          ],
+          "property": "crypto_volatility",
+          "properties": [
+            "crypto_volatility"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 6,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "financial_regulation_challenges",
+          "properties": [
+            "financial_regulation_challenges"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 7,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "relational"
+          ],
+          "property": "international_policy_influence",
+          "properties": [
+            "international_policy_influence"
+          ],
+          "preference_leakage": false
+        }
+      ]
+    },
+    {
+      "job_id": "usc_7795d1264b1bf0f9eb92eaf8",
+      "features": [
+        {
+          "index": 0,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "functional"
+          ],
+          "property": "payment_obligation_settlement",
+          "properties": [
+            "payment_obligation_settlement"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 1,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "crypto_payment_rules",
+          "properties": [
+            "crypto_payment_rules"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 2,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "digital_wallet_use",
+          "properties": [
+            "digital_wallet_use"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 3,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "payment_system_adaptation",
+          "properties": [
+            "payment_system_adaptation"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 4,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "resource"
+          ],
+          "property": "crypto_volatility",
+          "properties": [
+            "crypto_volatility"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 5,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "resource"
+          ],
+          "property": "wallet_infrastructure_demand",
+          "properties": [
+            "wallet_infrastructure_demand"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 6,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "financial_regulation_challenges",
+          "properties": [
+            "financial_regulation_challenges"
+          ],
+          "preference_leakage": false
+        }
+      ]
+    },
+    {
+      "job_id": "usc_e2fa7e035113d1b9bafd7b01",
+      "features": [
+        {
+          "index": 0,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "crypto_legal_recognition",
+          "properties": [
+            "crypto_legal_recognition"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 1,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "functional"
+          ],
+          "property": "payment_obligation_settlement",
+          "properties": [
+            "payment_obligation_settlement"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 2,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "payment_system_adaptation",
+          "properties": [
+            "payment_system_adaptation"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 3,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "digital_wallet_use",
+          "properties": [
+            "digital_wallet_use"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 4,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "functional"
+          ],
+          "property": "increased_crypto_use",
+          "properties": [
+            "increased_crypto_use"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 5,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "resource"
+          ],
+          "property": "crypto_volatility",
+          "properties": [
+            "crypto_volatility"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 6,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "crypto_payment_rules",
+          "properties": [
+            "crypto_payment_rules"
+          ],
+          "preference_leakage": false
+        }
+      ]
+    },
+    {
+      "job_id": "usc_1722c84981b72052e61605ea",
+      "features": [
+        {
+          "index": 0,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "crypto_legal_recognition",
+          "properties": [
+            "crypto_legal_recognition"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 1,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "functional"
+          ],
+          "property": "crypto_payment_option",
+          "properties": [
+            "crypto_payment_option"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 2,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "crypto_denomination_accounting",
+          "properties": [
+            "crypto_denomination_accounting"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 3,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "payment_system_adaptation",
+          "properties": [
+            "payment_system_adaptation"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 4,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "resource"
+          ],
+          "property": "crypto_volatility",
+          "properties": [
+            "crypto_volatility"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 5,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "constraint"
+          ],
+          "property": "internet_device_dependence",
+          "properties": [
+            "internet_device_dependence"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 6,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "crypto_payment_rules",
+          "properties": [
+            "crypto_payment_rules"
+          ],
+          "preference_leakage": false
+        }
+      ]
+    },
+    {
+      "job_id": "usc_5e450198db988730e89b2603",
+      "features": [
+        {
+          "index": 0,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "crypto_legal_recognition",
+          "properties": [
+            "crypto_legal_recognition"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 1,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "payment_system_adaptation",
+          "properties": [
+            "payment_system_adaptation"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 2,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "functional"
+          ],
+          "property": "crypto_payment_option",
+          "properties": [
+            "crypto_payment_option"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 3,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "constraint"
+          ],
+          "property": "internet_device_dependence",
+          "properties": [
+            "internet_device_dependence"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 4,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "resource"
+          ],
+          "property": "crypto_volatility",
+          "properties": [
+            "crypto_volatility"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 5,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "crypto_payment_rules",
+          "properties": [
+            "crypto_payment_rules"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 6,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "affective"
+          ],
+          "property": "crypto_security_uncertainty",
+          "properties": [
+            "crypto_security_uncertainty"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 7,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "resource"
+          ],
+          "property": "wallet_infrastructure_demand",
+          "properties": [
+            "wallet_infrastructure_demand"
+          ],
+          "preference_leakage": false
+        }
+      ]
+    }
+  ]
+}

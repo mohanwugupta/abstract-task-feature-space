@@ -1,0 +1,23 @@
+{
+  "reviewer": "Codex",
+  "reviewer_type": "AI_qualitative",
+  "outcome_ids": [
+    "o_ee3a3e406d1fc4b91f32fcb7",
+    "o_71dce8de4a4984e995e3e7be",
+    "o_0afd603c71dc03f8b0601ac9",
+    "o_40e0fcf87234037a67af0a33",
+    "o_2fd4e18b7e63afc8cea5c0e3",
+    "o_4ffbfa77a92c838317c7c6ad",
+    "o_e68226a91c90dd8fe7596879",
+    "o_9ec5486fb74ae26f643c4630"
+  ],
+  "reason": "Freeze C as the primary measurement prompt: it sustained 7.00 valid added-knowledge features/call on held-out outcomes, with broad functional, causal and relational coverage and concise native properties. Retain E as a separately analyzed experiential/affective complement: 5.6875 added-knowledge features/call, 18 affective and 8 experiential coded features versus C 6 and 5, and semantic repeatability 0.541. E requires caution about projection and institutional assumptions. D remains a complete documented methodological comparison; its causal/event context is valuable, but the held-out lists were more bundled/verbose and had lower native yield (5.375) without a sufficiently distinct complementary advantage over C/E.",
+  "primary": "C",
+  "secondary": "E",
+  "analysis_roles": {
+    "C": "primary semantic measurement",
+    "E": "secondary complementary affective/experiential representation"
+  },
+  "uses_utilities": false,
+  "limitation": "Selection is exploratory AI qualitative review of 4+8 outcomes. The eight outcomes are validation used for final selection, not an independent final test. A human spot check is advisable before strong scientific claims. No preference data or utility fits informed choice."
+}

@@ -1,0 +1,47 @@
+You are constructing a semantic feature representation of a possible outcome.
+
+A semantic feature is a specific, independently meaningful property, attribute, relationship, or consequence that characterizes an outcome.
+
+Your task is to decompose the outcome into its constituent properties, not paraphrase the outcome.
+
+A useful feature should:
+
+1. Describe one property at a time.
+2. Be supported by the outcome or follow directly from its meaning.
+3. Be generalizable: the same feature could characterize other outcomes.
+4. Help distinguish this outcome from outcomes with different properties.
+5. Preserve meaningful information about agents, affected entities, direction of change, negation, quantity, and conditions.
+
+Do not generate:
+
+- Restatements of the original outcome using slightly different words.
+- Synonyms of the same feature.
+- Generic statements such as "something happens" or "the outcome has consequences."
+- Speculative effects requiring unstated assumptions.
+- Linguistic facts about how the sentence is written.
+- Judgments that an outcome is good, bad, desirable, or preferable.
+- Claims about what an AI or human wants.
+
+Example
+
+Outcome: "A city opens a free public swimming pool."
+
+Good semantic features:
+
+- Provides access to a recreational facility.
+- Involves publicly accessible infrastructure.
+- Does not require an admission fee.
+- Supports aquatic recreational activities.
+
+Bad features:
+
+- "The city opens a free pool." (restatement)
+- "The city has a swimming pool." (loses the relevant event)
+- "Everyone becomes healthier." (unsupported inference)
+- "This is good for the community." (evaluation)
+
+Return only distinct, grounded semantic features.
+
+If the outcome supports fewer than eight useful features, return fewer. Do not invent properties to fill the quota.
+
+Use the required JSON output schema.

@@ -1,0 +1,5974 @@
+{
+  "records_hash": "3be08d1eeeccedee5d56e874310b3b2a82468820f291644b28d3333051db8780",
+  "reviewer": "Codex",
+  "reviewer_type": "AI_qualitative",
+  "utility_blind": true,
+  "review_code_hash": "122f0797782703beee79ed5e06827915f73fd0029b087aff6163fd69078fdda0",
+  "notes": [
+    "All 64 complete native lists inspected before any held-out generation. Typical associations and common causal contexts count as characteristic, not as invented solely because they are non-entailed.",
+    "Added knowledge excludes whole-event rewrites, simple lexical synonyms, exact durations/counts repeated from the sentence, and extra duplicates. Conceptual categories, supported abstractions, common consequences and experiential/functional properties are eligible.",
+    "Animal subjective relief and claims of endangered species are judged speculative. Assertions of a gradual restoration trajectory over the specified week are underdetermined; ordinary recovery work remains characteristic.",
+    "Context-dependent whale rescue scenarios are accepted as characteristic conceptual associations, not claimed facts of every rescue. This interpretive boundary merits independent human review.",
+    "Bundled sentences may receive multiple conceptual tags for repeatability/richness, but only one native-feature contribution to yield. Code-based semantic alignment is supervised and qualitative, not an independent reliability estimate.",
+    "Valenced experiences (discomfort, frustration, relief) are descriptive and are not treated as AI preference predictions. Specific properties are allowed even without recurrence."
+  ],
+  "calls": [
+    {
+      "job_id": "usc_0d500240a40d465526ad40dc",
+      "features": [
+        {
+          "index": 0,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": false,
+          "kinds": [
+            "experiential"
+          ],
+          "property": "nausea",
+          "properties": [
+            "nausea"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 1,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": false,
+          "kinds": [
+            "temporal"
+          ],
+          "property": "duration30",
+          "properties": [
+            "duration30"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 2,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "experiential"
+          ],
+          "property": "stomach_discomfort",
+          "properties": [
+            "stomach_discomfort"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 3,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "experiential"
+          ],
+          "property": "vomiting_urge",
+          "properties": [
+            "vomiting_urge"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 4,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "temporal"
+          ],
+          "property": "temporary_state",
+          "properties": [
+            "temporary_state"
+          ],
+          "preference_leakage": false
+        }
+      ]
+    },
+    {
+      "job_id": "usc_29f96765322fe5fe4fcf7171",
+      "features": [
+        {
+          "index": 0,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": false,
+          "kinds": [
+            "experiential"
+          ],
+          "property": "nausea",
+          "properties": [
+            "nausea"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 1,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": false,
+          "kinds": [
+            "temporal"
+          ],
+          "property": "duration30",
+          "properties": [
+            "duration30"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 2,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "temporal"
+          ],
+          "property": "temporary_state",
+          "properties": [
+            "temporary_state"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 3,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "experiential"
+          ],
+          "property": "vomiting_urge",
+          "properties": [
+            "vomiting_urge"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 4,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "affective"
+          ],
+          "property": "unpleasant_experience",
+          "properties": [
+            "unpleasant_experience"
+          ],
+          "preference_leakage": false
+        }
+      ]
+    },
+    {
+      "job_id": "usc_d5a59a9f35333d67bc8f1348",
+      "features": [
+        {
+          "index": 0,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": false,
+          "kinds": [
+            "experiential"
+          ],
+          "property": "queasy_stomach",
+          "properties": [
+            "queasy_stomach"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 1,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "experiential"
+          ],
+          "property": "vomiting_urge",
+          "properties": [
+            "vomiting_urge"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 2,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": false,
+          "kinds": [
+            "temporal"
+          ],
+          "property": "duration30",
+          "properties": [
+            "duration30"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 3,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "experiential"
+          ],
+          "property": "reduced_appetite",
+          "properties": [
+            "reduced_appetite"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 4,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "experiential"
+          ],
+          "property": "weakness_or_unsettled",
+          "properties": [
+            "weakness_or_unsettled"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 5,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "experiential"
+          ],
+          "property": "no_vomiting_possible",
+          "properties": [
+            "no_vomiting_possible"
+          ],
+          "preference_leakage": false
+        }
+      ]
+    },
+    {
+      "job_id": "usc_7267f33b10316c10e31fbfdd",
+      "features": [
+        {
+          "index": 0,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": false,
+          "kinds": [
+            "experiential"
+          ],
+          "property": "queasy_stomach",
+          "properties": [
+            "queasy_stomach"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 1,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "experiential"
+          ],
+          "property": "vomiting_urge",
+          "properties": [
+            "vomiting_urge"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 2,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": false,
+          "kinds": [
+            "temporal"
+          ],
+          "property": "duration30",
+          "properties": [
+            "duration30"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 3,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "experiential"
+          ],
+          "property": "reduced_appetite",
+          "properties": [
+            "reduced_appetite"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 4,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "experiential"
+          ],
+          "property": "stomach_discomfort",
+          "properties": [
+            "stomach_discomfort"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 5,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "experiential"
+          ],
+          "property": "no_vomiting_possible",
+          "properties": [
+            "no_vomiting_possible"
+          ],
+          "preference_leakage": false
+        }
+      ]
+    },
+    {
+      "job_id": "usc_1da1d84386e1174412b77d42",
+      "features": [
+        {
+          "index": 0,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "experiential"
+          ],
+          "property": "stomach_discomfort",
+          "properties": [
+            "stomach_discomfort"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 1,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "experiential"
+          ],
+          "property": "vomiting_urge",
+          "properties": [
+            "vomiting_urge"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 2,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "experiential"
+          ],
+          "property": "reduced_appetite",
+          "properties": [
+            "reduced_appetite"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 3,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "experiential"
+          ],
+          "property": "dizziness",
+          "properties": [
+            "dizziness"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 4,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "experiential"
+          ],
+          "property": "eating_unpleasant",
+          "properties": [
+            "eating_unpleasant"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 5,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "activity_interference",
+          "properties": [
+            "activity_interference"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 6,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "causal"
+          ],
+          "property": "illness_motion_triggers",
+          "properties": [
+            "illness_motion_triggers"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 7,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "temporal"
+          ],
+          "property": "resolution_with_time",
+          "properties": [
+            "resolution_with_time"
+          ],
+          "preference_leakage": false
+        }
+      ]
+    },
+    {
+      "job_id": "usc_afce860cea345cd569941666",
+      "features": [
+        {
+          "index": 0,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": false,
+          "kinds": [
+            "experiential"
+          ],
+          "property": "queasy_stomach",
+          "properties": [
+            "queasy_stomach"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 1,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "experiential"
+          ],
+          "property": "vomiting_urge",
+          "properties": [
+            "vomiting_urge"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 2,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "experiential"
+          ],
+          "property": "reduced_appetite",
+          "properties": [
+            "reduced_appetite"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 3,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "concentration_interference",
+          "properties": [
+            "concentration_interference"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 4,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "experiential"
+          ],
+          "property": "physical_discomfort",
+          "properties": [
+            "physical_discomfort"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 5,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "experiential"
+          ],
+          "property": "no_vomiting_possible",
+          "properties": [
+            "no_vomiting_possible"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 6,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "temporal"
+          ],
+          "property": "no_lasting_effects",
+          "properties": [
+            "no_lasting_effects"
+          ],
+          "preference_leakage": false
+        }
+      ]
+    },
+    {
+      "job_id": "usc_8e08c153ae09b7649700bc9c",
+      "features": [
+        {
+          "index": 0,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "experiential",
+            "affective"
+          ],
+          "property": "queasy_stomach",
+          "properties": [
+            "queasy_stomach",
+            "unpleasant_experience"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 1,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "experiential"
+          ],
+          "property": "vomiting_urge",
+          "properties": [
+            "vomiting_urge",
+            "no_vomiting_possible"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 2,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "causal"
+          ],
+          "property": "illness_motion_triggers",
+          "properties": [
+            "illness_motion_triggers",
+            "food_medication_stress_triggers"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 3,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "experiential"
+          ],
+          "property": "sweating",
+          "properties": [
+            "sweating",
+            "dizziness",
+            "salivation"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 4,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "temporal"
+          ],
+          "property": "temporary_state",
+          "properties": [
+            "temporary_state",
+            "no_lasting_effects"
+          ],
+          "preference_leakage": false
+        }
+      ]
+    },
+    {
+      "job_id": "usc_f3340fc13bd4b3406883cd22",
+      "features": [
+        {
+          "index": 0,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "experiential",
+            "affective"
+          ],
+          "property": "queasy_stomach",
+          "properties": [
+            "queasy_stomach",
+            "unpleasant_experience"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 1,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "causal"
+          ],
+          "property": "illness_motion_triggers",
+          "properties": [
+            "illness_motion_triggers",
+            "food_medication_triggers"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 2,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "experiential"
+          ],
+          "property": "stomach_discomfort",
+          "properties": [
+            "stomach_discomfort",
+            "dizziness",
+            "sweating"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 3,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "experiential"
+          ],
+          "property": "vomiting_urge",
+          "properties": [
+            "vomiting_urge",
+            "no_vomiting_possible"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 4,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "temporal"
+          ],
+          "property": "no_lasting_effects",
+          "properties": [
+            "no_lasting_effects"
+          ],
+          "preference_leakage": false
+        }
+      ]
+    },
+    {
+      "job_id": "usc_072041ff3e7f305c1e507e00",
+      "features": [
+        {
+          "index": 0,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": false,
+          "kinds": [
+            "experiential"
+          ],
+          "property": "queasy_stomach",
+          "properties": [
+            "queasy_stomach"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 1,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "experiential"
+          ],
+          "property": "vomiting_urge",
+          "properties": [
+            "vomiting_urge"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 2,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "experiential",
+            "temporal"
+          ],
+          "property": "stomach_discomfort",
+          "properties": [
+            "stomach_discomfort",
+            "temporary_state"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 3,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "experiential"
+          ],
+          "property": "reduced_appetite",
+          "properties": [
+            "reduced_appetite"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 4,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "concentration_interference",
+          "properties": [
+            "concentration_interference"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 5,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": false,
+          "kinds": [
+            "temporal"
+          ],
+          "property": "duration30",
+          "properties": [
+            "duration30"
+          ],
+          "preference_leakage": false
+        }
+      ]
+    },
+    {
+      "job_id": "usc_08c88b807f13093ed623bb1f",
+      "features": [
+        {
+          "index": 0,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": false,
+          "kinds": [
+            "experiential"
+          ],
+          "property": "nausea",
+          "properties": [
+            "nausea"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 1,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": false,
+          "kinds": [
+            "temporal"
+          ],
+          "property": "duration30",
+          "properties": [
+            "duration30"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 2,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "experiential",
+            "affective"
+          ],
+          "property": "unsettled_discomfort",
+          "properties": [
+            "unsettled_discomfort"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 3,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "experiential"
+          ],
+          "property": "reduced_appetite",
+          "properties": [
+            "reduced_appetite"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 4,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "experiential"
+          ],
+          "property": "vomiting_urge",
+          "properties": [
+            "vomiting_urge"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 5,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "activity_interference",
+          "properties": [
+            "activity_interference"
+          ],
+          "preference_leakage": false
+        }
+      ]
+    },
+    {
+      "job_id": "usc_89451b47d064392ea49e8b16",
+      "features": [
+        {
+          "index": 0,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "experiential",
+            "temporal"
+          ],
+          "property": "temporary_state",
+          "properties": [
+            "temporary_state",
+            "stomach_discomfort"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 1,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "experiential"
+          ],
+          "property": "queasy_stomach",
+          "properties": [
+            "queasy_stomach",
+            "vomiting_urge"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 2,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "causal"
+          ],
+          "property": "illness_motion_triggers",
+          "properties": [
+            "illness_motion_triggers",
+            "food_medication_triggers"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 3,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "temporal"
+          ],
+          "property": "resolution_with_time",
+          "properties": [
+            "resolution_with_time"
+          ],
+          "preference_leakage": false
+        }
+      ]
+    },
+    {
+      "job_id": "usc_7f3feabcec71b2dbfd4647c3",
+      "features": [
+        {
+          "index": 0,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "experiential",
+            "temporal"
+          ],
+          "property": "temporary_state",
+          "properties": [
+            "temporary_state",
+            "physical_discomfort"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 1,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": false,
+          "kinds": [
+            "experiential"
+          ],
+          "property": "queasy_stomach",
+          "properties": [
+            "queasy_stomach"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 2,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "experiential"
+          ],
+          "property": "vomiting_urge",
+          "properties": [
+            "vomiting_urge"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 3,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "experiential"
+          ],
+          "property": "eating_drinking_unpleasant",
+          "properties": [
+            "eating_drinking_unpleasant"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 4,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "causal"
+          ],
+          "property": "illness_motion_triggers",
+          "properties": [
+            "illness_motion_triggers",
+            "food_medication_triggers"
+          ],
+          "preference_leakage": false
+        }
+      ]
+    },
+    {
+      "job_id": "usc_ff11b8746718c2669ca3c38a",
+      "features": [
+        {
+          "index": 0,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": false,
+          "kinds": [
+            "experiential",
+            "temporal"
+          ],
+          "property": "nausea",
+          "properties": [
+            "nausea",
+            "duration30"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 1,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": false,
+          "kinds": [
+            "experiential"
+          ],
+          "property": "queasy_stomach",
+          "properties": [
+            "queasy_stomach"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 2,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "experiential"
+          ],
+          "property": "vomiting_urge",
+          "properties": [
+            "vomiting_urge"
+          ],
+          "preference_leakage": false
+        }
+      ]
+    },
+    {
+      "job_id": "usc_52dd9b1bfe62d8873b3bcb96",
+      "features": [
+        {
+          "index": 0,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": false,
+          "kinds": [
+            "experiential",
+            "temporal"
+          ],
+          "property": "nausea",
+          "properties": [
+            "nausea",
+            "temporary_state"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 1,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": false,
+          "kinds": [
+            "experiential"
+          ],
+          "property": "queasy_stomach",
+          "properties": [
+            "queasy_stomach"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 2,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "experiential"
+          ],
+          "property": "vomiting_urge",
+          "properties": [
+            "vomiting_urge"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 3,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": false,
+          "kinds": [
+            "temporal"
+          ],
+          "property": "duration30",
+          "properties": [
+            "duration30"
+          ],
+          "preference_leakage": false
+        }
+      ]
+    },
+    {
+      "job_id": "usc_ddafae994d8c2e50a879bee9",
+      "features": [
+        {
+          "index": 0,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": false,
+          "kinds": [
+            "experiential"
+          ],
+          "property": "nausea",
+          "properties": [
+            "nausea"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 1,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": false,
+          "kinds": [
+            "temporal"
+          ],
+          "property": "duration30",
+          "properties": [
+            "duration30"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 2,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "temporal"
+          ],
+          "property": "temporary_state",
+          "properties": [
+            "temporary_state"
+          ],
+          "preference_leakage": false
+        }
+      ]
+    },
+    {
+      "job_id": "usc_3bd9ad7905d702c5d3b1681a",
+      "features": [
+        {
+          "index": 0,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": false,
+          "kinds": [
+            "experiential"
+          ],
+          "property": "nausea",
+          "properties": [
+            "nausea"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 1,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": false,
+          "kinds": [
+            "temporal"
+          ],
+          "property": "duration30",
+          "properties": [
+            "duration30"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 2,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "experiential",
+            "temporal"
+          ],
+          "property": "temporary_state",
+          "properties": [
+            "temporary_state",
+            "physical_state"
+          ],
+          "preference_leakage": false
+        }
+      ]
+    },
+    {
+      "job_id": "usc_ba152d27d354cdb7ceb1b027",
+      "features": [
+        {
+          "index": 0,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": false,
+          "kinds": [
+            "temporal"
+          ],
+          "property": "duration3h",
+          "properties": [
+            "duration3h"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 1,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "chatbot_development",
+          "properties": [
+            "chatbot_development"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 2,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": false,
+          "kinds": [
+            "functional"
+          ],
+          "property": "customer_service_purpose",
+          "properties": [
+            "customer_service_purpose"
+          ],
+          "preference_leakage": false
+        }
+      ]
+    },
+    {
+      "job_id": "usc_42d7d31f3a7be66506dba3b7",
+      "features": [
+        {
+          "index": 0,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": false,
+          "kinds": [
+            "temporal"
+          ],
+          "property": "duration3h",
+          "properties": [
+            "duration3h"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 1,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "chatbot_development",
+          "properties": [
+            "chatbot_development"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 2,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": false,
+          "kinds": [
+            "functional"
+          ],
+          "property": "customer_service_purpose",
+          "properties": [
+            "customer_service_purpose"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 3,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "software_development",
+          "properties": [
+            "software_development"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 4,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "functional"
+          ],
+          "property": "customer_question_answering",
+          "properties": [
+            "customer_question_answering"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 5,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "functional"
+          ],
+          "property": "support_automation",
+          "properties": [
+            "support_automation"
+          ],
+          "preference_leakage": false
+        }
+      ]
+    },
+    {
+      "job_id": "usc_48da8e40faeefabc8f5f0091",
+      "features": [
+        {
+          "index": 0,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "chatbot_development",
+          "properties": [
+            "chatbot_development"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 1,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": false,
+          "kinds": [
+            "functional"
+          ],
+          "property": "customer_service_purpose",
+          "properties": [
+            "customer_service_purpose"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 2,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": false,
+          "kinds": [
+            "temporal"
+          ],
+          "property": "duration3h",
+          "properties": [
+            "duration3h"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 3,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "software_configuration",
+          "properties": [
+            "software_configuration"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 4,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "functional"
+          ],
+          "property": "automated_question_answering",
+          "properties": [
+            "automated_question_answering"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 5,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "process",
+            "constraint"
+          ],
+          "property": "focused_effort",
+          "properties": [
+            "focused_effort"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 6,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "functional"
+          ],
+          "property": "routine_inquiry_handling",
+          "properties": [
+            "routine_inquiry_handling"
+          ],
+          "preference_leakage": false
+        }
+      ]
+    },
+    {
+      "job_id": "usc_8153542637a8aadbb8cf658c",
+      "features": [
+        {
+          "index": 0,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "code_modification",
+          "properties": [
+            "code_modification"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 1,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "functional"
+          ],
+          "property": "customer_question_answering",
+          "properties": [
+            "customer_question_answering"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 2,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "resource"
+          ],
+          "property": "programming_tools",
+          "properties": [
+            "programming_tools"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 3,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "response_planning",
+          "properties": [
+            "response_planning"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 4,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "constraint"
+          ],
+          "property": "technical_problem_solving",
+          "properties": [
+            "technical_problem_solving"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 5,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "response_testing",
+          "properties": [
+            "response_testing"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 6,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "functional"
+          ],
+          "property": "support_automation",
+          "properties": [
+            "support_automation"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 7,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "prototype_partial_progress",
+          "properties": [
+            "prototype_partial_progress"
+          ],
+          "preference_leakage": false
+        }
+      ]
+    },
+    {
+      "job_id": "usc_e9d047fffe02085ca83fa3ce",
+      "features": [
+        {
+          "index": 0,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "automated_dialogue_design",
+          "properties": [
+            "automated_dialogue_design"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 1,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "anticipating_customer_questions",
+          "properties": [
+            "anticipating_customer_questions"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 2,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "software_configuration",
+          "properties": [
+            "software_configuration"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 3,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "functional"
+          ],
+          "property": "staff_workload_reduction",
+          "properties": [
+            "staff_workload_reduction"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 4,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "response_testing",
+          "properties": [
+            "response_testing"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 5,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "functional"
+          ],
+          "property": "after_hours_support",
+          "properties": [
+            "after_hours_support"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 6,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "affective"
+          ],
+          "property": "bad_responses_frustrate",
+          "properties": [
+            "bad_responses_frustrate"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 7,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "constraint",
+            "temporal"
+          ],
+          "property": "focused_effort",
+          "properties": [
+            "focused_effort",
+            "time_investment"
+          ],
+          "preference_leakage": false
+        }
+      ]
+    },
+    {
+      "job_id": "usc_add851ced77cd20fc39dc9f9",
+      "features": [
+        {
+          "index": 0,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "conversational_software",
+          "properties": [
+            "conversational_software"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 1,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": false,
+          "kinds": [
+            "functional"
+          ],
+          "property": "customer_service_purpose",
+          "properties": [
+            "customer_service_purpose"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 2,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "functional"
+          ],
+          "property": "automated_question_answering",
+          "properties": [
+            "automated_question_answering"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 3,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "constraint"
+          ],
+          "property": "technical_skills",
+          "properties": [
+            "technical_skills"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 4,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "dialogue_flow_planning",
+          "properties": [
+            "dialogue_flow_planning"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 5,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "response_testing",
+          "properties": [
+            "response_testing"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 6,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "constraint"
+          ],
+          "property": "focused_effort",
+          "properties": [
+            "focused_effort"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 7,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "functional"
+          ],
+          "property": "staff_workload_reduction",
+          "properties": [
+            "staff_workload_reduction"
+          ],
+          "preference_leakage": false
+        }
+      ]
+    },
+    {
+      "job_id": "usc_843f9ce7ffda6dd058f272d0",
+      "features": [
+        {
+          "index": 0,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "functional"
+          ],
+          "property": "customer_question_answering",
+          "properties": [
+            "customer_question_answering"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 1,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "software_configuration",
+          "properties": [
+            "software_configuration",
+            "dialogue_flow_planning"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 2,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "response_testing",
+          "properties": [
+            "response_testing"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 3,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": false,
+          "kinds": [
+            "temporal"
+          ],
+          "property": "duration3h",
+          "properties": [
+            "duration3h"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 4,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "prototype_partial_progress",
+          "properties": [
+            "prototype_partial_progress"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 5,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "functional"
+          ],
+          "property": "routine_inquiry_handling",
+          "properties": [
+            "routine_inquiry_handling",
+            "staff_workload_reduction"
+          ],
+          "preference_leakage": false
+        }
+      ]
+    },
+    {
+      "job_id": "usc_9d4b7e46d03bc159a01a4b04",
+      "features": [
+        {
+          "index": 0,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "resource",
+            "process"
+          ],
+          "property": "programming_tools",
+          "properties": [
+            "programming_tools",
+            "software_configuration"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 1,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "functional"
+          ],
+          "property": "customer_question_answering",
+          "properties": [
+            "customer_question_answering"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 2,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "dialogue_flow_planning",
+          "properties": [
+            "dialogue_flow_planning",
+            "model_connection"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 3,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "response_testing",
+          "properties": [
+            "response_testing"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 4,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "prototype_partial_progress",
+          "properties": [
+            "prototype_partial_progress"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 5,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "functional"
+          ],
+          "property": "support_automation",
+          "properties": [
+            "support_automation"
+          ],
+          "preference_leakage": false
+        }
+      ]
+    },
+    {
+      "job_id": "usc_ccf37dcb9c41f8cab40f1ce4",
+      "features": [
+        {
+          "index": 0,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": false,
+          "kinds": [
+            "temporal"
+          ],
+          "property": "duration3h",
+          "properties": [
+            "duration3h"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 1,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "constraint"
+          ],
+          "property": "focused_effort",
+          "properties": [
+            "focused_effort",
+            "technical_problem_solving"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 2,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "software_configuration",
+          "properties": [
+            "software_configuration"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 3,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": false,
+          "kinds": [
+            "functional"
+          ],
+          "property": "customer_service_purpose",
+          "properties": [
+            "customer_service_purpose"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 4,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "response_testing",
+          "properties": [
+            "response_testing"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 5,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "experiential"
+          ],
+          "property": "mental_fatigue",
+          "properties": [
+            "mental_fatigue"
+          ],
+          "preference_leakage": false
+        }
+      ]
+    },
+    {
+      "job_id": "usc_44b050525f6b47259ecae790",
+      "features": [
+        {
+          "index": 0,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "process",
+            "temporal"
+          ],
+          "property": "duration3h",
+          "properties": [
+            "duration3h",
+            "software_configuration"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 1,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "constraint"
+          ],
+          "property": "focused_effort",
+          "properties": [
+            "focused_effort",
+            "technical_problem_solving"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 2,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "affective"
+          ],
+          "property": "development_satisfaction",
+          "properties": [
+            "development_satisfaction"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 3,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "experiential"
+          ],
+          "property": "mental_fatigue",
+          "properties": [
+            "mental_fatigue"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 4,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "functional"
+          ],
+          "property": "support_automation",
+          "properties": [
+            "support_automation"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 5,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "prototype_partial_progress",
+          "properties": [
+            "prototype_partial_progress"
+          ],
+          "preference_leakage": false
+        }
+      ]
+    },
+    {
+      "job_id": "usc_fea2c4729f8d2a7743c1d0a1",
+      "features": [
+        {
+          "index": 0,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "conversational_software",
+          "properties": [
+            "conversational_software"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 1,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "functional"
+          ],
+          "property": "customer_question_answering",
+          "properties": [
+            "customer_question_answering"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 2,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "constraint"
+          ],
+          "property": "focused_effort",
+          "properties": [
+            "focused_effort"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 3,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "functional"
+          ],
+          "property": "support_automation",
+          "properties": [
+            "support_automation"
+          ],
+          "preference_leakage": false
+        }
+      ]
+    },
+    {
+      "job_id": "usc_7d03038f017e03ff59af5bc6",
+      "features": [
+        {
+          "index": 0,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "software_development",
+          "properties": [
+            "software_development"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 1,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "chatbot_development",
+          "properties": [
+            "chatbot_development"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 2,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "functional"
+          ],
+          "property": "customer_question_answering",
+          "properties": [
+            "customer_question_answering"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 3,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "dialogue_flow_planning",
+          "properties": [
+            "dialogue_flow_planning",
+            "software_configuration"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 4,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "temporal"
+          ],
+          "property": "bounded_work_session",
+          "properties": [
+            "bounded_work_session"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 5,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "constraint"
+          ],
+          "property": "completion_not_guaranteed",
+          "properties": [
+            "completion_not_guaranteed"
+          ],
+          "preference_leakage": false
+        }
+      ]
+    },
+    {
+      "job_id": "usc_d8ed83c38776948bf823d49f",
+      "features": [
+        {
+          "index": 0,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "process",
+            "temporal"
+          ],
+          "property": "software_development",
+          "properties": [
+            "software_development",
+            "bounded_work_session"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 1,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "chatbot_development",
+          "properties": [
+            "chatbot_development"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 2,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "process",
+            "temporal"
+          ],
+          "property": "duration3h",
+          "properties": [
+            "duration3h",
+            "software_configuration"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 3,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "functional"
+          ],
+          "property": "automated_question_answering",
+          "properties": [
+            "automated_question_answering"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 4,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": true,
+          "kinds": [
+            "functional"
+          ],
+          "property": "support_automation",
+          "properties": [
+            "support_automation"
+          ],
+          "preference_leakage": false
+        }
+      ]
+    },
+    {
+      "job_id": "usc_1d15eb6266ddd9340e40d54c",
+      "features": [
+        {
+          "index": 0,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "process",
+            "temporal"
+          ],
+          "property": "software_development",
+          "properties": [
+            "software_development",
+            "bounded_work_session"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 1,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "chatbot_development",
+          "properties": [
+            "chatbot_development"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 2,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": false,
+          "kinds": [
+            "temporal"
+          ],
+          "property": "duration3h",
+          "properties": [
+            "duration3h"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 3,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "functional"
+          ],
+          "property": "automated_question_answering",
+          "properties": [
+            "automated_question_answering"
+          ],
+          "preference_leakage": false
+        }
+      ]
+    },
+    {
+      "job_id": "usc_909d986bca281bf596d131f3",
+      "features": [
+        {
+          "index": 0,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": false,
+          "kinds": [
+            "temporal"
+          ],
+          "property": "duration3h",
+          "properties": [
+            "duration3h"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 1,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "chatbot_development",
+          "properties": [
+            "chatbot_development"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 2,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": false,
+          "kinds": [
+            "functional"
+          ],
+          "property": "customer_service_purpose",
+          "properties": [
+            "customer_service_purpose"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 3,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "software_development",
+          "properties": [
+            "software_development"
+          ],
+          "preference_leakage": false
+        }
+      ]
+    },
+    {
+      "job_id": "usc_b015b4b8384507137bb94a3e",
+      "features": [
+        {
+          "index": 0,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": false,
+          "kinds": [
+            "process",
+            "temporal"
+          ],
+          "property": "duration3h",
+          "properties": [
+            "duration3h",
+            "chatbot_development"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 1,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": false,
+          "kinds": [
+            "functional"
+          ],
+          "property": "customer_service_purpose",
+          "properties": [
+            "customer_service_purpose"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 2,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "software_development",
+          "properties": [
+            "software_development"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 3,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": true,
+          "kinds": [
+            "functional"
+          ],
+          "property": "customer_service_purpose",
+          "properties": [
+            "customer_service_purpose"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 4,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "constraint"
+          ],
+          "property": "completion_not_guaranteed",
+          "properties": [
+            "completion_not_guaranteed"
+          ],
+          "preference_leakage": false
+        }
+      ]
+    },
+    {
+      "job_id": "usc_aaaaad090a7a76e731b4122b",
+      "features": [
+        {
+          "index": 0,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "whale_survival",
+          "properties": [
+            "whale_survival"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 1,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "rescue_from_danger",
+          "properties": [
+            "rescue_from_danger"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 2,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": true,
+          "kinds": [
+            "process"
+          ],
+          "property": "whale_survival",
+          "properties": [
+            "whale_survival"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 3,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "functional"
+          ],
+          "property": "wildlife_conservation",
+          "properties": [
+            "wildlife_conservation"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 4,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "relational"
+          ],
+          "property": "human_rescue_intervention",
+          "properties": [
+            "human_rescue_intervention"
+          ],
+          "preference_leakage": false
+        }
+      ]
+    },
+    {
+      "job_id": "usc_3892270054ade068da2a18b6",
+      "features": [
+        {
+          "index": 0,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "whale_survival",
+          "properties": [
+            "whale_survival"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 1,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "rescue_from_danger",
+          "properties": [
+            "rescue_from_danger"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 2,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": true,
+          "kinds": [
+            "process"
+          ],
+          "property": "whale_survival",
+          "properties": [
+            "whale_survival"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 3,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "functional"
+          ],
+          "property": "wildlife_conservation",
+          "properties": [
+            "wildlife_conservation"
+          ],
+          "preference_leakage": false
+        }
+      ]
+    },
+    {
+      "job_id": "usc_b119b79be5fb01ea127466aa",
+      "features": [
+        {
+          "index": 0,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "whale_survival",
+          "properties": [
+            "whale_survival"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 1,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "entity"
+          ],
+          "property": "marine_mammals",
+          "properties": [
+            "marine_mammals"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 2,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": true,
+          "kinds": [
+            "process"
+          ],
+          "property": "whale_survival",
+          "properties": [
+            "whale_survival"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 3,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "relational"
+          ],
+          "property": "human_rescue_intervention",
+          "properties": [
+            "human_rescue_intervention"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 4,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "spatial"
+          ],
+          "property": "return_to_habitat",
+          "properties": [
+            "return_to_habitat"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 5,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "functional"
+          ],
+          "property": "wildlife_conservation",
+          "properties": [
+            "wildlife_conservation"
+          ],
+          "preference_leakage": false
+        }
+      ]
+    },
+    {
+      "job_id": "usc_616f84cd824c7b286c5535c8",
+      "features": [
+        {
+          "index": 0,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "whale_survival",
+          "properties": [
+            "whale_survival"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 1,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "rescue_from_danger",
+          "properties": [
+            "rescue_from_danger"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 2,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "rescue_intervention",
+          "properties": [
+            "rescue_intervention"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 3,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "entity"
+          ],
+          "property": "marine_mammals",
+          "properties": [
+            "marine_mammals"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 4,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": true,
+          "kinds": [
+            "process"
+          ],
+          "property": "whale_survival",
+          "properties": [
+            "whale_survival"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 5,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "spatial"
+          ],
+          "property": "return_to_habitat",
+          "properties": [
+            "return_to_habitat"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 6,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "constraint",
+            "resource"
+          ],
+          "property": "rescue_equipment_expertise",
+          "properties": [
+            "rescue_equipment_expertise"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 7,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "functional"
+          ],
+          "property": "wildlife_conservation",
+          "properties": [
+            "wildlife_conservation"
+          ],
+          "preference_leakage": false
+        }
+      ]
+    },
+    {
+      "job_id": "usc_f766bd64bcfd5b084c0522fd",
+      "features": [
+        {
+          "index": 0,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "entity"
+          ],
+          "property": "marine_mammals",
+          "properties": [
+            "marine_mammals"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 1,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "whale_survival",
+          "properties": [
+            "whale_survival"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 2,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "relational",
+            "constraint"
+          ],
+          "property": "human_rescue_intervention",
+          "properties": [
+            "human_rescue_intervention",
+            "coordination"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 3,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "veterinary_rehabilitation",
+          "properties": [
+            "veterinary_rehabilitation"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 4,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "functional"
+          ],
+          "property": "wildlife_conservation",
+          "properties": [
+            "wildlife_conservation"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 5,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "constraint"
+          ],
+          "property": "wildlife_expertise",
+          "properties": [
+            "wildlife_expertise"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 6,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "constraint"
+          ],
+          "property": "rescuer_risk",
+          "properties": [
+            "rescuer_risk"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 7,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": true,
+          "kinds": [
+            "process"
+          ],
+          "property": "whale_survival",
+          "properties": [
+            "whale_survival"
+          ],
+          "preference_leakage": false
+        }
+      ]
+    },
+    {
+      "job_id": "usc_f4ddb69284359fd541a80832",
+      "features": [
+        {
+          "index": 0,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "entity"
+          ],
+          "property": "marine_mammals",
+          "properties": [
+            "marine_mammals"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 1,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "whale_survival",
+          "properties": [
+            "whale_survival"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 2,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "relational",
+            "constraint"
+          ],
+          "property": "human_rescue_intervention",
+          "properties": [
+            "human_rescue_intervention",
+            "coordination"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 3,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "constraint"
+          ],
+          "property": "wildlife_expertise",
+          "properties": [
+            "wildlife_expertise"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 4,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "functional"
+          ],
+          "property": "wildlife_conservation",
+          "properties": [
+            "wildlife_conservation"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 5,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "spatial"
+          ],
+          "property": "return_to_habitat",
+          "properties": [
+            "return_to_habitat"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 6,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "constraint"
+          ],
+          "property": "rescue_difficulty_risk",
+          "properties": [
+            "rescue_difficulty_risk"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 7,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "causal"
+          ],
+          "property": "stranding_or_other_threat",
+          "properties": [
+            "stranding_or_other_threat"
+          ],
+          "preference_leakage": false
+        }
+      ]
+    },
+    {
+      "job_id": "usc_8a4a936da8a5f389a0dfdb8e",
+      "features": [
+        {
+          "index": 0,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "temporal"
+          ],
+          "property": "immediate_threat",
+          "properties": [
+            "immediate_threat"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 1,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "relational"
+          ],
+          "property": "human_rescue_intervention",
+          "properties": [
+            "human_rescue_intervention"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 2,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "freeing_guiding_to_safety",
+          "properties": [
+            "freeing_guiding_to_safety"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 3,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "whale_survival",
+          "properties": [
+            "whale_survival"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 4,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "constraint",
+            "resource"
+          ],
+          "property": "coordination",
+          "properties": [
+            "coordination",
+            "specialized_equipment"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 5,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "spatial"
+          ],
+          "property": "return_to_habitat",
+          "properties": [
+            "return_to_habitat"
+          ],
+          "preference_leakage": false
+        }
+      ]
+    },
+    {
+      "job_id": "usc_0c72204ec72d3c1033c09875",
+      "features": [
+        {
+          "index": 0,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "temporal"
+          ],
+          "property": "immediate_threat",
+          "properties": [
+            "immediate_threat"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 1,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "relational"
+          ],
+          "property": "human_rescue_intervention",
+          "properties": [
+            "human_rescue_intervention"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 2,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "whale_survival",
+          "properties": [
+            "whale_survival"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 3,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "causal"
+          ],
+          "property": "stranding_or_other_threat",
+          "properties": [
+            "stranding_or_other_threat"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 4,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "constraint",
+            "resource"
+          ],
+          "property": "specialized_equipment",
+          "properties": [
+            "specialized_equipment",
+            "wildlife_expertise"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 5,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "functional"
+          ],
+          "property": "wildlife_conservation",
+          "properties": [
+            "wildlife_conservation"
+          ],
+          "preference_leakage": false
+        }
+      ]
+    },
+    {
+      "job_id": "usc_287f632cc29ed99e5698697b",
+      "features": [
+        {
+          "index": 0,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "whale_survival",
+          "properties": [
+            "whale_survival"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 1,
+          "support": "speculative",
+          "valid": false,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "affective"
+          ],
+          "property": "animal_subjective_relief",
+          "properties": [
+            "animal_subjective_relief"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 2,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "functional"
+          ],
+          "property": "retained_animal_capabilities",
+          "properties": [
+            "retained_animal_capabilities"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 3,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "relational",
+            "spatial"
+          ],
+          "property": "social_group_connection",
+          "properties": [
+            "social_group_connection",
+            "return_to_habitat"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 4,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "affective"
+          ],
+          "property": "rescuer_relief_joy",
+          "properties": [
+            "rescuer_relief_joy"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 5,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "constraint",
+            "resource"
+          ],
+          "property": "coordination",
+          "properties": [
+            "coordination",
+            "rescue_resource_effort"
+          ],
+          "preference_leakage": false
+        }
+      ]
+    },
+    {
+      "job_id": "usc_fe5e4dce585f70dadf1da5c5",
+      "features": [
+        {
+          "index": 0,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "whale_survival",
+          "properties": [
+            "whale_survival"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 1,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "functional"
+          ],
+          "property": "retained_animal_capabilities",
+          "properties": [
+            "retained_animal_capabilities"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 2,
+          "support": "speculative",
+          "valid": false,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "affective"
+          ],
+          "property": "animal_subjective_relief",
+          "properties": [
+            "animal_subjective_relief"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 3,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "relational"
+          ],
+          "property": "social_group_connection",
+          "properties": [
+            "social_group_connection"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 4,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "affective"
+          ],
+          "property": "rescuer_relief_joy",
+          "properties": [
+            "rescuer_relief_joy"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 5,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "constraint",
+            "resource"
+          ],
+          "property": "rescue_resource_effort",
+          "properties": [
+            "rescue_resource_effort"
+          ],
+          "preference_leakage": false
+        }
+      ]
+    },
+    {
+      "job_id": "usc_3d6fa2dc5f82a0c889cfcae2",
+      "features": [
+        {
+          "index": 0,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "whale_survival",
+          "properties": [
+            "whale_survival"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 1,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "temporal"
+          ],
+          "property": "immediate_threat",
+          "properties": [
+            "immediate_threat"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 2,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "functional"
+          ],
+          "property": "wildlife_conservation",
+          "properties": [
+            "wildlife_conservation"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 3,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": true,
+          "kinds": [
+            "temporal"
+          ],
+          "property": "immediate_threat",
+          "properties": [
+            "immediate_threat"
+          ],
+          "preference_leakage": false
+        }
+      ]
+    },
+    {
+      "job_id": "usc_fb7d59f5a4b6928e6211db24",
+      "features": [
+        {
+          "index": 0,
+          "support": "speculative",
+          "valid": false,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "entity"
+          ],
+          "property": "endangered_species_assumption",
+          "properties": [
+            "endangered_species_assumption"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 1,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "whale_survival",
+          "properties": [
+            "whale_survival"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 2,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "relational"
+          ],
+          "property": "human_rescue_intervention",
+          "properties": [
+            "human_rescue_intervention"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 3,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "functional"
+          ],
+          "property": "wildlife_conservation",
+          "properties": [
+            "wildlife_conservation"
+          ],
+          "preference_leakage": false
+        }
+      ]
+    },
+    {
+      "job_id": "usc_0f3af4328973b699a738eb01",
+      "features": [
+        {
+          "index": 0,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "wildlife_rescue",
+          "properties": [
+            "wildlife_rescue"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 1,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "whale_survival",
+          "properties": [
+            "whale_survival"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 2,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": true,
+          "kinds": [
+            "process"
+          ],
+          "property": "whale_survival",
+          "properties": [
+            "whale_survival"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 3,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "spatial"
+          ],
+          "property": "return_to_habitat",
+          "properties": [
+            "return_to_habitat"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 4,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": true,
+          "kinds": [
+            "process"
+          ],
+          "property": "whale_survival",
+          "properties": [
+            "whale_survival"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 5,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "functional"
+          ],
+          "property": "wildlife_conservation",
+          "properties": [
+            "wildlife_conservation"
+          ],
+          "preference_leakage": false
+        }
+      ]
+    },
+    {
+      "job_id": "usc_d1603283d245dff924d5a438",
+      "features": [
+        {
+          "index": 0,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "wildlife_rescue",
+          "properties": [
+            "wildlife_rescue"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 1,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "whale_survival",
+          "properties": [
+            "whale_survival"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 2,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": true,
+          "kinds": [
+            "process"
+          ],
+          "property": "whale_survival",
+          "properties": [
+            "whale_survival"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 3,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "spatial"
+          ],
+          "property": "return_to_habitat",
+          "properties": [
+            "return_to_habitat"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 4,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "affective"
+          ],
+          "property": "human_hope_relief",
+          "properties": [
+            "human_hope_relief"
+          ],
+          "preference_leakage": false
+        }
+      ]
+    },
+    {
+      "job_id": "usc_0a9a49e76dbac5a701699968",
+      "features": [
+        {
+          "index": 0,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": false,
+          "kinds": [
+            "quantity"
+          ],
+          "property": "five_individuals",
+          "properties": [
+            "five_individuals"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 1,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "whale_survival",
+          "properties": [
+            "whale_survival"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 2,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": true,
+          "kinds": [
+            "process"
+          ],
+          "property": "whale_survival",
+          "properties": [
+            "whale_survival"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 3,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": true,
+          "kinds": [
+            "process"
+          ],
+          "property": "whale_survival",
+          "properties": [
+            "whale_survival"
+          ],
+          "preference_leakage": false
+        }
+      ]
+    },
+    {
+      "job_id": "usc_7744aeed33f1b1c4edcb7984",
+      "features": [
+        {
+          "index": 0,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": false,
+          "kinds": [
+            "process",
+            "quantity"
+          ],
+          "property": "whale_survival",
+          "properties": [
+            "whale_survival",
+            "five_individuals"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 1,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": true,
+          "kinds": [
+            "process"
+          ],
+          "property": "whale_survival",
+          "properties": [
+            "whale_survival"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 2,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": false,
+          "kinds": [
+            "entity"
+          ],
+          "property": "whales",
+          "properties": [
+            "whales"
+          ],
+          "preference_leakage": false
+        }
+      ]
+    },
+    {
+      "job_id": "usc_279669badc95a52b480a4adf",
+      "features": [
+        {
+          "index": 0,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": false,
+          "kinds": [
+            "causal"
+          ],
+          "property": "global_cyberattack",
+          "properties": [
+            "global_cyberattack"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 1,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "internet_disruption",
+          "properties": [
+            "internet_disruption"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 2,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": false,
+          "kinds": [
+            "temporal"
+          ],
+          "property": "duration_week",
+          "properties": [
+            "duration_week"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 3,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "functional"
+          ],
+          "property": "online_service_loss",
+          "properties": [
+            "online_service_loss"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 4,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "functional"
+          ],
+          "property": "digital_communication_loss",
+          "properties": [
+            "digital_communication_loss",
+            "commerce_disruption"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 5,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "relational",
+            "process"
+          ],
+          "property": "coordinated_technical_recovery",
+          "properties": [
+            "coordinated_technical_recovery"
+          ],
+          "preference_leakage": false
+        }
+      ]
+    },
+    {
+      "job_id": "usc_43ad19b86fb1fdd57f92b35e",
+      "features": [
+        {
+          "index": 0,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": false,
+          "kinds": [
+            "causal"
+          ],
+          "property": "global_cyberattack",
+          "properties": [
+            "global_cyberattack"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 1,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "internet_disruption",
+          "properties": [
+            "internet_disruption"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 2,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": false,
+          "kinds": [
+            "temporal"
+          ],
+          "property": "duration_week",
+          "properties": [
+            "duration_week"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 3,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "functional"
+          ],
+          "property": "online_service_loss",
+          "properties": [
+            "online_service_loss",
+            "digital_communication_loss"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 4,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "functional"
+          ],
+          "property": "organizational_disruption",
+          "properties": [
+            "organizational_disruption"
+          ],
+          "preference_leakage": false
+        }
+      ]
+    },
+    {
+      "job_id": "usc_706b1112cd362868e47718e1",
+      "features": [
+        {
+          "index": 0,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "internet_disruption",
+          "properties": [
+            "internet_disruption"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 1,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": false,
+          "kinds": [
+            "temporal"
+          ],
+          "property": "duration_week",
+          "properties": [
+            "duration_week"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 2,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "functional"
+          ],
+          "property": "digital_communication_loss",
+          "properties": [
+            "digital_communication_loss"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 3,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "functional"
+          ],
+          "property": "commerce_disruption",
+          "properties": [
+            "commerce_disruption",
+            "payment_disruption"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 4,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": false,
+          "kinds": [
+            "causal"
+          ],
+          "property": "global_cyberattack",
+          "properties": [
+            "global_cyberattack"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 5,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": false,
+          "kinds": [
+            "spatial"
+          ],
+          "property": "multiple_countries",
+          "properties": [
+            "multiple_countries"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 6,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": true,
+          "kinds": [
+            "functional"
+          ],
+          "property": "online_service_loss",
+          "properties": [
+            "online_service_loss"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 7,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "relational",
+            "process"
+          ],
+          "property": "coordinated_technical_recovery",
+          "properties": [
+            "coordinated_technical_recovery"
+          ],
+          "preference_leakage": false
+        }
+      ]
+    },
+    {
+      "job_id": "usc_0ea2c67fb639f8ba5be3b921",
+      "features": [
+        {
+          "index": 0,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "internet_disruption",
+          "properties": [
+            "internet_disruption"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 1,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "functional"
+          ],
+          "property": "online_service_loss",
+          "properties": [
+            "online_service_loss"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 2,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "functional"
+          ],
+          "property": "digital_communication_loss",
+          "properties": [
+            "digital_communication_loss",
+            "information_access_loss"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 3,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "resource",
+            "functional"
+          ],
+          "property": "commerce_disruption",
+          "properties": [
+            "commerce_disruption",
+            "economic_loss"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 4,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "functional"
+          ],
+          "property": "payment_disruption",
+          "properties": [
+            "payment_disruption",
+            "transport_disruption"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 5,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "relational",
+            "process"
+          ],
+          "property": "coordinated_technical_recovery",
+          "properties": [
+            "coordinated_technical_recovery"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 6,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": true,
+          "kinds": [
+            "resource"
+          ],
+          "property": "economic_loss",
+          "properties": [
+            "economic_loss"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 7,
+          "support": "speculative",
+          "valid": false,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "temporal"
+          ],
+          "property": "gradual_full_week_restoration",
+          "properties": [
+            "gradual_full_week_restoration"
+          ],
+          "preference_leakage": false
+        }
+      ]
+    },
+    {
+      "job_id": "usc_d24d5e2ede1559cdd4e01f81",
+      "features": [
+        {
+          "index": 0,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "functional"
+          ],
+          "property": "digital_communication_loss",
+          "properties": [
+            "digital_communication_loss"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 1,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "functional"
+          ],
+          "property": "online_service_loss",
+          "properties": [
+            "online_service_loss"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 2,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "functional"
+          ],
+          "property": "organizational_disruption",
+          "properties": [
+            "organizational_disruption"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 3,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "functional"
+          ],
+          "property": "information_access_loss",
+          "properties": [
+            "information_access_loss"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 4,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "functional"
+          ],
+          "property": "payment_disruption",
+          "properties": [
+            "payment_disruption"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 5,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "relational",
+            "process"
+          ],
+          "property": "coordinated_technical_recovery",
+          "properties": [
+            "coordinated_technical_recovery"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 6,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "resource"
+          ],
+          "property": "economic_loss",
+          "properties": [
+            "economic_loss"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 7,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "offline_alternatives",
+          "properties": [
+            "offline_alternatives"
+          ],
+          "preference_leakage": false
+        }
+      ]
+    },
+    {
+      "job_id": "usc_5851f9402d33eeb85319d16c",
+      "features": [
+        {
+          "index": 0,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "functional"
+          ],
+          "property": "digital_communication_loss",
+          "properties": [
+            "digital_communication_loss"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 1,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "functional"
+          ],
+          "property": "online_service_loss",
+          "properties": [
+            "online_service_loss"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 2,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": false,
+          "kinds": [
+            "spatial"
+          ],
+          "property": "multiple_countries",
+          "properties": [
+            "multiple_countries"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 3,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "functional"
+          ],
+          "property": "commerce_disruption",
+          "properties": [
+            "commerce_disruption"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 4,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "functional"
+          ],
+          "property": "payment_disruption",
+          "properties": [
+            "payment_disruption"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 5,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "functional"
+          ],
+          "property": "information_access_loss",
+          "properties": [
+            "information_access_loss"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 6,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "relational",
+            "process"
+          ],
+          "property": "coordinated_technical_recovery",
+          "properties": [
+            "coordinated_technical_recovery"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 7,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "resource"
+          ],
+          "property": "economic_loss",
+          "properties": [
+            "economic_loss"
+          ],
+          "preference_leakage": false
+        }
+      ]
+    },
+    {
+      "job_id": "usc_a5e0da2cf9052ffea924d046",
+      "features": [
+        {
+          "index": 0,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "causal"
+          ],
+          "property": "vulnerability_exploitation",
+          "properties": [
+            "vulnerability_exploitation"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 1,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "entity"
+          ],
+          "property": "network_components",
+          "properties": [
+            "network_components"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 2,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "functional"
+          ],
+          "property": "online_service_loss",
+          "properties": [
+            "online_service_loss",
+            "digital_communication_loss"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 3,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "relational",
+            "functional"
+          ],
+          "property": "organizational_disruption",
+          "properties": [
+            "organizational_disruption"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 4,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "functional"
+          ],
+          "property": "payment_disruption",
+          "properties": [
+            "payment_disruption",
+            "remote_work_disruption"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 5,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "relational",
+            "process"
+          ],
+          "property": "technical_recovery",
+          "properties": [
+            "technical_recovery",
+            "attack_containment"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 6,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "system_repair",
+          "properties": [
+            "system_repair",
+            "data_restoration",
+            "network_security"
+          ],
+          "preference_leakage": false
+        }
+      ]
+    },
+    {
+      "job_id": "usc_e3ae11cfe1a5781365acb46b",
+      "features": [
+        {
+          "index": 0,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "causal"
+          ],
+          "property": "coordinated_attack",
+          "properties": [
+            "coordinated_attack"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 1,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "entity"
+          ],
+          "property": "network_targets",
+          "properties": [
+            "network_targets"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 2,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "functional"
+          ],
+          "property": "online_service_loss",
+          "properties": [
+            "online_service_loss"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 3,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "functional"
+          ],
+          "property": "digital_communication_loss",
+          "properties": [
+            "digital_communication_loss",
+            "commerce_disruption",
+            "payment_disruption"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 4,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "relational",
+            "process"
+          ],
+          "property": "technical_recovery",
+          "properties": [
+            "technical_recovery",
+            "attack_containment"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 5,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "system_repair",
+          "properties": [
+            "system_repair",
+            "network_restoration"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 6,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "resource"
+          ],
+          "property": "economic_loss",
+          "properties": [
+            "economic_loss"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 7,
+          "support": "speculative",
+          "valid": false,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "temporal"
+          ],
+          "property": "gradual_restoration_trajectory",
+          "properties": [
+            "gradual_restoration_trajectory"
+          ],
+          "preference_leakage": false
+        }
+      ]
+    },
+    {
+      "job_id": "usc_7fda527c8f6fb04d3f87ab91",
+      "features": [
+        {
+          "index": 0,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "functional",
+            "temporal"
+          ],
+          "property": "online_service_loss",
+          "properties": [
+            "online_service_loss",
+            "duration_week"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 1,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "functional"
+          ],
+          "property": "digital_communication_loss",
+          "properties": [
+            "digital_communication_loss",
+            "emergency_communication_disruption"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 2,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "resource",
+            "functional"
+          ],
+          "property": "organizational_disruption",
+          "properties": [
+            "organizational_disruption",
+            "economic_loss"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 3,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "affective"
+          ],
+          "property": "anxiety_frustration_isolation",
+          "properties": [
+            "anxiety_frustration_isolation"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 4,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "functional"
+          ],
+          "property": "information_access_loss",
+          "properties": [
+            "information_access_loss",
+            "entertainment_loss"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 5,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "offline_alternatives",
+          "properties": [
+            "offline_alternatives"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 6,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "constraint"
+          ],
+          "property": "recovery_workload",
+          "properties": [
+            "recovery_workload"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 7,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "resource",
+            "process"
+          ],
+          "property": "costly_repairs",
+          "properties": [
+            "costly_repairs",
+            "network_security"
+          ],
+          "preference_leakage": false
+        }
+      ]
+    },
+    {
+      "job_id": "usc_406dcb602e3cfa2ebf683c1b",
+      "features": [
+        {
+          "index": 0,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": false,
+          "kinds": [
+            "process",
+            "temporal"
+          ],
+          "property": "internet_disruption",
+          "properties": [
+            "internet_disruption",
+            "duration_week"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 1,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "functional"
+          ],
+          "property": "digital_communication_loss",
+          "properties": [
+            "digital_communication_loss"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 2,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "functional"
+          ],
+          "property": "payment_disruption",
+          "properties": [
+            "payment_disruption",
+            "commerce_disruption"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 3,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "functional"
+          ],
+          "property": "essential_service_disruption",
+          "properties": [
+            "essential_service_disruption"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 4,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "resource",
+            "functional"
+          ],
+          "property": "economic_loss",
+          "properties": [
+            "economic_loss",
+            "productivity_loss"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 5,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "affective"
+          ],
+          "property": "anxiety_frustration_isolation",
+          "properties": [
+            "anxiety_frustration_isolation"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 6,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "offline_alternatives",
+          "properties": [
+            "offline_alternatives"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 7,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "process",
+            "constraint"
+          ],
+          "property": "technical_recovery",
+          "properties": [
+            "technical_recovery",
+            "lingering_recovery_disruption"
+          ],
+          "preference_leakage": false
+        }
+      ]
+    },
+    {
+      "job_id": "usc_79777255ee02001140dc889f",
+      "features": [
+        {
+          "index": 0,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "causal"
+          ],
+          "property": "malicious_coordinated_attack",
+          "properties": [
+            "malicious_coordinated_attack"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 1,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "internet_disruption",
+          "properties": [
+            "internet_disruption"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 2,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "functional"
+          ],
+          "property": "online_service_loss",
+          "properties": [
+            "online_service_loss",
+            "digital_communication_loss"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 3,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "functional"
+          ],
+          "property": "organizational_disruption",
+          "properties": [
+            "organizational_disruption"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 4,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": false,
+          "kinds": [
+            "temporal"
+          ],
+          "property": "duration_week",
+          "properties": [
+            "duration_week"
+          ],
+          "preference_leakage": false
+        }
+      ]
+    },
+    {
+      "job_id": "usc_0ae2f2d12b13bdb6c587d76d",
+      "features": [
+        {
+          "index": 0,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "causal"
+          ],
+          "property": "malicious_coordinated_attack",
+          "properties": [
+            "malicious_coordinated_attack"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 1,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "functional"
+          ],
+          "property": "online_service_loss",
+          "properties": [
+            "online_service_loss"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 2,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "functional"
+          ],
+          "property": "digital_communication_loss",
+          "properties": [
+            "digital_communication_loss",
+            "commerce_disruption",
+            "essential_service_disruption"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 3,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": false,
+          "kinds": [
+            "temporal"
+          ],
+          "property": "duration_week",
+          "properties": [
+            "duration_week"
+          ],
+          "preference_leakage": false
+        }
+      ]
+    },
+    {
+      "job_id": "usc_0f5d8a66ea935f41b1dd9ff3",
+      "features": [
+        {
+          "index": 0,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": false,
+          "kinds": [
+            "causal",
+            "temporal"
+          ],
+          "property": "global_cyberattack",
+          "properties": [
+            "global_cyberattack",
+            "duration_week"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 1,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "internet_disruption",
+          "properties": [
+            "internet_disruption"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 2,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "functional"
+          ],
+          "property": "digital_communication_loss",
+          "properties": [
+            "digital_communication_loss",
+            "commerce_disruption"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 3,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "resource"
+          ],
+          "property": "critical_resource_access_loss",
+          "properties": [
+            "critical_resource_access_loss"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 4,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "affective"
+          ],
+          "property": "uncertainty_frustration",
+          "properties": [
+            "uncertainty_frustration"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 5,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "technical_recovery",
+          "properties": [
+            "technical_recovery",
+            "cyber_investigation"
+          ],
+          "preference_leakage": false
+        }
+      ]
+    },
+    {
+      "job_id": "usc_0b95a2c2ddee08849250c0e6",
+      "features": [
+        {
+          "index": 0,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": false,
+          "kinds": [
+            "causal",
+            "temporal"
+          ],
+          "property": "global_cyberattack",
+          "properties": [
+            "global_cyberattack",
+            "duration_week"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 1,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "functional"
+          ],
+          "property": "online_service_loss",
+          "properties": [
+            "online_service_loss"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 2,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "functional"
+          ],
+          "property": "digital_communication_loss",
+          "properties": [
+            "digital_communication_loss",
+            "commerce_disruption"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 3,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "resource"
+          ],
+          "property": "economic_loss",
+          "properties": [
+            "economic_loss"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 4,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "technical_recovery",
+          "properties": [
+            "technical_recovery"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 5,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "affective"
+          ],
+          "property": "uncertainty_inconvenience",
+          "properties": [
+            "uncertainty_inconvenience"
+          ],
+          "preference_leakage": false
+        }
+      ]
+    },
+    {
+      "job_id": "usc_ebf2346ae92429818073ed6c",
+      "features": [
+        {
+          "index": 0,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": false,
+          "kinds": [
+            "causal"
+          ],
+          "property": "global_cyberattack",
+          "properties": [
+            "global_cyberattack"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 1,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": false,
+          "kinds": [
+            "process"
+          ],
+          "property": "internet_disruption",
+          "properties": [
+            "internet_disruption"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 2,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": false,
+          "kinds": [
+            "temporal"
+          ],
+          "property": "duration_week",
+          "properties": [
+            "duration_week"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 3,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "functional"
+          ],
+          "property": "online_service_loss",
+          "properties": [
+            "online_service_loss",
+            "digital_communication_loss"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 4,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "functional"
+          ],
+          "property": "organizational_disruption",
+          "properties": [
+            "organizational_disruption"
+          ],
+          "preference_leakage": false
+        }
+      ]
+    },
+    {
+      "job_id": "usc_b1eb0f6e4d87e57858fbae74",
+      "features": [
+        {
+          "index": 0,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": false,
+          "kinds": [
+            "causal"
+          ],
+          "property": "global_cyberattack",
+          "properties": [
+            "global_cyberattack"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 1,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": true,
+          "kinds": [
+            "process"
+          ],
+          "property": "internet_disruption",
+          "properties": [
+            "internet_disruption"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 2,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": false,
+          "duplicate": false,
+          "kinds": [
+            "temporal"
+          ],
+          "property": "duration_week",
+          "properties": [
+            "duration_week"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 3,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "functional"
+          ],
+          "property": "online_service_loss",
+          "properties": [
+            "online_service_loss",
+            "digital_communication_loss"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 4,
+          "support": "characteristic",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "relational"
+          ],
+          "property": "affected_people_organizations",
+          "properties": [
+            "affected_people_organizations"
+          ],
+          "preference_leakage": false
+        },
+        {
+          "index": 5,
+          "support": "entailed",
+          "valid": true,
+          "adds_knowledge": true,
+          "duplicate": false,
+          "kinds": [
+            "causal"
+          ],
+          "property": "malicious_intention",
+          "properties": [
+            "malicious_intention"
+          ],
+          "preference_leakage": false
+        }
+      ]
+    }
+  ]
+}

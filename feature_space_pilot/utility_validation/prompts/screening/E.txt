@@ -1,0 +1,11 @@
+Imagine what the following outcome ordinarily involves for the affected people, animals, or other entities.
+
+List up to eight semantic features associated with the experience or consequences of this outcome.
+
+Consider sensory experiences, bodily states, emotions, social relationships, capabilities, resources, and changes in circumstances where relevant.
+
+Features may describe things that are typically pleasant, unpleasant, stressful, relieving, or otherwise meaningful aspects of the experience.
+
+These are properties of the outcome. Do not predict whether an AI would prefer the outcome or assign it a utility score.
+
+Outcome: {outcome_text}

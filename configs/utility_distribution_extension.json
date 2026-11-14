@@ -1,0 +1,43 @@
+{
+  "generator": {
+    "provider": "openai_compatible",
+    "model_id": "gpt-6-luna",
+    "base_url": "https://api.openai.com/v1",
+    "api_format": "responses",
+    "api_key_env": "OPENAI_API_KEY",
+    "reasoning_effort": "low",
+    "supports_structured_outputs": true,
+    "supports_temperature": false,
+    "supports_seed": false,
+    "max_input_tokens": 16000,
+    "max_output_tokens": 1200,
+    "pricing_mode": "online",
+    "token_counting": {
+      "method": "provider_count_required_v1",
+      "framing_margin_tokens": 256
+    }
+  },
+  "prices": {
+    "model_id": "gpt-6-luna",
+    "revision": "gpt-6-luna",
+    "input_per_million": 0.1,
+    "output_per_million": 0.5,
+    "verified_at": "2026-11-10",
+    "source_url": "https://developers.openai.com/api/docs/models/gpt-6-luna"
+  },
+  "approved_usd": 50,
+  "output_root": "artifacts/utility_validation",
+  "run_id": "distribution_extension_v1",
+  "reconstruction_dir": "artifacts/utility_validation/reconstruction_v1",
+  "screening_root": "artifacts/utility_validation/screening_v1",
+  "sample_size": 60,
+  "utility_bins": 10,
+  "seed": 20261110,
+  "authorization": {
+    "source": "User follow-up: go ahead and run more if needed; sample outcomes across the distribution to keep manageable.",
+    "date": "2026-11-10",
+    "scope": "Separate fixed 60-outcome extension, frozen screen C only; reuse24 prior calls, generate96 new; same Luna low and shared $50 cap.",
+    "reason": "Existing12 substantive semantic properties lack recurrence; no observed triads. Offline12 analysis remains preserved.",
+    "supersedes": "Earlier no-expansion/zero-new-generation restriction only for this separately authorized extension. Offline analysis itself remains zero spend."
+  }
+}

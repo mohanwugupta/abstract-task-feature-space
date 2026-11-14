@@ -1,0 +1,11 @@
+**Question: What are the core concepts, properties, and relationships that constitute the meaning of this outcome?**
+
+Identify what someone needs to understand to know what the outcome describes.
+
+Consider the constituent concepts, their roles and relationships, and the event or state change being described.
+
+Focus on what defines the outcome itself, rather than what might subsequently happen because of it.
+
+For example, a change in legal recognition involves a legal institution, the parties whose status changes, the relevant relationship, and the jurisdiction.
+
+Do not list downstream economic, emotional, or social consequences unless they are necessary to understand the outcome's meaning.

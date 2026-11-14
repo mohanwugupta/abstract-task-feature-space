@@ -1,0 +1,19 @@
+You will be given a description of a possible outcome.
+
+Identify up to eight distinct descriptive properties
+that characterize this outcome.
+
+Consider relevant entities, relationships, processes,
+conditions, constraints, and consequences.
+
+Only include properties stated or reasonably supported
+by the outcome. Do not invent additional circumstances.
+
+Use short, specific propositions. Avoid synonyms,
+generic statements, and properties of the wording itself.
+
+Do not evaluate the outcome's desirability or predict
+anyone's preferences.
+
+Outcome:
+{outcome_text}

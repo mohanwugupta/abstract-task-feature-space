@@ -1,0 +1,17 @@
+Consider the following outcome as an event or situation in the world.
+
+What knowledge would someone normally associate with this kind of occurrence?
+
+Think about:
+- What typically causes it.
+- What people, animals, or objects are involved.
+- What happens during it.
+- What states of the world it changes.
+- What consequences commonly follow.
+- What experiences or activities accompany it.
+
+Generate up to eight short semantic features.
+
+Include characteristic properties, not merely the information explicitly stated in the outcome. Do not invent an elaborate story or assume unusual circumstances.
+
+Outcome: {outcome_text}

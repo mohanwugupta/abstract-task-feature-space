@@ -1,0 +1,13 @@
+P0 — Spontaneous feature elicitation
+
+After applying the common instructions:
+
+List the first meaningful semantic properties that come to mind when considering the outcome.
+
+Focus on salient characteristics and associations that are directly supported by the outcome.
+
+Do not deliberately search through a predefined checklist of feature categories.
+
+Generate up to eight features.
+
+Outcome: {outcome_text}

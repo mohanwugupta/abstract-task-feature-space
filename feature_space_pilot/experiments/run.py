@@ -168,6 +168,9 @@ def reconstruct(inputs, output_root, *, render=True, progress=None):
         "prompts.py",
         "prompts/binary_v1.txt",
         "metrics.py",
+        "source_adapters.py",
+        "collaborator/geometry.py",
+        "collaborator/alignment.py",
         "task_focus/analysis.py",
         "task_focus/run.py",
     ]
@@ -306,8 +309,31 @@ def reconstruct(inputs, output_root, *, render=True, progress=None):
                 rec["state"],
                 inputs["semantic_snapshot"],
                 replicates=reps,
+                typed_reference=inputs.get("typed_reference"),
             )
             write_json(stage / "human_validation.json", analysis)
+            typed = analysis["typed_correspondence"]
+            write_json(
+                stage / "typed_alignment_summary.json",
+                {
+                    k: v
+                    for k, v in typed.items()
+                    if k
+                    not in {
+                        "coordinate_recovery",
+                        "concept_scores",
+                        "mapping_audit",
+                        "inventory_audit",
+                    }
+                },
+            )
+            for filename, key in (
+                ("typed_coordinate_recovery.csv", "coordinate_recovery"),
+                ("typed_aligned_cosines.csv", "concept_scores"),
+                ("typed_mapping_audit.csv", "mapping_audit"),
+                ("typed_inventory_audit.csv", "inventory_audit"),
+            ):
+                csv_rows(stage / filename, typed.get(key, []))
             csv_rows(
                 stage / "aggregate_category_reference.csv",
                 inputs.get("category_reference", []),
@@ -346,6 +372,9 @@ def reconstruct(inputs, output_root, *, render=True, progress=None):
                 semantic_available=analysis["semantic_available"],
                 reference_scope=analysis["reference_scope"],
                 family_recovery=analysis["family_summary"],
+                typed_correspondence=typed["available"],
+                primary_coordinate_recovery=typed.get("primary_recovery"),
+                primary_aligned_cosine=typed.get("family_cosine_summary"),
             )
         if inputs["config"].get("demo"):
             report = stage / "scientific_report.md"

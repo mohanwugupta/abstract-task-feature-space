@@ -1,0 +1,17 @@
+Generate up to eight semantic features of the following outcome.
+
+Use whichever of these relations are meaningful:
+
+- **IS:** What kind of event, state, or situation is this?
+- **INVOLVES:** What entities, activities, or processes characterize it?
+- **CAUSES:** What effects typically follow?
+- **ENABLES:** What activities or changes become possible?
+- **PREVENTS:** What events or states are avoided?
+- **EXPERIENCED AS:** What sensations or emotional states are commonly associated with it?
+- **ASSOCIATED WITH:** What other characteristic concepts or situations are related to it?
+
+Do not fill every category mechanically. Only produce informative properties that fit the outcome.
+
+Features can reflect general conceptual knowledge rather than only facts explicitly stated.
+
+Outcome: {outcome_text}

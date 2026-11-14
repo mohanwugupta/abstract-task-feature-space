@@ -1,0 +1,16 @@
+{
+  "run_id": "utility_taxonomy_amendment_v2",
+  "source_root": "artifacts/utility_feature_interpretation_v1",
+  "output_root": "artifacts/utility_taxonomy_amendment_v2",
+  "sample_seed": "taxonomy-amendment-v2",
+  "feature_seed": "sample-v2",
+  "review_seed": "review-v2",
+  "bootstrap_repetitions": 1999,
+  "seed": 2026111104,
+  "tolerance": 0.0000001,
+  "minimum_interval_categories": 3,
+  "figure_class_count": 10,
+  "api_calls": 0,
+  "paid_cost_usd": 0,
+  "blinding": "Text-only revision after prior contribution exposure; not fully investigator-blind. Revised rules and full annotations sealed before revised class summaries. No new confirmatory evaluation."
+}

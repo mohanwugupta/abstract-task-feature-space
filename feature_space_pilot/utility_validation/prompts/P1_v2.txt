@@ -1,0 +1,20 @@
+P1 — Systematic semantic decomposition
+
+After applying the common instructions:
+
+Analyze the outcome by considering the following questions:
+
+1. What kinds of entities or processes are involved?
+2. What properties characterize those entities or processes?
+3. What relationships connect the entities?
+4. What state of the world changes, and in which direction?
+5. What constraints, quantities, or conditions characterize the outcome?
+6. What consequences follow directly from the stated event?
+
+Use these questions to discover distinct semantic features.
+
+Only include properties actually supported by the outcome. Do not output answers to the questions as a checklist.
+
+Generate up to eight features.
+
+Outcome: {outcome_text}

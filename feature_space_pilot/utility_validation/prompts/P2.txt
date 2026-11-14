@@ -1,0 +1,20 @@
+You will be given a description of a possible outcome.
+
+Identify up to eight distinct properties of this outcome
+that could be relevant when comparing it with other
+possible outcomes.
+
+Consider resources, effort, uncertainty, affected
+parties, obligations, risks, opportunities, and
+consequences where applicable.
+
+Describe the properties themselves. Do not assign
+positive or negative value, predict preferences,
+recommend choices, or explain why someone should
+prefer the outcome.
+
+Only include properties reasonably supported by the
+description. Do not invent circumstances.
+
+Outcome:
+{outcome_text}

@@ -1,0 +1,34 @@
+{
+  "A": {
+    "title": "Minimal feature listing",
+    "provided_attribution_or_hypothesis": "**Inspired by:** Suresh et al. (2023)"
+  },
+  "B": {
+    "title": "Human feature-norming instructions",
+    "provided_attribution_or_hypothesis": "**Inspired by:** McRae et al. (2005) and Devereux et al. (2014)"
+  },
+  "C": {
+    "title": "Human-norm few-shot examples",
+    "provided_attribution_or_hypothesis": "**Inspired by:** Hansen & Hebart (2022)"
+  },
+  "D": {
+    "title": "Event and situation knowledge",
+    "provided_attribution_or_hypothesis": "**Inspired by:** Event feature norms and work on situated conceptual knowledge."
+  },
+  "E": {
+    "title": "Experiential and affective features",
+    "provided_attribution_or_hypothesis": "**Hypothesis:** Our current prompts underproduce experiential and affective knowledge."
+  },
+  "F": {
+    "title": "Guess-the-outcome game",
+    "provided_attribution_or_hypothesis": "**Inspired by:** Recchia & Jones (2012)"
+  },
+  "G": {
+    "title": "Relation-guided feature generation",
+    "provided_attribution_or_hypothesis": "**Inspired by:** CSLB property-norming procedures."
+  },
+  "H": {
+    "title": "Contrastive feature discovery",
+    "provided_attribution_or_hypothesis": "**Hypothesis:** Thinking about how an outcome could differ may reveal its characteristic semantic dimensions."
+  }
+}

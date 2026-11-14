@@ -141,14 +141,54 @@ Figures: [A: task space](figure_A_task_feature_space.svg), [B: abstraction](figu
     (out / "scientific_report.md").write_text(text)
 
 
+def typed_report_section(typed):
+    if not typed.get("available"):
+        return "\nVerified word-and-type human vectors are unavailable for this checkpoint. A primary type-audited correspondence estimate is unavailable; historical supplied-inventory recall below is not a substitute.\n"
+    text = "\n### Primary correspondence: published word and grammatical type\n\n"
+    text += f"The existing matcher is filtered against each exact published word and grammatical type. {typed['source_inventory_issues']} target inventories have missing or other-sense supplied labels; those exposures cannot be undone offline. Other-sense and ambiguous coordinate mappings are excluded, not repaired by a new model call. All {typed['human_feature_coordinates']} original published coordinates are retained.\n\n"
+    text += "| Prompt | Recovered typed coordinates | Paired targets | Aligned cosine | Defined paired cosines |\n|---|---:|---:|---:|---:|\n"
+    for family, row in typed["primary_recovery"].items():
+        cosine = typed["family_cosine_summary"][family]
+        recall = (
+            "unavailable"
+            if row["mean_coordinate_recall"] is None
+            else f"{100*row['mean_coordinate_recall']:.1f}%"
+        )
+        c = (
+            "unavailable"
+            if cosine["mean_cosine"] is None
+            else f"{cosine['mean_cosine']:.3f}"
+        )
+        text += f"| {family} | {recall} | {row['n_complete_items']} | {c} | {cosine['n_complete_paired_concepts']} |\n"
+    text += "\n| Human group | Prompt | Recovered typed coordinates | Paired targets |\n|---|---|---:|---:|\n"
+    for row in typed["stratified_recovery"]:
+        value = (
+            "unavailable"
+            if row["mean_coordinate_recall"] is None
+            else f"{100*row['mean_coordinate_recall']:.1f}%"
+        )
+        text += f"| {row['group']} | {row['prompt_family']} | {value} | {row['n_complete_items']} |\n"
+    text += f"\nThese are conservative supervised alignment measures, not precision against truth or independent validation of the grader. Coordinate recovery counts positive published coordinates with eligible clear matches. A completely scored empty projection has zero coordinate recovery but undefined cosine; unscored units or incomplete generations remain unavailable. This reuses the original first-{typed['comparison_cap']}-per-call matching scope, not every full-output feature and not a cap on either bank.\n\n"
+    text += "| Prompt | All-output generation units | Existing matching-scope units | Additional unscored units |\n|---|---:|---:|---:|\n"
+    for row in typed["generation_scope"]:
+        text += f"| {row['prompt_family']} | {row['full_output_units']} | {row['matched_protocol_units']} | {row['additional_unscored_units']} |\n"
+    return (
+        text
+        + "\nAdditional units are unscored, not invalid or unmatched. All original phrases, retained/dropped mappings, type inventory discrepancies and original generation identities are exported in the typed audit tables.\n"
+    )
+
+
 def write_human_report(out, items, bank, reconstruction, analysis, coverage):
     audit = reconstruction["audit_summary"]
+    typed = analysis.get("typed_correspondence", dict(available=False))
     norm_conclusion = (
-        "The available automated evidence demonstrates partial correspondence with existing human property productions for the scored event/action and object targets."
-        if any(
-            r["mean_recall"] is not None for r in analysis["family_summary"].values()
+        "The type-audited automated evidence supports partial correspondence for the scored event/action and object targets under the existing supervised matching protocol."
+        if typed.get("available")
+        and any(
+            r["mean_coordinate_recall"] is not None and r["mean_coordinate_recall"] > 0
+            for r in typed["primary_recovery"].values()
         )
-        else "Complete semantic scoring is unavailable; no evidence-supported norm-recovery conclusion can yet be drawn."
+        else "A positive primary type-audited norm-recovery conclusion is not established for this checkpoint. Historical supplied-inventory scores cannot substitute for compatible typed reference evidence."
     )
     saturation_rows = {}
     for r in analysis["saturation_summary"]:
@@ -177,6 +217,8 @@ Original generation models: {analysis['generation_models']}. Semantic matching u
 ## How well does feature generation recover human norms?
 
 """
+    text += typed_report_section(typed)
+    text += "\n### Historical supplied-inventory matching diagnostics — secondary\n\nThe following values reproduce the supplied inventories exactly and remain provenance-auditable. They predate the grammatical-sense audit and are not the primary evidence for norm recovery. Labels offered to the grader can include other senses; do not interpret this legacy table as corrected word-plus-type recovery.\n\n"
     if analysis["semantic_available"]:
         text += f"Automated semantic correspondence is available for **{analysis['reference_scope']['individual_feature_norm_targets']} targets** with individual feature lists. It reuses all {analysis['scored_propositions']}/{analysis['planned_propositions']} already-scored proposition judgments, provenance-checked against human generation records. The comparison retains the original first-{analysis['comparison_cap']}-features-per-call protocol, pooling up to three repetitions. This is a comparison normalization, not a cap on the reconstructed bank.\n\n| Prompt | Mean supplied-human-feature recall | Item bootstrap interval | Complete paired targets |\n|---|---:|---|---:|\n"
         for family, r in sorted(analysis["family_summary"].items()):

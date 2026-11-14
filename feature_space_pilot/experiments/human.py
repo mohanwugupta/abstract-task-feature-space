@@ -15,7 +15,17 @@ def stratum(item):
     return "events/actions"
 
 
-def analyze_human(items, bank, generations, jobs, state, semantic, *, replicates=3):
+def analyze_human(
+    items,
+    bank,
+    generations,
+    jobs,
+    state,
+    semantic,
+    *,
+    replicates=3,
+    typed_reference=None
+):
     if any(i["target_type"] not in {"concept", "event", "object"} for i in items):
         raise ValueError("Non-human stimulus in methodology benchmark")
     im = {i["item_id"]: i for i in items}
@@ -51,6 +61,12 @@ def analyze_human(items, bank, generations, jobs, state, semantic, *, replicates
         human_reviewed=False,
         validity_limit="Human production norms are incomplete reference lists, not truth labels. Unmatched propositions are not automatically false; semantic correspondence is not feature validity or preference use.",
     )
+    from .typed_norms import typed_correspondence
+
+    result["typed_correspondence"] = typed_correspondence(
+        items, bank, generations, jobs, semantic, typed_reference, replicates=replicates
+    )
+    result["legacy_inventory_recall_is_primary"] = False
     if not semantic:
         return result
     inv = semantic["inventory"]

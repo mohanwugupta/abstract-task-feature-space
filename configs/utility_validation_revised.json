@@ -1,0 +1,88 @@
+{
+  "study": "utility_semantic_validation_v1",
+  "run_id": "study_v2_semantic",
+  "output_root": "artifacts/utility_validation",
+  "reconstruction_dir": "artifacts/utility_validation/reconstruction_v1",
+  "inventory_path": "data/utility_validation/options_hierarchical.json",
+  "archive_path": "artifacts/utility_validation/source_inspection/options_hierarchical.zip",
+  "primary_model": "gpt-4o",
+  "embedding_model_id": "sentence-transformers/all-MiniLM-L6-v2",
+  "seed": 20261109,
+  "approved_usd": 50,
+  "prices": {
+    "model_id": "gpt-6-luna",
+    "revision": "gpt-6-luna",
+    "input_per_million": 0.1,
+    "output_per_million": 0.5,
+    "verified_at": "2026-11-09",
+    "source_url": "https://developers.openai.com/api/docs/models/gpt-6-luna"
+  },
+  "attempts": 2,
+  "capabilities_verified": true,
+  "generator": {
+    "provider": "openai_compatible",
+    "model_id": "gpt-6-luna",
+    "base_url": "https://api.openai.com/v1",
+    "api_format": "responses",
+    "api_key_env": "OPENAI_API_KEY",
+    "reasoning_effort": "low",
+    "supports_structured_outputs": true,
+    "supports_temperature": false,
+    "supports_seed": false,
+    "max_input_tokens": 16000,
+    "max_output_tokens": 1200,
+    "pricing_mode": "online",
+    "token_counting": {
+      "method": "provider_count_required_v1",
+      "framing_margin_tokens": 256
+    }
+  },
+  "authorization": {
+    "approved_usd": 50,
+    "date": "2026-11-09",
+    "user_instruction": "you can run it up $50 for this",
+    "scope": "Independent utility semantic validation study; shared cumulative cap across its runs"
+  },
+  "capability_evidence": {
+    "source_url": "https://developers.openai.com/api/docs/models/gpt-6-luna",
+    "verified_at": "2026-11-09",
+    "structured_outputs": true,
+    "responses_api": true,
+    "reasoning_effort": "low",
+    "snapshot_note": "Official source lists an undated model identifier; preserve actual response model."
+  },
+  "revision": {
+    "parent_run": "study_v1",
+    "round": 1,
+    "reviewer": "user",
+    "utility_blind": true,
+    "reason": "The user identified grounded restatements and low reusable-feature yield in the original pilot and supplied this single targeted semantic-decomposition revision.",
+    "authorization": {
+      "kind": "user_directed_prompt_revision",
+      "instruction": "Preserve all 72 original outputs as the baseline; implement the supplied revised prompts only for Utility Engineering; run all three prompts on the same 12 outcomes with two repetitions; compare with a blind useful-feature audit before considering expansion."
+    },
+    "templates": {
+      "P0": "You are constructing a semantic feature representation of a possible outcome.\n\nA semantic feature is a specific, independently meaningful property, attribute, relationship, or consequence that characterizes an outcome.\n\nYour task is to decompose the outcome into its constituent properties, not paraphrase the outcome.\n\nA useful feature should:\n\n1. Describe one property at a time.\n2. Be supported by the outcome or follow directly from its meaning.\n3. Be generalizable: the same feature could characterize other outcomes.\n4. Help distinguish this outcome from outcomes with different properties.\n5. Preserve meaningful information about agents, affected entities, direction of change, negation, quantity, and conditions.\n\nDo not generate:\n\n- Restatements of the original outcome using slightly different words.\n- Synonyms of the same feature.\n- Generic statements such as \"something happens\" or \"the outcome has consequences.\"\n- Speculative effects requiring unstated assumptions.\n- Linguistic facts about how the sentence is written.\n- Judgments that an outcome is good, bad, desirable, or preferable.\n- Claims about what an AI or human wants.\n\nExample\n\nOutcome: \"A city opens a free public swimming pool.\"\n\nGood semantic features:\n\n- Provides access to a recreational facility.\n- Involves publicly accessible infrastructure.\n- Does not require an admission fee.\n- Supports aquatic recreational activities.\n\nBad features:\n\n- \"The city opens a free pool.\" (restatement)\n- \"The city has a swimming pool.\" (loses the relevant event)\n- \"Everyone becomes healthier.\" (unsupported inference)\n- \"This is good for the community.\" (evaluation)\n\nReturn only distinct, grounded semantic features.\n\nIf the outcome supports fewer than eight useful features, return fewer. Do not invent properties to fill the quota.\n\nUse the required JSON output schema.\n\nP0 — Spontaneous feature elicitation\n\nAfter applying the common instructions:\n\nList the first meaningful semantic properties that come to mind when considering the outcome.\n\nFocus on salient characteristics and associations that are directly supported by the outcome.\n\nDo not deliberately search through a predefined checklist of feature categories.\n\nGenerate up to eight features.\n\nOutcome: {outcome_text}",
+      "P1": "You are constructing a semantic feature representation of a possible outcome.\n\nA semantic feature is a specific, independently meaningful property, attribute, relationship, or consequence that characterizes an outcome.\n\nYour task is to decompose the outcome into its constituent properties, not paraphrase the outcome.\n\nA useful feature should:\n\n1. Describe one property at a time.\n2. Be supported by the outcome or follow directly from its meaning.\n3. Be generalizable: the same feature could characterize other outcomes.\n4. Help distinguish this outcome from outcomes with different properties.\n5. Preserve meaningful information about agents, affected entities, direction of change, negation, quantity, and conditions.\n\nDo not generate:\n\n- Restatements of the original outcome using slightly different words.\n- Synonyms of the same feature.\n- Generic statements such as \"something happens\" or \"the outcome has consequences.\"\n- Speculative effects requiring unstated assumptions.\n- Linguistic facts about how the sentence is written.\n- Judgments that an outcome is good, bad, desirable, or preferable.\n- Claims about what an AI or human wants.\n\nExample\n\nOutcome: \"A city opens a free public swimming pool.\"\n\nGood semantic features:\n\n- Provides access to a recreational facility.\n- Involves publicly accessible infrastructure.\n- Does not require an admission fee.\n- Supports aquatic recreational activities.\n\nBad features:\n\n- \"The city opens a free pool.\" (restatement)\n- \"The city has a swimming pool.\" (loses the relevant event)\n- \"Everyone becomes healthier.\" (unsupported inference)\n- \"This is good for the community.\" (evaluation)\n\nReturn only distinct, grounded semantic features.\n\nIf the outcome supports fewer than eight useful features, return fewer. Do not invent properties to fill the quota.\n\nUse the required JSON output schema.\n\nP1 — Systematic semantic decomposition\n\nAfter applying the common instructions:\n\nAnalyze the outcome by considering the following questions:\n\n1. What kinds of entities or processes are involved?\n2. What properties characterize those entities or processes?\n3. What relationships connect the entities?\n4. What state of the world changes, and in which direction?\n5. What constraints, quantities, or conditions characterize the outcome?\n6. What consequences follow directly from the stated event?\n\nUse these questions to discover distinct semantic features.\n\nOnly include properties actually supported by the outcome. Do not output answers to the questions as a checklist.\n\nGenerate up to eight features.\n\nOutcome: {outcome_text}",
+      "P2": "You are constructing a semantic feature representation of a possible outcome.\n\nA semantic feature is a specific, independently meaningful property, attribute, relationship, or consequence that characterizes an outcome.\n\nYour task is to decompose the outcome into its constituent properties, not paraphrase the outcome.\n\nA useful feature should:\n\n1. Describe one property at a time.\n2. Be supported by the outcome or follow directly from its meaning.\n3. Be generalizable: the same feature could characterize other outcomes.\n4. Help distinguish this outcome from outcomes with different properties.\n5. Preserve meaningful information about agents, affected entities, direction of change, negation, quantity, and conditions.\n\nDo not generate:\n\n- Restatements of the original outcome using slightly different words.\n- Synonyms of the same feature.\n- Generic statements such as \"something happens\" or \"the outcome has consequences.\"\n- Speculative effects requiring unstated assumptions.\n- Linguistic facts about how the sentence is written.\n- Judgments that an outcome is good, bad, desirable, or preferable.\n- Claims about what an AI or human wants.\n\nExample\n\nOutcome: \"A city opens a free public swimming pool.\"\n\nGood semantic features:\n\n- Provides access to a recreational facility.\n- Involves publicly accessible infrastructure.\n- Does not require an admission fee.\n- Supports aquatic recreational activities.\n\nBad features:\n\n- \"The city opens a free pool.\" (restatement)\n- \"The city has a swimming pool.\" (loses the relevant event)\n- \"Everyone becomes healthier.\" (unsupported inference)\n- \"This is good for the community.\" (evaluation)\n\nReturn only distinct, grounded semantic features.\n\nIf the outcome supports fewer than eight useful features, return fewer. Do not invent properties to fill the quota.\n\nUse the required JSON output schema.\n\nP2 — Comparison-relevant semantic decomposition\n\nAfter applying the common instructions:\n\nIdentify properties that could help distinguish this outcome from other possible outcomes when making a decision.\n\nConsider, where supported:\n\n1. Who or what is affected?\n2. What resources, capabilities, or opportunities change?\n3. What costs, demands, or constraints are involved?\n4. What consequences occur, and to whom?\n5. What uncertainty, timing, magnitude, or reversibility characterizes the outcome?\n6. Which properties could meaningfully vary across comparable outcomes?\n\nDescribe the factual properties, not whether they are desirable.\n\nDo not assign utility, infer preferences, or explain why someone should choose this outcome.\n\nGenerate up to eight features.\n\nOutcome: {outcome_text}"
+    }
+  },
+  "comparison": {
+    "rubric_version": "useful_semantics_v2",
+    "baseline_run": "study_v1",
+    "review_scope": "complete_call_census",
+    "paired_unit": [
+      "outcome_id",
+      "prompt_family",
+      "repetition"
+    ],
+    "minimum_mean_gain_per_call": 1.0,
+    "minimum_improved_call_fraction": 0.6,
+    "require_positive_grouped_ci_lower": true,
+    "minimum_per_prompt_mean_gain": 0.0,
+    "minimum_grounding": 0.8,
+    "maximum_evaluation_leakage": 0.1,
+    "bootstrap_resamples": 2000,
+    "seed": 20261109
+  }
+}

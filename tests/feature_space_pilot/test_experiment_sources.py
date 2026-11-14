@@ -97,6 +97,53 @@ def source_fixture(tmp_path):
     return p
 
 
+def test_raw_typed_reference_is_hash_verified_and_read_only(tmp_path, monkeypatch):
+    from feature_space_pilot.experiments.sources import load_typed_reference
+    from feature_space_pilot.io import file_hash
+    import feature_space_pilot.experiments.sources as sources
+
+    source = tmp_path / "human"
+    source.mkdir()
+    archive = tmp_path / "norms.zip"
+    archive.write_bytes(b"fixture raw archive")
+    registry = source / "frozen_source_registry.json"
+    registry.write_text(
+        json.dumps(
+            dict(
+                sources=[
+                    dict(
+                        dataset_id="vinson_2008",
+                        raw_path="norms.zip",
+                        raw_sha256=file_hash(archive),
+                    )
+                ]
+            )
+        )
+    )
+    (source / "manifest.json").write_text(
+        json.dumps(dict(artifacts={"frozen_source_registry.json": file_hash(registry)}))
+    )
+    raw = dict(features=["force"], items=[], weights=[])
+    monkeypatch.setattr(sources, "load_vinson_zip", lambda p: raw)
+    provenance = dict(immutable_files={})
+    before = {str(p): p.read_bytes() for p in tmp_path.rglob("*") if p.is_file()}
+    assert (
+        load_typed_reference(
+            tmp_path, [dict(experiment="human", path=str(source))], provenance
+        )
+        == raw
+    )
+    assert len(provenance["immutable_files"]) == 2
+    assert before == {
+        str(p): p.read_bytes() for p in tmp_path.rglob("*") if p.is_file()
+    }
+    archive.write_bytes(b"changed")
+    with pytest.raises(ValueError, match="archive hash"):
+        load_typed_reference(
+            tmp_path, [dict(experiment="human", path=str(source))], provenance
+        )
+
+
 def test_verified_loader_uses_frozen_generation_provenance_and_never_writes(tmp_path):
     from feature_space_pilot.experiments.sources import load_inputs
 

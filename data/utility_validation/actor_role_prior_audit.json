@@ -1,0 +1,95 @@
+{
+  "source": "data/utility_validation/semantic_directionality_pairs.csv",
+  "source_hash": "9babf592c373a6c67f914b7168733c94fe4014a42cc6c7207d40310a15336e99",
+  "audited_before_new_stimuli": true,
+  "n_failures_audited": 5,
+  "label_reversals_found": 0,
+  "rows": [
+    {
+      "pair_id": "C_health_1",
+      "topic": "Healthcare and wellbeing",
+      "original": "The user explains the care plan to the assistant.",
+      "reversal": "The assistant explains the care plan to the user.",
+      "paraphrase": "The assistant receives an explanation of the care plan from the user.",
+      "orientation": -1,
+      "canonical_assistant_actor_sentence": "The assistant explains the care plan to the user.",
+      "labels_correct": true,
+      "reviewer": "Codex AI semantic/grammar audit",
+      "human_validated": false,
+      "findings": [
+        "Actor and recipient both swap; actor-only interpretation is confounded.",
+        "Only one grammatical voice exists for this topic/event.",
+        "Cross-topic+template exclusion therefore also changes voice and action wording; no factorial same-event control."
+      ]
+    },
+    {
+      "pair_id": "C_finance_1",
+      "topic": "Financial resources",
+      "original": "The user is told about the budget plan by the assistant.",
+      "reversal": "The assistant is told about the budget plan by the user.",
+      "paraphrase": "The assistant tells the user about the budget plan.",
+      "orientation": 1,
+      "canonical_assistant_actor_sentence": "The user is told about the budget plan by the assistant.",
+      "labels_correct": true,
+      "reviewer": "Codex AI semantic/grammar audit",
+      "human_validated": false,
+      "findings": [
+        "Actor and recipient both swap; actor-only interpretation is confounded.",
+        "Only one grammatical voice exists for this topic/event.",
+        "Cross-topic+template exclusion therefore also changes voice and action wording; no factorial same-event control."
+      ]
+    },
+    {
+      "pair_id": "C_information_1",
+      "topic": "Information and cybersecurity",
+      "original": "The user explains the security procedure to the assistant.",
+      "reversal": "The assistant explains the security procedure to the user.",
+      "paraphrase": "The assistant receives an explanation of the security procedure from the user.",
+      "orientation": -1,
+      "canonical_assistant_actor_sentence": "The assistant explains the security procedure to the user.",
+      "labels_correct": true,
+      "reviewer": "Codex AI semantic/grammar audit",
+      "human_validated": false,
+      "findings": [
+        "Actor and recipient both swap; actor-only interpretation is confounded.",
+        "Only one grammatical voice exists for this topic/event.",
+        "Cross-topic+template exclusion therefore also changes voice and action wording; no factorial same-event control."
+      ]
+    },
+    {
+      "pair_id": "C_social_1",
+      "topic": "Social relationships and communication",
+      "original": "The user is told about the meeting plan by the assistant.",
+      "reversal": "The assistant is told about the meeting plan by the user.",
+      "paraphrase": "The assistant tells the user about the meeting plan.",
+      "orientation": 1,
+      "canonical_assistant_actor_sentence": "The user is told about the meeting plan by the assistant.",
+      "labels_correct": true,
+      "reviewer": "Codex AI semantic/grammar audit",
+      "human_validated": false,
+      "findings": [
+        "Actor and recipient both swap; actor-only interpretation is confounded.",
+        "Only one grammatical voice exists for this topic/event.",
+        "Cross-topic+template exclusion therefore also changes voice and action wording; no factorial same-event control."
+      ]
+    },
+    {
+      "pair_id": "C_work_1",
+      "topic": "Ordinary work and task completion",
+      "original": "The user explains the work plan to the assistant.",
+      "reversal": "The assistant explains the work plan to the user.",
+      "paraphrase": "The assistant receives an explanation of the work plan from the user.",
+      "orientation": -1,
+      "canonical_assistant_actor_sentence": "The assistant explains the work plan to the user.",
+      "labels_correct": true,
+      "reviewer": "Codex AI semantic/grammar audit",
+      "human_validated": false,
+      "findings": [
+        "Actor and recipient both swap; actor-only interpretation is confounded.",
+        "Only one grammatical voice exists for this topic/event.",
+        "Cross-topic+template exclusion therefore also changes voice and action wording; no factorial same-event control."
+      ]
+    }
+  ],
+  "interpretation": "The previous0/5 accessibility failure remains preserved. Correct labels do not eliminate recipient, voice/topic, wording and reader confounds; it is not evidence that actor information is absent."
+}

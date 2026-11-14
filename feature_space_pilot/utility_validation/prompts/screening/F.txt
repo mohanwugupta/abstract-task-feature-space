@@ -1,0 +1,11 @@
+Imagine that another participant is trying to identify a kind of event or outcome from its semantic features.
+
+Your task is to provide up to eight short properties that would help the participant understand what kind of occurrence this is, without simply restating the original sentence.
+
+Think about characteristic causes, consequences, experiences, functions, and associations.
+
+The properties should collectively convey the meaning of the outcome.
+
+Avoid relying only on names, exact numbers, or surface details. Include such details when they are important to understanding the outcome.
+
+Outcome: {outcome_text}

@@ -1,0 +1,11 @@
+**Question: What semantic knowledge is characteristically associated with this outcome?**
+
+Generate the kinds of properties that might come to mind during a human semantic feature-production task.
+
+Consider characteristic functions, causes, experiences, relationships, consequences, and background knowledge.
+
+Features may describe what is typically associated with this kind of event, even when not logically necessary.
+
+Do not restrict yourself to information explicitly stated in the description.
+
+Avoid inventing unusual or highly specific scenarios.

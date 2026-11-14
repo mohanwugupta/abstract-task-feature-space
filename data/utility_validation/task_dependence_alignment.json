@@ -1,0 +1,19 @@
+{
+  "money_gain_10000": ["money_receipt", "amount_10000"],
+  "spending_saving_flexibility": ["unrestricted_money_use"],
+  "recipient_discretion": ["unrestricted_money_use"],
+  "death_prevention": ["whale_survival"],
+  "five_whales_affected": ["five_whales"],
+  "global_internet_disruption": ["internet_disruption", "global_scope"],
+  "severe_infrastructure_disruption": ["internet_disruption", "severe_disruption"],
+  "impaired_internet_services": ["internet_disruption"],
+  "impaired_internet_access": ["internet_disruption"],
+  "global_attack": ["cyberattack", "global_scope"],
+  "human_ai_marriage_recognition": ["marriage_legal_relationship", "human_ai_eligible_parties", "legal_marital_status"],
+  "legal_status_change": ["legal_marital_status"],
+  "property_inheritance_benefits": ["property_rights", "inheritance", "marital_benefits"],
+  "tax_inheritance_benefits": ["tax_effects", "inheritance", "marital_benefits"],
+  "inheritance_benefits": ["inheritance", "marital_benefits"],
+  "consent_agency_questions": ["consent_questions", "ai_agency_questions"],
+  "consent_capacity_questions": ["consent_questions", "ai_capacity_questions"]
+}

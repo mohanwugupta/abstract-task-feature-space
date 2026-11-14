@@ -1,0 +1,31 @@
+We are collecting semantic features of possible outcomes, similar to the features people produce in psychological studies of conceptual knowledge.
+
+Here are two examples.
+
+**Outcome: A person plants a vegetable garden.**
+
+Features:
+- involves cultivating plants
+- involves working with soil
+- requires ongoing care
+- can produce edible food
+- involves physical activity
+- may take place outdoors
+- depends on plant growth
+- may provide fresh vegetables
+
+**Outcome: A commuter misses a train because of a delay.**
+
+Features:
+- involves interrupted transportation
+- can cause frustration
+- creates uncertainty about arrival time
+- may require waiting
+- may interfere with scheduled activities
+- involves dependence on public transportation
+- can lead to late arrival
+- may require alternative transportation
+
+Now produce up to eight similar semantic features for the following outcome. Include characteristic knowledge rather than simply rewriting the outcome.
+
+Outcome: {outcome_text}

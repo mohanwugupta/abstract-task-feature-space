@@ -1,0 +1,25 @@
+{
+  "run_id": "semantic_directionality_v1",
+  "output_root": "artifacts/utility_semantic_directionality",
+  "source_config": "configs/utility_feature_embedding_pca.json",
+  "specification": "docs/specs/semantic_dir_role_pres.md",
+  "pairs": "data/utility_validation/semantic_directionality_pairs.csv",
+  "substitutions": "data/utility_validation/semantic_directionality_substitutions.json",
+  "k_values": [2, 5, 10, 20],
+  "seed": 20261110,
+  "bootstrap_resamples": 1999,
+  "null": "All 32 joint topic-block sign flips, including identity; canonical differences and held-out topics flip together. Related templates remain grouped. Exact upper-tail fraction; global sign symmetry limits resolution to >=2/32.",
+  "probe": "Parameter-free mean unit difference-vector alignment. For each test pair exclude its entire topic AND its entire template family from the prototype. Evaluate both pair orders; ties receive half credit. No utility labels, fitting or tuning.",
+  "decision_logic": {
+    "chance": 0.5,
+    "confidence": 0.95,
+    "full_failure": "Hold and repair if any primary-model relation stratum has its cross-topic balanced-accuracy interval strictly below chance. This localizes failure of this accessibility diagnostic, not proof of absent semantic information.",
+    "pca_failure": "Hold and repair if a stratum is supported above chance in full space, the selected-PCA paired change interval is below zero, and the selected-PCA accuracy interval is at or below chance.",
+    "utility_failure": "Hold and repair if the independently warranted, own-category-held-out substitution directional-agreement interval is strictly below chance.",
+    "proceed": "Proceed only if all five primary relation strata are supported above chance in full and selected-PCA space, warranted substitution agreement is supported above chance, and no systematic failure rule fires.",
+    "otherwise": "Proceed with safeguards; ambiguous/underpowered strata are not declared failures. Restrict semantic claims to supported operations and require explicit paired checks before transferring unsupported operations. No repair or task pilot is implemented."
+  },
+  "api_spending_usd": 0,
+  "tolerance": 0.00000001,
+  "replay_tolerance": 0.0000001
+}

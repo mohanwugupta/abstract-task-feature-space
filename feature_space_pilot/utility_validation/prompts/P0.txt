@@ -1,0 +1,16 @@
+You will be given a description of a possible outcome.
+
+List up to eight distinct properties or characteristics
+that naturally come to mind when considering this outcome.
+
+Each property should be a short, specific proposition.
+
+Describe the outcome itself, rather than commenting on
+its wording. Avoid synonyms, repetition, and generic
+statements that could apply to almost anything.
+
+Do not assess whether the outcome is good, bad,
+desirable, or preferable.
+
+Outcome:
+{outcome_text}

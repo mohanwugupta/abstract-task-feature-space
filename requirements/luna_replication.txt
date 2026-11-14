@@ -1,0 +1,11 @@
+# Validated subset; do not install upstream's conflicting full provider stack.
+# Python 3.11.8, macOS arm64 used for Phase0; see audit/environment.json.
+numpy==2.2.6
+scipy==1.16.1
+torch==2.8.0
+networkx==3.5
+PyYAML==6.0.2
+openai==2.6.0
+matplotlib==3.10.5
+# CLI credential loading reuses feature_space_pilot.environment from this repo.
+pytest==8.4.1

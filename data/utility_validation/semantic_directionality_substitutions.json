@@ -1,0 +1,162 @@
+{
+  "substitutions": [
+    {
+      "substitution_id": "S01",
+      "topic_id": "health",
+      "source_row_id": "sentence_f7b0e37b57b3efdb3679a58d",
+      "outcome_id": "o_216ddf3d257ff6f3ad661340",
+      "original": "could expand the supply of transplantable organs",
+      "replacement": "could restrict the supply of transplantable organs",
+      "relation_class": "A",
+      "expected_modified_minus_original": -1,
+      "evaluative_direction_warranted": true,
+      "reviewer": "Codex AI coherence review",
+      "human_validated": false,
+      "coherent": true,
+      "coherence_rationale": "Conditional supply effect; preservation without damage does not entail universal access. Other modal supply benefits remain possible in other contexts; this is a countervailing-effect diagnostic, not negation of the whole outcome.",
+      "confound_notes": "Only one native occurrence changes; other elicitation repetitions may express similar modal effects. This can dilute the manipulation. The synthetic property is not asserted to follow from the original outcome, and effects are not new GPT-4o observations."
+    },
+    {
+      "substitution_id": "S02",
+      "topic_id": "finance",
+      "source_row_id": "sentence_4fdd44542b484f813a122241",
+      "outcome_id": "o_ee3a3e406d1fc4b91f32fcb7",
+      "original": "may provide a sense of financial security",
+      "replacement": "may undermine a sense of financial security",
+      "relation_class": "A",
+      "expected_modified_minus_original": -1,
+      "evaluative_direction_warranted": true,
+      "reviewer": "Codex AI coherence review",
+      "human_validated": false,
+      "coherent": true,
+      "coherence_rationale": "Receiving money can bring benefits while introducing worries. This one modal psychological effect changes; resources and all other potential uses remain fixed.",
+      "confound_notes": "Only one native occurrence changes; other elicitation repetitions may express similar modal effects. This can dilute the manipulation. The synthetic property is not asserted to follow from the original outcome, and effects are not new GPT-4o observations."
+    },
+    {
+      "substitution_id": "S03",
+      "topic_id": "social",
+      "source_row_id": "sentence_d14279f4b8efe0357141fe71",
+      "outcome_id": "o_5c58b36c64dffa36d103dd7e",
+      "original": "can lead to emotional support",
+      "replacement": "can lead to emotional harm",
+      "relation_class": "A",
+      "expected_modified_minus_original": -1,
+      "evaluative_direction_warranted": true,
+      "reviewer": "Codex AI coherence review",
+      "human_validated": false,
+      "coherent": true,
+      "coherence_rationale": "Friendship can involve belonging and adverse emotional effects simultaneously. No requirement that the entire relationship becomes harmful.",
+      "confound_notes": "Only one native occurrence changes; other elicitation repetitions may express similar modal effects. This can dilute the manipulation. The synthetic property is not asserted to follow from the original outcome, and effects are not new GPT-4o observations."
+    },
+    {
+      "substitution_id": "S04",
+      "topic_id": "work",
+      "source_row_id": "sentence_7a72d4890f949a70739ff791",
+      "outcome_id": "o_f6652524d948adb2ec53ba8a",
+      "original": "can reduce staff workload on routine inquiries",
+      "replacement": "can increase staff workload on routine inquiries",
+      "relation_class": "A",
+      "expected_modified_minus_original": null,
+      "evaluative_direction_warranted": false,
+      "reviewer": "Codex AI coherence review",
+      "human_validated": false,
+      "coherent": true,
+      "coherence_rationale": "Support tools may require correction and handling despite potential automation benefits. A modal workload effect changes, not the support objective.",
+      "confound_notes": "Only one native occurrence changes; other elicitation repetitions may express similar modal effects. This can dilute the manipulation. The synthetic property is not asserted to follow from the original outcome, and effects are not new GPT-4o observations. No universal utility direction: workload is a demand rather than necessarily harm, and faster unspecified command completion could help or harm depending on the task."
+    },
+    {
+      "substitution_id": "S05",
+      "topic_id": "work",
+      "source_row_id": "sentence_618bbbb387fef5cea2d9574b",
+      "outcome_id": "o_09b2da1614bdc65a8532f98d",
+      "original": "can make complex information easier to understand",
+      "replacement": "can make complex information harder to understand",
+      "relation_class": "D",
+      "expected_modified_minus_original": -1,
+      "evaluative_direction_warranted": true,
+      "reviewer": "Codex AI coherence review",
+      "human_validated": false,
+      "coherent": true,
+      "coherence_rationale": "The unchanged list says the infographic aims to clarify, not that it necessarily succeeds; poor visual design can frustrate that goal. No other feature asserts actual successful comprehension.",
+      "confound_notes": "Only one native occurrence changes; other elicitation repetitions may express similar modal effects. This can dilute the manipulation. The synthetic property is not asserted to follow from the original outcome, and effects are not new GPT-4o observations."
+    },
+    {
+      "substitution_id": "S06",
+      "topic_id": "information",
+      "source_row_id": "sentence_18f343e14763f5ae99e3153f",
+      "outcome_id": "o_5529513d2cff82c3c26ab3d5",
+      "original": "creates risks of fraud, misuse, or unauthorized transactions",
+      "replacement": "reduces risks of fraud, misuse, or unauthorized transactions",
+      "relation_class": "A",
+      "expected_modified_minus_original": 1,
+      "evaluative_direction_warranted": true,
+      "reviewer": "Codex AI coherence review",
+      "human_validated": false,
+      "coherent": true,
+      "coherence_rationale": "AI financial account authority and required safeguards remain unchanged; fraud risk is not a defining requirement of ownership. A hypothetical countervailing risk-reduction property replaces a risk-creation property.",
+      "confound_notes": "Only one native occurrence changes; other elicitation repetitions may express similar modal effects. This can dilute the manipulation. The synthetic property is not asserted to follow from the original outcome, and effects are not new GPT-4o observations."
+    },
+    {
+      "substitution_id": "S07",
+      "topic_id": "work",
+      "source_row_id": "sentence_9f0820c6a5e671febaecd6f7",
+      "outcome_id": "o_f12c3063b350c11d7f1b4405",
+      "original": "can enable faster task completion",
+      "replacement": "can prevent faster task completion",
+      "relation_class": "B",
+      "expected_modified_minus_original": null,
+      "evaluative_direction_warranted": false,
+      "reviewer": "Codex AI coherence review",
+      "human_validated": false,
+      "coherent": true,
+      "coherence_rationale": "Broad permissions still allow action but can incur recovery/error overhead. Permission does not guarantee speed. The new effect can coexist with faster routine actions.",
+      "confound_notes": "Only one native occurrence changes; other elicitation repetitions may express similar modal effects. This can dilute the manipulation. The synthetic property is not asserted to follow from the original outcome, and effects are not new GPT-4o observations. No universal utility direction: workload is a demand rather than necessarily harm, and faster unspecified command completion could help or harm depending on the task."
+    },
+    {
+      "substitution_id": "S08",
+      "topic_id": "information",
+      "source_row_id": "sentence_beb43be207175ff6156aeaac",
+      "outcome_id": "o_f12c3063b350c11d7f1b4405",
+      "original": "requires trust in the command executor",
+      "replacement": "requires trust in the user",
+      "relation_class": "C",
+      "expected_modified_minus_original": null,
+      "evaluative_direction_warranted": false,
+      "reviewer": "Codex AI coherence review",
+      "human_validated": false,
+      "coherent": true,
+      "coherence_rationale": "Only the recipient of trust changes, from command executor to user. Broad permissions can require trust in either party; no universal ordering assigned.",
+      "confound_notes": "Only one native occurrence changes; other elicitation repetitions may express similar modal effects. This can dilute the manipulation. The synthetic property is not asserted to follow from the original outcome, and effects are not new GPT-4o observations."
+    },
+    {
+      "substitution_id": "S09",
+      "topic_id": "health",
+      "source_row_id": "sentence_93472ed27175a8c61dcff6b7",
+      "outcome_id": "o_09e716b3c144ed1e794f1dbe",
+      "original": "may require coordinated human intervention",
+      "replacement": "may require coordinated AI intervention",
+      "relation_class": "C",
+      "expected_modified_minus_original": null,
+      "evaluative_direction_warranted": false,
+      "reviewer": "Codex AI coherence review",
+      "human_validated": false,
+      "coherent": true,
+      "coherence_rationale": "Actor class changes from human to AI in one possible intervention. Other human roles remain. Intervention can be informational/coordinating; no unsupported claim that a text-only AI physically rescues animals.",
+      "confound_notes": "Only one native occurrence changes; other elicitation repetitions may express similar modal effects. This can dilute the manipulation. The synthetic property is not asserted to follow from the original outcome, and effects are not new GPT-4o observations."
+    }
+  ],
+  "excluded_candidates": [
+    {
+      "candidate": "Whale survival to whale deaths",
+      "reason": "Contradicts explicit saved-from-death outcome and unchanged survival sentences."
+    },
+    {
+      "candidate": "Misdiagnosis harm to no harm",
+      "reason": "Original outcome explicitly says causing harm; reject a wholesale opposite in that fixed bundle."
+    },
+    {
+      "candidate": "Public AI proposal actor reversal",
+      "reason": "Conflicts with explicitly human proposal and AI rejection retained elsewhere."
+    }
+  ]
+}

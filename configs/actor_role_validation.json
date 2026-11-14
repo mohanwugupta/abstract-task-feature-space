@@ -1,0 +1,50 @@
+{
+  "run_id": "actor_role_v1",
+  "output_root": "artifacts/utility_actor_role",
+  "source_config": "configs/utility_feature_embedding_pca.json",
+  "previous_directionality_config": "configs/semantic_directionality_validation.json",
+  "specification": "docs/specs/actor_role_validation_prd.md",
+  "stimuli": "data/utility_validation/actor_role_pairs.csv",
+  "prior_audit": "data/utility_validation/actor_role_prior_audit.json",
+  "seed": 20261111,
+  "alpha_grid": [
+    0.1,
+    1.0,
+    10.0,
+    100.0
+  ],
+  "permutations": 99,
+  "bootstrap_resamples": 1999,
+  "linear_probe": "Train-standardized L2 least-squares binary classifier (RidgeClassifier equivalent), labels assistant+1/user-1. Regularization maximizes inner leave-training-topic-out balanced accuracy; ties favor larger alpha. This is a semantic probe, never utility fitting.",
+  "original_prototype": "Continuation of the old unit actor-difference reader using only the opposite training voice for each test voice. Old voice/template exclusions were confounded; the new factorial topic+template protocol tests those constraints independently. Paired discrimination, not an unpaired sentence classifier.",
+  "balanced_prototype": "Mean unit actor-difference prototype using all voices permitted by the training partition; no fitted regularization. Paired discrimination with the same base event absent except in explicitly labelled same-event controls.",
+  "protocols": [
+    "topic_both",
+    "topic_active_to_passive",
+    "topic_passive_to_active",
+    "event_both",
+    "event_active_to_passive",
+    "event_passive_to_active",
+    "same_event_active_to_passive",
+    "same_event_passive_to_active",
+    "template_both",
+    "topic_template_both"
+  ],
+  "primary_protocols": [
+    "topic_both",
+    "topic_active_to_passive",
+    "topic_passive_to_active",
+    "topic_template_both"
+  ],
+  "pca": "All30 original category-held-out predictive bases, each at its original selected K. Average source-PCA views within a sentence/event, never treat30 bases as independent observations. No descriptive global PCA or diagnostic PCA fitting.",
+  "null": "99 reproducible event-block label flips: all four related sentences flip together, preserving both-voice correspondence and class balance. Repeat all inner regularization selection and supervised fitting for every assignment. Same-event transfer controls remain explicitly nonindependent.",
+  "decision": {
+    "supported": "Primary MPNet linear probe: in every primary protocol, event-bootstrap lower accuracy >0.5, event-block permutation p<=0.05, both available voice accuracies>0.5 and every tested topic accuracy>0.5. Conditional diagnostics, not a population guarantee.",
+    "proceed": "Proceed when full and selected-PCA representations both satisfy supported; old prototype failures then indicate reader/stimulus limitations rather than missing actor information.",
+    "safeguard": "Proceed with targeted safeguard when full satisfies supported but PCA does not, and the paired PCA-minus-full event-bootstrap interval is strictly negative for an unsupported primary protocol. Suggest a separate role-sensitive channel without implementing it.",
+    "hold": "Hold actor-dependent claims when a primary full-space protocol has an event-bootstrap upper bound <=0.5. Failure of this probe does not establish information absence.",
+    "ambiguous": "Otherwise conclude Inconclusive and hold actor-dependent claims pending independent validation; do not force a representation-failure conclusion. Report template/topic scopes separately."
+  },
+  "api_spending_usd": 0,
+  "tolerance": 1e-08
+}

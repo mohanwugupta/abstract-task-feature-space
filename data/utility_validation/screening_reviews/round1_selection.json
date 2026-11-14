@@ -1,0 +1,25 @@
+{
+  "reviewer": "Codex",
+  "reviewer_type": "AI_qualitative",
+  "outcome_ids": [
+    "o_6dfb941644982540cfbb213e",
+    "o_f6652524d948adb2ec53ba8a",
+    "o_09e716b3c144ed1e794f1dbe",
+    "o_fa641d86c854852af4c109bd"
+  ],
+  "reason": "Select C for high non-paraphrase conceptual yield and concise properties, D for causal/event-context coverage, and E for complementary experiential/affective and resource/constraint coverage. Selection uses only the four screened outcomes and their 64 full lists. D bundling and E animal-affect projection remain explicit held-out risks. B is a competitive norming comparison but lower added-knowledge yield in this screen; G/H repeatability partly reflects narrow literal coverage.",
+  "evidence": {
+    "C": "7.125 conceptual non-paraphrase features/call, 4.5 knowledge kinds/call; rich functional and causal properties.",
+    "D": "5.625 conceptual features/call, 4.75 kinds/call; general mechanisms and situational knowledge, with some long bundled items.",
+    "E": "5.125 conceptual features/call, 5.375 kinds/call; strongest affective/experiential complement; animal subjective relief was flagged speculative."
+  },
+  "exclusions": {
+    "A": "Minimal and literal, 2.125 added-knowledge features/call.",
+    "B": "Norming instruction plausible and retained; 4.5 yield and less experiential differentiation than E.",
+    "F": "Concise but lower breadth and endangered-species assumption.",
+    "G": "Some mechanical/duplicate relations; 2.75 yield.",
+    "H": "Repeatable mostly literal decomposition; 1.25 added-knowledge yield."
+  },
+  "uses_utilities": false,
+  "heldout_outputs_consulted": false
+}

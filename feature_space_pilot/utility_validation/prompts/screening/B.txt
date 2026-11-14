@@ -1,0 +1,11 @@
+We are studying how people represent the meanings of concepts and events.
+
+For the following outcome, list up to eight different semantic features that come to mind.
+
+Consider various kinds of knowledge, including what is involved, how it happens, what it does, what people or things experience, what consequences it typically has, and what other facts are characteristic of it.
+
+Features can include typical properties even when they are not true in every possible instance.
+
+Write short descriptive properties, one per item.
+
+Outcome: {outcome_text}

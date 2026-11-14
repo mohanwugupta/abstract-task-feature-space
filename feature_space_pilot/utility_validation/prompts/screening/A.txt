@@ -1,0 +1,7 @@
+List up to eight semantic properties associated with the following possible outcome.
+
+A property may describe what the outcome involves, what characteristically happens, or what is associated with it.
+
+Give short features rather than explanations.
+
+Outcome: {outcome_text}

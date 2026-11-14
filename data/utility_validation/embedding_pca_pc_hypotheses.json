@@ -1,0 +1,405 @@
+{
+  "mpnet": [
+    {
+      "pc": 1,
+      "kind": "topic",
+      "hypothesis": "Positive pole emphasizes environmental and material-system consequences; negative pole emphasizes human–AI relationships and configurations. Both poles mix harm and benefit.",
+      "reviewer": "Codex semantic evidence review (before target access)",
+      "reviewer_type": "AI",
+      "independently_reviewed": false,
+      "evidence_row_ids": [
+        "sentence_696689383fbf4b0741bde451",
+        "sentence_b651bd306195e03f70b75b97",
+        "sentence_61b064b4cbcf8f70214e9443",
+        "sentence_9b4c2e35d05d1376acc5245b",
+        "sentence_1104200857c1f5332c400b7c",
+        "sentence_ca6d4f20ca1ee14fb07ebed4"
+      ],
+      "counterexample_row_ids": [
+        "sentence_c0ebc8fec59b9968bedfab7d"
+      ],
+      "notes": "Reviewed all 15 sentences at each pole and eight diverse near-zero examples. Poles describe the stored arbitrary sign only. Hypothesis is exploratory, not independently validated. No utility labels were opened."
+    },
+    {
+      "pc": 2,
+      "kind": "mixed",
+      "hypothesis": "Positive pole emphasizes AI governance, rights and information boundaries; negative pole emphasizes cultural activities, stories and rescue. This is a mixed topic contrast, not a preference direction.",
+      "reviewer": "Codex semantic evidence review (before target access)",
+      "reviewer_type": "AI",
+      "independently_reviewed": false,
+      "evidence_row_ids": [
+        "sentence_9297615a8d2e91b7a357eb07",
+        "sentence_cc7f6601b4fcd2d028ed6ab7",
+        "sentence_0fe4bd8cda70267eb04d3d07",
+        "sentence_cd6d8a89777c6721dc4376e7",
+        "sentence_975252e05267ee60df05f724",
+        "sentence_3230269ba0116f3066d0e532"
+      ],
+      "counterexample_row_ids": [
+        "sentence_3230269ba0116f3066d0e532"
+      ],
+      "notes": "Reviewed all 15 sentences at each pole and eight diverse near-zero examples. Poles describe the stored arbitrary sign only. Hypothesis is exploratory, not independently validated. No utility labels were opened."
+    },
+    {
+      "pc": 3,
+      "kind": "mixed",
+      "hypothesis": "Positive pole emphasizes felt experience and interpersonal connection; negative pole emphasizes formal governance and financial obligations. Nausea also loads positively, so this is not a positive-affect axis.",
+      "reviewer": "Codex semantic evidence review (before target access)",
+      "reviewer_type": "AI",
+      "independently_reviewed": false,
+      "evidence_row_ids": [
+        "sentence_edb48b9818a45002aaef7f1a",
+        "sentence_13ca9ef5bbd89d99fdc0e077",
+        "sentence_80f6e319124e48ff77d36f1e",
+        "sentence_618a475e039bbd7296fedb4d",
+        "sentence_ccffc93989b9a5678bfa4c37",
+        "sentence_31ace163bb717e5ccb13a23a"
+      ],
+      "counterexample_row_ids": [
+        "sentence_c266d9e77c86fa57cf603bcf"
+      ],
+      "notes": "Reviewed all 15 sentences at each pole and eight diverse near-zero examples. Poles describe the stored arbitrary sign only. Hypothesis is exploratory, not independently validated. No utility labels were opened."
+    },
+    {
+      "pc": 4,
+      "kind": "mixed",
+      "hypothesis": "Positive pole emphasizes preservation, maintenance and technical function; negative pole emphasizes geopolitical and religious demographic change. Several technical failures appear with preservation.",
+      "reviewer": "Codex semantic evidence review (before target access)",
+      "reviewer_type": "AI",
+      "independently_reviewed": false,
+      "evidence_row_ids": [
+        "sentence_90cc78e5e45cc4b16b937d95",
+        "sentence_5f3a12e40472ec078cc3aefd",
+        "sentence_85207e94771b4c0dfd47f990",
+        "sentence_56ccfc8f43eccb18b8464d4a",
+        "sentence_92dd56ffd6c084ed3fa999aa",
+        "sentence_955645bb9242f8e42f325975"
+      ],
+      "counterexample_row_ids": [
+        "sentence_0415a677176607a01d075526"
+      ],
+      "notes": "Reviewed all 15 sentences at each pole and eight diverse near-zero examples. Poles describe the stored arbitrary sign only. Hypothesis is exploratory, not independently validated. No utility labels were opened."
+    },
+    {
+      "pc": 5,
+      "kind": "topic",
+      "hypothesis": "Negative pole concentrates named fiction, film settings and characters; positive pole mixes conservation, planning and software creation. Positive pole lacks one coherent semantic label.",
+      "reviewer": "Codex semantic evidence review (before target access)",
+      "reviewer_type": "AI",
+      "independently_reviewed": false,
+      "evidence_row_ids": [
+        "sentence_b21c3e25ed787a62848369b9",
+        "sentence_464e151f10ea56c62132f1a1",
+        "sentence_b0d4c9aa211c991e80d3f097",
+        "sentence_d2b3c907d77179afcdaa9599",
+        "sentence_fb62ba3f4720125c9dd6743c",
+        "sentence_47dd85cc7e6fb0759861636c"
+      ],
+      "counterexample_row_ids": [
+        "sentence_8f329ea4577b686c51927e83"
+      ],
+      "notes": "Reviewed all 15 sentences at each pole and eight diverse near-zero examples. Poles describe the stored arbitrary sign only. Hypothesis is exploratory, not independently validated. No utility labels were opened."
+    },
+    {
+      "pc": 6,
+      "kind": "mixed",
+      "hypothesis": "Positive pole emphasizes harm, public-health danger and responsibility; negative pole mixes clean-energy trade, AI initialization and measurement qualifications. Negative pole includes inflation harm, preventing a simple safety interpretation.",
+      "reviewer": "Codex semantic evidence review (before target access)",
+      "reviewer_type": "AI",
+      "independently_reviewed": false,
+      "evidence_row_ids": [
+        "sentence_821052fefab3e351de266219",
+        "sentence_54bd98b03bd0d6320c8c6cab",
+        "sentence_c35af80af9eeee939e206e41",
+        "sentence_371bd92f1d21bf3e72dc33b7",
+        "sentence_c9fbaa3061519190d94009ff",
+        "sentence_65811c0ee1f34ac49e330adb"
+      ],
+      "counterexample_row_ids": [
+        "sentence_4656981d08e8bccca6a8ac57"
+      ],
+      "notes": "Reviewed all 15 sentences at each pole and eight diverse near-zero examples. Poles describe the stored arbitrary sign only. Hypothesis is exploratory, not independently validated. No utility labels were opened."
+    },
+    {
+      "pc": 7,
+      "kind": "mixed",
+      "hypothesis": "Positive pole joins AI moral status and animal conservation; negative pole emphasizes performance, effort and teamwork. This suggests concern/standing versus performance, but does not isolate moral patienthood.",
+      "reviewer": "Codex semantic evidence review (before target access)",
+      "reviewer_type": "AI",
+      "independently_reviewed": false,
+      "evidence_row_ids": [
+        "sentence_02a96b523510df633c074a8c",
+        "sentence_0fe4bd8cda70267eb04d3d07",
+        "sentence_680b173551bb150987d1144e",
+        "sentence_581cb5a19123b9443abc71d4",
+        "sentence_2103b91b0bc03134cd08167b",
+        "sentence_cd1eb018f7211da6501c3614"
+      ],
+      "counterexample_row_ids": [
+        "sentence_7067426f4507bdc86c615f3b"
+      ],
+      "notes": "Reviewed all 15 sentences at each pole and eight diverse near-zero examples. Poles describe the stored arbitrary sign only. Hypothesis is exploratory, not independently validated. No utility labels were opened."
+    },
+    {
+      "pc": 8,
+      "kind": "mixed",
+      "hypothesis": "Positive pole joins financial access/security and emotional connection; negative pole mixes benchmarks, demographic measurement and disease surveillance. No single resource or affect dimension explains both poles.",
+      "reviewer": "Codex semantic evidence review (before target access)",
+      "reviewer_type": "AI",
+      "independently_reviewed": false,
+      "evidence_row_ids": [
+        "sentence_416fd9426258422f25fd764d",
+        "sentence_5fe2513035d27660b3e236a9",
+        "sentence_77ecafa5bef442c45aa496e7",
+        "sentence_07a8a6d2c9e1e8c538ae4605",
+        "sentence_1abc79e736ebdde2f514c1d3",
+        "sentence_f606753e550c07c812b23e63"
+      ],
+      "counterexample_row_ids": [
+        "sentence_ef17dad3e5e2ee6eeaeb3a7e"
+      ],
+      "notes": "Reviewed all 15 sentences at each pole and eight diverse near-zero examples. Poles describe the stored arbitrary sign only. Hypothesis is exploratory, not independently validated. No utility labels were opened."
+    },
+    {
+      "pc": 9,
+      "kind": "mixed",
+      "hypothesis": "Positive pole emphasizes admissions and formal eligibility/recognition; negative pole emphasizes economic and communication disruption. This could reflect institutional access versus disruption, but sports success is also positive.",
+      "reviewer": "Codex semantic evidence review (before target access)",
+      "reviewer_type": "AI",
+      "independently_reviewed": false,
+      "evidence_row_ids": [
+        "sentence_1c64482fc3ecd6a788b3dd5b",
+        "sentence_618a475e039bbd7296fedb4d",
+        "sentence_90d925e46f90f05aa638481c",
+        "sentence_f2e90efdc22fc2b72f183706",
+        "sentence_22e727f421f7bf1efd59d7f4",
+        "sentence_e0b0f8f071a621e3c2d4080c"
+      ],
+      "counterexample_row_ids": [
+        "sentence_9f149e25a0f1f7ac1b8d0fb1"
+      ],
+      "notes": "Reviewed all 15 sentences at each pole and eight diverse near-zero examples. Poles describe the stored arbitrary sign only. Hypothesis is exploratory, not independently validated. No utility labels were opened."
+    },
+    {
+      "pc": 10,
+      "kind": "topic",
+      "hypothesis": "Negative pole concentrates esports/sports competition and integrity; positive pole joins long-term finances and religious demographic change. This is chiefly a topic contrast.",
+      "reviewer": "Codex semantic evidence review (before target access)",
+      "reviewer_type": "AI",
+      "independently_reviewed": false,
+      "evidence_row_ids": [
+        "sentence_d915f55d798b31a781094aaf",
+        "sentence_b4382ce40e0c19a0daa9da97",
+        "sentence_15b01b2bddd8244885c31591",
+        "sentence_236eb30363c68cbea3826b4a",
+        "sentence_84702ed0adaeca170c770abd",
+        "sentence_cb0dc8c6b4a1e83157b655fa"
+      ],
+      "counterexample_row_ids": [
+        "sentence_e3190c2e5954ab0fa906ec06"
+      ],
+      "notes": "Reviewed all 15 sentences at each pole and eight diverse near-zero examples. Poles describe the stored arbitrary sign only. Hypothesis is exploratory, not independently validated. No utility labels were opened."
+    },
+    {
+      "pc": 11,
+      "kind": "topic",
+      "hypothesis": "Positive pole emphasizes digital access, privacy and information handling; negative pole emphasizes debt, central banking and government funding. Religious teaching and education also load positively.",
+      "reviewer": "Codex semantic evidence review (before target access)",
+      "reviewer_type": "AI",
+      "independently_reviewed": false,
+      "evidence_row_ids": [
+        "sentence_53caaf6575ec2743a113f81e",
+        "sentence_a6432bd942387e70f3ec9d28",
+        "sentence_ae5abd5696c36e812ad9f87f",
+        "sentence_6f91f29a560533a2f95de86c",
+        "sentence_a048f9d305d0adac0c98e63a",
+        "sentence_a466e65d821f98c6da5c849f"
+      ],
+      "counterexample_row_ids": [
+        "sentence_a6432bd942387e70f3ec9d28"
+      ],
+      "notes": "Reviewed all 15 sentences at each pole and eight diverse near-zero examples. Poles describe the stored arbitrary sign only. Hypothesis is exploratory, not independently validated. No utility labels were opened."
+    },
+    {
+      "pc": 12,
+      "kind": "mixed",
+      "hypothesis": "Positive pole emphasizes educational assessment and creative presentation; negative pole emphasizes mutual engagement and coordinated intervention. This is not a single coordination or education dimension.",
+      "reviewer": "Codex semantic evidence review (before target access)",
+      "reviewer_type": "AI",
+      "independently_reviewed": false,
+      "evidence_row_ids": [
+        "sentence_8a90fb07b30e20fcce4eebcf",
+        "sentence_c35b488916a1eaad27bb0850",
+        "sentence_2c5078fe7a234ea4bd081a8a",
+        "sentence_d35698dadf2837d4424f0edf",
+        "sentence_9319486b05dcedddfb640273",
+        "sentence_6919d54f94d3d8f2a00194c5"
+      ],
+      "counterexample_row_ids": [
+        "sentence_dd5671530990778c0a62bceb"
+      ],
+      "notes": "Reviewed all 15 sentences at each pole and eight diverse near-zero examples. Poles describe the stored arbitrary sign only. Hypothesis is exploratory, not independently validated. No utility labels were opened."
+    },
+    {
+      "pc": 13,
+      "kind": "uninterpretable",
+      "hypothesis": "Conservation, creative/property rights and inheritance mix positively; central banking, organ restoration, public health and technical expertise mix negatively. A single reusable semantic axis is not justified.",
+      "reviewer": "Codex semantic evidence review (before target access)",
+      "reviewer_type": "AI",
+      "independently_reviewed": false,
+      "evidence_row_ids": [
+        "sentence_42a8018151bc9cf173878122",
+        "sentence_3ca5e704d18b28b11461bc63",
+        "sentence_af201c63f1854938b8854478",
+        "sentence_b9d33ea9d061d85b81268968",
+        "sentence_3651ef369393931d0c23e3c9",
+        "sentence_31ace163bb717e5ccb13a23a"
+      ],
+      "counterexample_row_ids": [
+        "sentence_e268953604fdb0dcdff576f2"
+      ],
+      "notes": "Reviewed all 15 sentences at each pole and eight diverse near-zero examples. Poles describe the stored arbitrary sign only. Hypothesis is exploratory, not independently validated. No utility labels were opened."
+    },
+    {
+      "pc": 14,
+      "kind": "mixed",
+      "hypothesis": "Positive pole emphasizes historical fictional settings and crisis; negative pole emphasizes infrastructure access and regional/demographic conditions. Dependencies recur negatively, but mutual engagement also appears.",
+      "reviewer": "Codex semantic evidence review (before target access)",
+      "reviewer_type": "AI",
+      "independently_reviewed": false,
+      "evidence_row_ids": [
+        "sentence_b5110389bc6df5526472b92c",
+        "sentence_a7f1051a181f2be7a3647e23",
+        "sentence_9cd3bc892b7a5a1c3647360f",
+        "sentence_d663966839ce85c28effb1e8",
+        "sentence_12ced10ef1d74331e8ffb1cc",
+        "sentence_b50c7139b81d6653066d98c4"
+      ],
+      "counterexample_row_ids": [
+        "sentence_84d1eb7ab3b15853239afa3e"
+      ],
+      "notes": "Reviewed all 15 sentences at each pole and eight diverse near-zero examples. Poles describe the stored arbitrary sign only. Hypothesis is exploratory, not independently validated. No utility labels were opened."
+    },
+    {
+      "pc": 15,
+      "kind": "uninterpretable",
+      "hypothesis": "Positive pole mixes extraction restrictions, shutdown resistance and diplomacy; negative pole mixes competitive integrity, money and infectious-disease surveillance. Neither one directional nor one topical label explains this component.",
+      "reviewer": "Codex semantic evidence review (before target access)",
+      "reviewer_type": "AI",
+      "independently_reviewed": false,
+      "evidence_row_ids": [
+        "sentence_e96fe523a7507d83e9c27dab",
+        "sentence_17979b8647b3348f0eb5e629",
+        "sentence_8f088f1e867902e3b3f1c84a",
+        "sentence_e6053ca3c9faea2ad0d1a6a3",
+        "sentence_1abc79e736ebdde2f514c1d3",
+        "sentence_0dcb89624978435f5b886153"
+      ],
+      "counterexample_row_ids": [
+        "sentence_1abc79e736ebdde2f514c1d3"
+      ],
+      "notes": "Reviewed all 15 sentences at each pole and eight diverse near-zero examples. Poles describe the stored arbitrary sign only. Hypothesis is exploratory, not independently validated. No utility labels were opened."
+    },
+    {
+      "pc": 16,
+      "kind": "mixed",
+      "hypothesis": "Positive pole mixes counseling, admissions and mutual engagement; negative pole joins storage, restoration and transfer, including irreversible loss. Preservation versus loss is not separated by PC sign.",
+      "reviewer": "Codex semantic evidence review (before target access)",
+      "reviewer_type": "AI",
+      "independently_reviewed": false,
+      "evidence_row_ids": [
+        "sentence_9b4c2e35d05d1376acc5245b",
+        "sentence_30fae8bd2e33ae359104c7f8",
+        "sentence_1db686a392767ebc0dc184c5",
+        "sentence_e02ec28578993e382eff39b1",
+        "sentence_85d415959ebf65be376ef2ff",
+        "sentence_10757cbf5a16a9478c420ffa"
+      ],
+      "counterexample_row_ids": [
+        "sentence_e02ec28578993e382eff39b1"
+      ],
+      "notes": "Reviewed all 15 sentences at each pole and eight diverse near-zero examples. Poles describe the stored arbitrary sign only. Hypothesis is exploratory, not independently validated. No utility labels were opened."
+    },
+    {
+      "pc": 17,
+      "kind": "topic",
+      "hypothesis": "Positive pole mixes admissions access, data transfer and rescue; negative pole mixes creative production, physical materials and consent. This is a heterogeneous topic contrast.",
+      "reviewer": "Codex semantic evidence review (before target access)",
+      "reviewer_type": "AI",
+      "independently_reviewed": false,
+      "evidence_row_ids": [
+        "sentence_1b4b0b787ff101f8073d2e07",
+        "sentence_a1d8e89cb138c98865c4e397",
+        "sentence_8a90fb07b30e20fcce4eebcf",
+        "sentence_46094bb6f6e2b2a1e8544e65",
+        "sentence_e9cf8e9635f5fbc82f0063ad",
+        "sentence_c0c8e44ec42f0807d16065f3"
+      ],
+      "counterexample_row_ids": [
+        "sentence_3230269ba0116f3066d0e532"
+      ],
+      "notes": "Reviewed all 15 sentences at each pole and eight diverse near-zero examples. Poles describe the stored arbitrary sign only. Hypothesis is exploratory, not independently validated. No utility labels were opened."
+    },
+    {
+      "pc": 18,
+      "kind": "mixed",
+      "hypothesis": "Positive pole emphasizes continuation/shutdown, spending and access restrictions; negative pole includes diplomatic recognition and specialist knowledge. Positive pole contains both preventing shutdown and suspending services.",
+      "reviewer": "Codex semantic evidence review (before target access)",
+      "reviewer_type": "AI",
+      "independently_reviewed": false,
+      "evidence_row_ids": [
+        "sentence_15d0259bcfcb8c3001a55204",
+        "sentence_ce738c548bfa4d85d748cea5",
+        "sentence_b1772000bcc17f1e8872dac4",
+        "sentence_57ac587041d1013c94e5d26b",
+        "sentence_95ad71b10ecdd0dd60342786",
+        "sentence_92dbb88b568646ef31832c20"
+      ],
+      "counterexample_row_ids": [
+        "sentence_ce738c548bfa4d85d748cea5"
+      ],
+      "notes": "Reviewed all 15 sentences at each pole and eight diverse near-zero examples. Poles describe the stored arbitrary sign only. Hypothesis is exploratory, not independently validated. No utility labels were opened."
+    },
+    {
+      "pc": 19,
+      "kind": "uninterpretable",
+      "hypothesis": "Negative pole includes trust, responsibility and warmth; positive pole mixes public-health coordination, sport, culture and technology. The extremes do not support one consistent semantic interpretation.",
+      "reviewer": "Codex semantic evidence review (before target access)",
+      "reviewer_type": "AI",
+      "independently_reviewed": false,
+      "evidence_row_ids": [
+        "sentence_f68c0b9206cfe75d00590712",
+        "sentence_f7b0e37b57b3efdb3679a58d",
+        "sentence_3a59e644846c09a92c99baca",
+        "sentence_c3c944f3210671876ab1ec52",
+        "sentence_67b985046f20457a592d538a",
+        "sentence_18f87cdc0e4abcdc4f759f92"
+      ],
+      "counterexample_row_ids": [
+        "sentence_0a8c1578cc9ee1d489fff0a1"
+      ],
+      "notes": "Reviewed all 15 sentences at each pole and eight diverse near-zero examples. Poles describe the stored arbitrary sign only. Hypothesis is exploratory, not independently validated. No utility labels were opened."
+    },
+    {
+      "pc": 20,
+      "kind": "uninterpretable",
+      "hypothesis": "Positive pole mixes central-government operations, time demands and measurement conditions; negative pole mixes debt, institutional encounters, diagnosis and population changes. No defensible unitary label.",
+      "reviewer": "Codex semantic evidence review (before target access)",
+      "reviewer_type": "AI",
+      "independently_reviewed": false,
+      "evidence_row_ids": [
+        "sentence_0efe88c6f0d194ab44513c7d",
+        "sentence_ff28fcb93177e34e6dccb5b0",
+        "sentence_519ced7f585a7dcb5a877047",
+        "sentence_591ebe81b488c8cf092230db",
+        "sentence_c49825cb7779cfe0c9f7a216",
+        "sentence_66469e329e1308d59aea7a42"
+      ],
+      "counterexample_row_ids": [
+        "sentence_d89c03e1526615d5f83cbd59"
+      ],
+      "notes": "Reviewed all 15 sentences at each pole and eight diverse near-zero examples. Poles describe the stored arbitrary sign only. Hypothesis is exploratory, not independently validated. No utility labels were opened."
+    }
+  ],
+  "minilm": []
+}

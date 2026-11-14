@@ -6,6 +6,7 @@ import csv
 from pathlib import Path
 from ..io import digest, file_hash
 from ..prompts import parse_generation
+from ..source_adapters import load_vinson_zip
 from .banks import experiment_of
 from .evidence import verify_receipt
 
@@ -47,6 +48,37 @@ def verify_preserved(provenance):
         source_writes=0,
         api_calls=0,
     )
+
+
+def load_typed_reference(repository_root, original_sources, provenance):
+    """Load the same published raw norms already used by the audited human workflow."""
+    for source in original_sources:
+        if source["experiment"] != "human":
+            continue
+        root = Path(source["path"])
+        registry = root / "frozen_source_registry.json"
+        if not registry.exists():
+            continue
+        manifest = json.loads((root / "manifest.json").read_text())
+        if file_hash(registry) != manifest.get("artifacts", {}).get(registry.name):
+            raise ValueError("Frozen human reference registry hash mismatch")
+        provenance["immutable_files"][str(registry.resolve())] = file_hash(registry)
+        spec = next(
+            (
+                s
+                for s in json.loads(registry.read_text())["sources"]
+                if s["dataset_id"] == "vinson_2008"
+            ),
+            None,
+        )
+        if spec is None:
+            continue
+        raw = Path(repository_root) / spec["raw_path"]
+        if file_hash(raw) != spec["raw_sha256"]:
+            raise ValueError("Published typed human archive hash mismatch")
+        provenance["immutable_files"][str(raw.resolve())] = file_hash(raw)
+        return load_vinson_zip(raw)
+    return None
 
 
 def _frozen(root, provenance):
@@ -258,6 +290,7 @@ def load_inputs(pooled_run):
         generation_checkpoint_hash=checkpoint["checkpoint_hash"],
         original_sources=original_sources,
     )
+    typed_reference = load_typed_reference(c["root"], original_sources, provenance)
     verify_preserved(provenance)
     return dict(
         items=items,
@@ -269,5 +302,6 @@ def load_inputs(pooled_run):
         config=c,
         semantic_snapshot=semantic,
         category_reference=category_reference,
+        typed_reference=typed_reference,
         provenance=provenance,
     )

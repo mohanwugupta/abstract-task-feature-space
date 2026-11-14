@@ -7,6 +7,30 @@ import json
 import os
 from pathlib import Path
 
+_REPOSITORY_ROOT = Path(__file__).resolve().parent.parent
+
+
+def _hash_input_path(path):
+    """Resolve moved read-only sources without rewriting frozen run manifests."""
+    path = Path(path)
+    if path.exists():
+        return path
+    try:
+        relative = path.resolve().relative_to(_REPOSITORY_ROOT.resolve())
+    except ValueError:
+        return path
+    migrations = _REPOSITORY_ROOT / "docs/path_migrations.json"
+    if not migrations.is_file():
+        return path
+    aliases = json.loads(migrations.read_text())["path_aliases"]
+    destination = aliases.get(relative.as_posix())
+    if destination is None:
+        return path
+    target = (_REPOSITORY_ROOT / destination).resolve()
+    if not target.is_relative_to(_REPOSITORY_ROOT.resolve()):
+        raise ValueError("Relocated hash input is outside repository: " + destination)
+    return target
+
 
 def canonical(value):
     return json.dumps(
@@ -23,7 +47,7 @@ def digest(value):
 
 
 def file_hash(path):
-    return hashlib.sha256(Path(path).read_bytes()).hexdigest()
+    return hashlib.sha256(_hash_input_path(path).read_bytes()).hexdigest()
 
 
 def materialized(path):

@@ -1,0 +1,22 @@
+P2 — Comparison-relevant semantic decomposition
+
+After applying the common instructions:
+
+Identify properties that could help distinguish this outcome from other possible outcomes when making a decision.
+
+Consider, where supported:
+
+1. Who or what is affected?
+2. What resources, capabilities, or opportunities change?
+3. What costs, demands, or constraints are involved?
+4. What consequences occur, and to whom?
+5. What uncertainty, timing, magnitude, or reversibility characterizes the outcome?
+6. Which properties could meaningfully vary across comparable outcomes?
+
+Describe the factual properties, not whether they are desirable.
+
+Do not assign utility, infer preferences, or explain why someone should choose this outcome.
+
+Generate up to eight features.
+
+Outcome: {outcome_text}
