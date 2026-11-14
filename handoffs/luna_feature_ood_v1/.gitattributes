@@ -1,0 +1,7 @@
+# Keep portable content hashes stable across platforms and Git configurations.
+*.csv text eol=lf
+*.json text eol=lf
+*.md text eol=lf
+*.py text eol=lf
+*.npz binary
+.gitattributes text eol=lf

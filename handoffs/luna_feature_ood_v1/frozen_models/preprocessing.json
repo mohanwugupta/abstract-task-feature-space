@@ -1,0 +1,50 @@
+{
+  "category_labels_are_predictors": false,
+  "encoder": {
+    "dimension": 768,
+    "model_id": "sentence-transformers/all-mpnet-base-v2",
+    "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+  },
+  "encoder_binaries_exported": false,
+  "final_models": {
+    "observed_only_B0": {
+      "alpha": 10,
+      "k": 10,
+      "mode": "pca",
+      "sha256": "6300dda12b9fc750deda19b11d4a77f9eab6d8d2656ee047f3fd0785f03ca024"
+    },
+    "observed_only_baseline_mean": {
+      "alpha": 100,
+      "k": null,
+      "mode": "mean",
+      "sha256": "8f3cb58bfb22877fa306453836d07a37b4e42208646921617af3f01702f2b543"
+    },
+    "observed_only_text": {
+      "alpha": 100,
+      "k": null,
+      "mode": "text",
+      "sha256": "66857b63fd2f3c29b1be96519e79f0c0194a1e756c34949ff1eedbbbeebdf8f6"
+    },
+    "source_augmented_B0": {
+      "alpha": 0.1,
+      "k": 10,
+      "mode": "pca",
+      "sha256": "67d2754081145f8cb78694fb32e6fe529d4c8f9539225629e5c0c62934c5038e"
+    },
+    "source_augmented_baseline_mean": {
+      "alpha": 100,
+      "k": null,
+      "mode": "mean",
+      "sha256": "11bed390726dd213de245b037e3cae34ee351e256398d2a9ac222c10dd9086b5"
+    },
+    "source_augmented_text": {
+      "alpha": 100,
+      "k": null,
+      "mode": "text",
+      "sha256": "764f367071edbdf2ff9db277fad818f4ab7b158fc6b29904b4576fc4d02da560"
+    }
+  },
+  "normalize_each_occurrence": true,
+  "original_encoder_contract": "inference_contract.json",
+  "pooling": "arithmetic native occurrence mean, no deduplication or re-normalization after pooling"
+}

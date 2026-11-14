@@ -1,0 +1,37 @@
+{
+  "all_six_model_replay_max_absolute_errors": {
+    "observed_only_B0": 0.0,
+    "observed_only_baseline_mean": 0.0,
+    "observed_only_text": 0.0,
+    "source_augmented_B0": 0.0,
+    "source_augmented_baseline_mean": 0.0,
+    "source_augmented_text": 0.0
+  },
+  "api_calls": 0,
+  "checked_date": "2026-11-14",
+  "max_contribution_reconstruction_error": 6.661338147750939e-16,
+  "models_byte_identical_to_originals": true,
+  "n_candidates": 30,
+  "native_occurrences": 8046,
+  "novel_outcomes": 0,
+  "original_outcomes": 510,
+  "original_sources_checked": true,
+  "prior_saved_offline_verifier": {
+    "closed_phase0_files_unchanged": 124,
+    "closed_replication_files_verified": 210752,
+    "closed_transfer_files_verified": 3454,
+    "command": ".venv/bin/python artifacts/utility_luna_feature_transfer_v1/verification/verify_all.py",
+    "earlier_scientific_files_unchanged": 15644,
+    "status": "passed before export",
+    "upstream_files_unchanged": 14
+  },
+  "refits": 0,
+  "repeated_wording_occurrences_preserved": 751,
+  "status": "All exports verified offline",
+  "tolerance": 1e-10,
+  "unique_exact_propositions": 7295,
+  "unit_tests": {
+    "command": ".venv/bin/python -m pytest -q handoffs/luna_feature_ood_v1/test_export.py",
+    "passed": 2
+  }
+}

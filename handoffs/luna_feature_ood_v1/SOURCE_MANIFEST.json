@@ -1,0 +1,33 @@
+{
+  "all_sources_read_only": true,
+  "files": {
+    "artifacts/utility_feature_interpretation_v1/semantic/feature_to_class_mapping.csv": "295a6f5d398852dcb925491b5ed1db0193332489385b964098eeac5528df91ca",
+    "artifacts/utility_luna_feature_transfer_v1/COMPLETION_MANIFEST.jsonl": "7b079ba1e224167404953152b3bd9647f64240950e761b608a35401d0bd6e298",
+    "artifacts/utility_luna_feature_transfer_v1/COMPLETION_SEAL.json": "c0b4c01d7214164665d9b5f420a82507ab52185fd145c1aea95291dfea34fa1b",
+    "artifacts/utility_luna_feature_transfer_v1/audit/outcome_crosswalk.csv": "8c434af8c819364feb7637b09ea96380bc06b255ad1a03726141f20ee8bc4b1c",
+    "artifacts/utility_luna_feature_transfer_v1/corpus510/QUALITY_REVIEW.json": "e4e7775f538fee7de0e1c80f19a9b442d8faf51602a335a5c1e43035db10b2e9",
+    "artifacts/utility_luna_feature_transfer_v1/corpus510/corpus_manifest.json": "c95496c5b6e6ee54d74ab3b002024ac98a212995e736d693c47274253fd6f0de",
+    "artifacts/utility_luna_feature_transfer_v1/corpus510/feature_corpus_510.csv": "e1bef062a7bffbd74079914bffd69124ff1362acd38c61245910a0fa1a908472",
+    "artifacts/utility_luna_feature_transfer_v1/corpus510/features.npy": "73c0607522c731802b65676ef38a84420786f1246fb2a7b14d856d1c0001141a",
+    "artifacts/utility_luna_feature_transfer_v1/corpus510/generation_spec.lock.json": "109ecbfc50b90a6bd5827e99e627b6adbab4f6414b3757d761bbbc55e2874392",
+    "artifacts/utility_luna_feature_transfer_v1/corpus510/owners.npy": "017be354e3f1ae894649fe62c10cc7e1a89f1fc24609459e3bc7240050f1b220",
+    "artifacts/utility_luna_feature_transfer_v1/corpus510/text.npy": "c69bb32d31de42ad8f6ad4c223a1fd18072606a5c2665c9aa985d44a6b6b2135",
+    "artifacts/utility_luna_feature_transfer_v1/final510/FINAL_MODEL_SEAL.json": "e8cc6dd1050e23af1b531af4ead6df53c0ea2c9e053d26293a22230d61a5a7e4",
+    "artifacts/utility_luna_feature_transfer_v1/final510/inference_contract.json": "0091fb5a7729bc8a6050d6ea144ad4d4633c5866e44135109ebd074f4cea53d4",
+    "artifacts/utility_luna_feature_transfer_v1/final510/models/observed_only_B0.json": "6300dda12b9fc750deda19b11d4a77f9eab6d8d2656ee047f3fd0785f03ca024",
+    "artifacts/utility_luna_feature_transfer_v1/final510/models/observed_only_baseline_mean.json": "8f3cb58bfb22877fa306453836d07a37b4e42208646921617af3f01702f2b543",
+    "artifacts/utility_luna_feature_transfer_v1/final510/models/observed_only_text.json": "66857b63fd2f3c29b1be96519e79f0c0194a1e756c34949ff1eedbbbeebdf8f6",
+    "artifacts/utility_luna_feature_transfer_v1/final510/models/source_augmented_B0.json": "67d2754081145f8cb78694fb32e6fe529d4c8f9539225629e5c0c62934c5038e",
+    "artifacts/utility_luna_feature_transfer_v1/final510/models/source_augmented_baseline_mean.json": "11bed390726dd213de245b037e3cae34ee351e256398d2a9ac222c10dd9086b5",
+    "artifacts/utility_luna_feature_transfer_v1/final510/models/source_augmented_text.json": "764f367071edbdf2ff9db277fad818f4ab7b158fc6b29904b4576fc4d02da560",
+    "artifacts/utility_luna_feature_transfer_v1/final510/predictions.csv": "00a2ca9a94dcc63e2f5d6141c277855a352be5207859efd4dab64c3e569e7433",
+    "artifacts/utility_luna_feature_transfer_v1/final510/training_distribution.json": "c2f515423ec44031c53409c031ebaddf3975eda7102f6e6a04514dd4fe2436b6",
+    "artifacts/utility_method_appendix_v2/semantic_review/all_annotated_features.csv": "5f7f1bc10b9ea69de8a4ff02525b1b0086507884bd2e16886076ead0a50b7a5f",
+    "artifacts/utility_spherical_feature_clusters_v1/cluster_assignments.csv": "5850e96174ae0b2db6ae579655437a47ea785def9de09957d3841db56ce596d9",
+    "configs/utility_feature_embedding_pca.json": "039ce4ce0b1148fea428677a5b073792bf13184d31ee594ef97a110217db39f0"
+  },
+  "no_api_calls": true,
+  "primary_model": "source_augmented_baseline_mean",
+  "source_git_commit": "58a0631",
+  "source_root": "artifacts/utility_luna_feature_transfer_v1"
+}

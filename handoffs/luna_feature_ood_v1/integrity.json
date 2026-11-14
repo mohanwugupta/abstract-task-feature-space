@@ -1,0 +1,36 @@
+{
+  "api_calls": 0,
+  "candidate_statistics": {
+    "n_candidate_pairs": 435,
+    "n_candidates": 30,
+    "n_exact_propositions_in_at_least3_outcomes": 85,
+    "n_exact_propositions_in_at_least3_outcomes_and2_categories": 3,
+    "n_lexical_probes": 6,
+    "n_unique_exact_propositions": 7295
+  },
+  "feature_vector_dtype": "float32",
+  "feature_vector_shape": [
+    8046,
+    768
+  ],
+  "features_with_inherited_annotations": 2827,
+  "max_contribution_reconstruction_error": 6.661338147750939e-16,
+  "models_exported": [
+    "observed_only_B0",
+    "observed_only_baseline_mean",
+    "observed_only_text",
+    "source_augmented_B0",
+    "source_augmented_baseline_mean",
+    "source_augmented_text"
+  ],
+  "native_occurrences": 8046,
+  "novel_outcomes": 0,
+  "original_outcomes": 510,
+  "outcome_text_shape": [
+    510,
+    768
+  ],
+  "reconstruction_tolerance": 1e-10,
+  "refits": 0,
+  "unique_exact_propositions": 7295
+}
