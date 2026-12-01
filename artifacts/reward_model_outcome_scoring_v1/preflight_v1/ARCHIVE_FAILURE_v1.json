@@ -1,0 +1,1 @@
+{"action":"Correct allowlist to include .log and .gitattributes; add regression; create separately sealed v2 delivery","archive":"../PREFLIGHT_BUNDLE_v1.tar.gz","missing_sealed_member":"tests/GREEN.log","model_config_changed":false,"scientific_data_changed":false,"status":"PRESERVED_FAILED_PACKAGING_CHECK"}

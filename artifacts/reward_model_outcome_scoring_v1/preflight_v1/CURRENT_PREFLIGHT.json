@@ -1,0 +1,1 @@
+{"bundle":"../PREFLIGHT_BUNDLE_v2.tar.gz","implementation_verification":"IMPLEMENTATION_VERIFICATION_v2.json","prior_code_commit":"f8f24ca","prior_seal":"PREFLIGHT_SEAL.json","reason":"Packaging-only correction; all source/config/scientific artifacts retained","seal":"PREFLIGHT_SEAL_v2.json"}

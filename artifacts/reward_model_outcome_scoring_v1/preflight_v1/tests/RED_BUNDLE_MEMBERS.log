@@ -1,0 +1,23 @@
+F                                                                        [100%]
+=================================== FAILURES ===================================
+______ test_bundle_keeps_logs_and_git_byte_rules_needed_for_reproduction _______
+
+tmp_path = PosixPath('/private/var/folders/zt/vtsl21k13z9bd24ft4trvf140000gq/T/pytest-of-mg9965/pytest-516/test_bundle_keeps_logs_and_git0')
+
+    def test_bundle_keeps_logs_and_git_byte_rules_needed_for_reproduction(tmp_path):
+        import tarfile
+        from reward_model_baselines.core import ROOT
+        from reward_model_baselines.verify import bundle
+        path=tmp_path/'bundle.tar.gz';bundle(DEFAULT,path)
+        with tarfile.open(path) as archive:names=set(archive.getnames())
+        for path in [DEFAULT/'tests/GREEN.log',DEFAULT/'.gitattributes',PACKAGE/'.gitattributes']:
+>           assert str(path.relative_to(ROOT)) in names
+E           AssertionError: assert 'artifacts/reward_model_outcome_scoring_v1/preflight_v1/tests/GREEN.log' in {'artifacts/reward_model_outcome_scoring_v1/preflight_v1/COST_ESTIMATE.json', 'artifacts/reward_model_outcome_scoring_...reflight_v1/FACTORIAL_PAIRS.json', 'artifacts/reward_model_outcome_scoring_v1/preflight_v1/FROZEN_BASELINES.json', ...}
+E            +  where 'artifacts/reward_model_outcome_scoring_v1/preflight_v1/tests/GREEN.log' = str(PosixPath('artifacts/reward_model_outcome_scoring_v1/preflight_v1/tests/GREEN.log'))
+E            +    where PosixPath('artifacts/reward_model_outcome_scoring_v1/preflight_v1/tests/GREEN.log') = relative_to(PosixPath('/Users/mg9965/Desktop/abstract-task-feature-space'))
+E            +      where relative_to = PosixPath('/Users/mg9965/Desktop/abstract-task-feature-space/artifacts/reward_model_outcome_scoring_v1/preflight_v1/tests/GREEN.log').relative_to
+
+reward_model_baselines/tests/test_extended.py:177: AssertionError
+=========================== short test summary info ============================
+FAILED reward_model_baselines/tests/test_extended.py::test_bundle_keeps_logs_and_git_byte_rules_needed_for_reproduction
+1 failed in 10.33s

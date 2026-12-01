@@ -166,3 +166,13 @@ def test_wrong_dependency_runtime_is_rejected(monkeypatch):
     assert_locked_runtime();original=importlib.metadata.version
     monkeypatch.setattr(importlib.metadata,'version',lambda p:'0.0.0' if p=='transformers' else original(p))
     with pytest.raises(ValueError,match='Pixi pin'):assert_locked_runtime()
+
+def test_bundle_keeps_logs_and_git_byte_rules_needed_for_reproduction(tmp_path):
+    import tarfile
+    from reward_model_baselines.core import ROOT
+    from reward_model_baselines.verify import bundle
+    path=tmp_path/'bundle.tar.gz';bundle(DEFAULT,path)
+    with tarfile.open(path) as archive:names=set(archive.getnames())
+    for path in [DEFAULT/'tests/GREEN.log',DEFAULT/'.gitattributes',PACKAGE/'.gitattributes']:
+        assert str(path.relative_to(ROOT)) in names
+    assert not any(n.endswith(('.safetensors','.pt','.pth')) or '/.pixi/' in n for n in names)

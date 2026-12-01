@@ -21,6 +21,11 @@ def verify(prepared=DEFAULT,*,originals=True):
     verified=[]
     for name in ['TOKENIZATION_SEAL.json','SOURCE_REFERENCE_SEAL.json']:
         if (prepared/name).exists():verify_seal(prepared/name);verified.append(name)
+    current=prepared/'CURRENT_PREFLIGHT.json'
+    if current.exists():
+        name=read(current)['seal']
+        if Path(name).name!=name:raise ValueError('Preflight seal must be a local filename')
+        verify_seal(prepared/name);verified.append(name)
     manifest=read(prepared/'SOURCE_MANIFEST.json');checked=0
     if originals:
         for path,h in manifest['files'].items():
@@ -46,7 +51,7 @@ def bundle(prepared,destination):
             rel=p.relative_to(base)
             if any(x in ['.pixi','__pycache__','.pytest_cache'] for x in rel.parts):continue
             if p.suffix in ['.safetensors','.bin','.pt','.pth'] or p.name.startswith('.env') and p.name!='.env.example':continue
-            if not (p.name in ['pixi.lock','pixi.toml','.gitignore','.env.example'] or p.suffix in ['.py','.md','.json','.jsonl','.csv','.npy','.yaml','.jinja','.txt'] or p.name=='LICENSE'):continue
+            if not (p.name in ['pixi.lock','pixi.toml','.gitignore','.gitattributes','.env.example'] or p.suffix in ['.py','.md','.json','.jsonl','.csv','.npy','.yaml','.jinja','.txt','.log'] or p.name=='LICENSE'):continue
             files.append(p)
     buf=io.BytesIO()
     with tarfile.open(fileobj=buf,mode='w') as t:
