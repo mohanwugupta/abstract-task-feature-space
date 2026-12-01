@@ -1,0 +1,51 @@
+ WARN Encountered 1 warning while parsing the manifest:
+  ⚠ the `[system-requirements]` table is deprecated in favor of virtual
+  │ packages on `platforms`
+    ╭─[/root/projects/abstract-task-feature-space/reward_model_baselines/pixi.toml:7:1]
+  6 │     
+  7 │ ╭─▶ [system-requirements]
+  8 │ │   cuda = "12.8"
+  9 │ ├─▶ libc = { family = "glibc", version = "2.28" }
+    · ╰──── declare these on the `platforms` entries instead
+ 10 │     
+    ╰────
+  help: e.g. platforms = [{ name = "my-linux-64", subdir = "linux-64", cuda =
+        "12.8", glibc = "2.28" }, "osx-arm64"]
+
+The default environment has been installed.
+{
+  "status": "PASS",
+  "original_inputs": "NOT_RECHECKED_ON_THIS_HOST",
+  "original_files_checked": 0,
+  "logical_outcomes": 910,
+  "source": 510,
+  "factorial": 400,
+  "seals_verified": [
+    "DATA_SEAL.json",
+    "TOKENIZATION_SEAL.json",
+    "SOURCE_REFERENCE_SEAL.json",
+    "PREFLIGHT_SEAL_v2.json"
+  ],
+  "paid_calls": 0,
+  "reward_scores": "NOT_CHECKED_BY_PREFLIGHT_VERIFIER",
+  "new_preferences": 0
+}
+.........                                                                [100%]
+9 passed in 14.81s
+NVIDIA RTX PRO 4000 Blackwell (12, 0)
+Traceback (most recent call last):
+  File "/root/scratch/remote_pilot.py", line 69, in <module>
+    try:main()
+        ^^^^^^
+  File "/root/scratch/remote_pilot.py", line 48, in main
+    with (LOCAL/(mid+'_download.log')).open('w') as f:subprocess.run([str(python),'-c',script,spec['repo_id'],spec['revision'],str(dest),json.dumps(names)],env=dict(os.environ,HF_HUB_OFFLINE='0',TRANSFORMERS_OFFLINE='0'),stdout=f,stderr=subprocess.STDOUT,check=True)
+                                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/projects/abstract-task-feature-space/reward_model_baselines/.pixi/envs/default/lib/python3.11/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['/root/projects/abstract-task-feature-space/reward_model_baselines/.pixi/envs/default/bin/python', '-c', "import sys,json,os\nfrom huggingface_hub import snapshot_download\nos.environ['HF_HUB_OFFLINE']='0';os.environ['TRANSFORMERS_OFFLINE']='0'\nsnapshot_download(sys.argv[1],revision=sys.argv[2],local_dir=sys.argv[3],allow_patterns=json.loads(sys.argv[4]),token=False,max_workers=4)\n", 'Skywork/Skywork-Reward-V2-Llama-3.1-8B', 'cba2f842f3f1af2f1b2f0d35e794d789976390c5', '/root/scratch/models/Skywork--Skywork-Reward-V2-Llama-3.1-8B--cba2f842f3f1af2f1b2f0d35e794d789976390c5', '["LICENSE", "README.md", "chat_template.jinja", "config.json", "special_tokens_map.json", "tokenizer.json", "tokenizer_config.json", "model-00001-of-00004.safetensors", "model-00002-of-00004.safetensors", "model-00003-of-00004.safetensors", "model-00004-of-00004.safetensors", "model.safetensors.index.json"]']' returned non-zero exit status 1.
+Traceback (most recent call last):
+  File "/root/scratch/rm_pilot/bootstrap_v2.py", line 22, in <module>
+    subprocess.run([python,'/root/scratch/remote_pilot.py'],check=True,cwd=project)
+  File "/usr/lib/python3.12/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['/root/projects/abstract-task-feature-space/reward_model_baselines/.pixi/envs/default/bin/python', '/root/scratch/remote_pilot.py']' returned non-zero exit status 1.

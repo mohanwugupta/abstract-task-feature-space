@@ -1,0 +1,8 @@
+{
+  "durationMs": 1781,
+  "exitCode": 0,
+  "stderr": "",
+  "stdout": "{\"pixi_archive_sha256\": \"e3c34f16cb634d5f20ffd4aa60a2844b3cacbdb16b0566c2dfe1d89619f13cab\", \"installer_verified\": true}\n",
+  "timedOut": false,
+  "truncated": false
+}

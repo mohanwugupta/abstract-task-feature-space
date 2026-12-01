@@ -1,0 +1,7 @@
+{
+  "stage": "setup",
+  "archive": "/workspace/results/reward_model_outcome_scoring_v1/pilot_live_v1_y95yve43rtmde3/pilot_setup.tar.gz",
+  "sha256": "99fd9d45361b9589780bec94fd3b917d6113e22788c6fbbcd61378e5739f2a5e",
+  "bytes": 3100,
+  "readback_verified": true
+}

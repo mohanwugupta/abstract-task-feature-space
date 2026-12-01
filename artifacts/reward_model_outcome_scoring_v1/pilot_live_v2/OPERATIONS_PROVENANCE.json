@@ -1,0 +1,17 @@
+{
+  "scientific_base_commit": "6d85338",
+  "operations_sha256": {
+    "reward_model_baselines/operations/bootstrap.py": "28bbeb64452f080204bc539c427f4f126696c80c72eccf78a7c73eb011c86b3a",
+    "reward_model_baselines/operations/monitor.py": "9c752f9ca894e8eeb98066b93caab973cca48686801941cddf66ddea04f73714",
+    "reward_model_baselines/operations/control.py": "64194debb1a92350d27011e1368d761efba744ef7fbf03b0dbd994a179b2530e",
+    "reward_model_baselines/operations/__init__.py": "04ef8f2673733191b081212689125184525b5277fb536a9df0afaee4aa94b1fb",
+    "reward_model_baselines/operations/test_control.py": "5a295522ca2960cbfd55b05a1ebf55cb37bdb6e13a104dea564541acbb8a1808",
+    "reward_model_baselines/operations/launch.py": "a15a23cdba00d2f6b0200f879ad82f3eccc4a3f994136fd702548b718656a194",
+    "reward_model_baselines/operations/remote_pilot.py": "a896c2362564c00ceddf21fb1b400ef36730959b438feb4504d233c4cfd0de28"
+  },
+  "pilot_only": true,
+  "prior_failed_attempt_preserved": "../pilot_live_v1",
+  "budget_total_usd": 20,
+  "remaining_attempt_cap_usd": 19.8,
+  "previous_attempt_reserve_usd": 0.2
+}

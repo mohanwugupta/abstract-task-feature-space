@@ -1,0 +1,8 @@
+{
+  "durationMs": 75,
+  "exitCode": 0,
+  "stderr": "",
+  "stdout": "{\"storage_verified\": [], \"score_receipts\": 0, \"reports\": {}, \"worker_status\": {\"stage\": \"RUNNING_PINNED_MODEL_PILOTS\", \"time\": 1796161377.1488388}}\n",
+  "timedOut": false,
+  "truncated": false
+}

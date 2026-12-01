@@ -1,0 +1,10 @@
+{
+  "status": "ESTIMATED_FROM_RATE_AND_VERIFIED_LIFECYCLE_NOT_INVOICE",
+  "elapsed_seconds": 502.6978771686554,
+  "rate_usd_hour": 0.57,
+  "gpu_estimate_usd": 0.07959383055170376,
+  "container_disk_estimate_usd": 0.001939420822409936,
+  "reserved_previous_attempt_usd": 0.2,
+  "model_weights_written": false,
+  "persistent_failure_archive_bytes": 4493
+}

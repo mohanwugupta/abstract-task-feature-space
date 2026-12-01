@@ -1,0 +1,7 @@
+{
+  "stage": "failure",
+  "archive": "/workspace/results/reward_model_outcome_scoring_v1/pilot_live_v1_s6s12ohdeq9dp8/pilot_failure.tar.gz",
+  "sha256": "e474fcda1703f77a80a42c9337bf70971429dc13bb91f5958f077cea60779cb0",
+  "bytes": 42422,
+  "readback_verified": true
+}

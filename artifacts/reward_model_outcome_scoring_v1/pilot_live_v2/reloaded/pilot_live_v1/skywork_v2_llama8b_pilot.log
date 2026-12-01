@@ -1,0 +1,15 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:00<00:02,  1.25it/s]Loading checkpoint shards:  50%|█████     | 2/4 [00:01<00:01,  1.26it/s]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:02<00:00,  1.24it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:02<00:00,  1.64it/s]
+You're using a PreTrainedTokenizerFast tokenizer. Please note that with a fast tokenizer, using the `__call__` method is faster than using a method to encode the text followed by a call to the `pad` method to get a padded encoding.
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/root/projects/abstract-task-feature-space/reward_model_baselines/__main__.py", line 41, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/root/projects/abstract-task-feature-space/reward_model_baselines/__main__.py", line 29, in main
+    r=score(a.prepared,a.run,a.model,a.checkpoint,a.scope,a.authorization)
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/projects/abstract-task-feature-space/reward_model_baselines/score_outcomes.py", line 189, in score
+    raise ValueError('GPU pilot failed; preserve report and stop')
+ValueError: GPU pilot failed; preserve report and stop

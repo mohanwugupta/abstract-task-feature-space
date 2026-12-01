@@ -1,0 +1,25 @@
+{
+  "id": "s6s12ohdeq9dp8",
+  "name": "mohan-pref-rm-pilot-e91184de",
+  "status": "RUNNING",
+  "cost": 0.57,
+  "gpu": {
+    "count": 1,
+    "id": "NVIDIA RTX PRO 4000 Blackwell",
+    "memory": 31,
+    "vcpuCount": 12
+  },
+  "image": "runpod/pytorch@sha256:0a360022e8de4375af99430f84e8b38951acc397252163a37ceac7204d01be35",
+  "cloud": "SECURE",
+  "dataCenterId": "EU-RO-1",
+  "mounts": {
+    "global": [
+      {
+        "path": "/workspace",
+        "volumeId": "cmubcjykw000007jkeffgf2jh"
+      }
+    ]
+  },
+  "createdAt": "2026-12-01T21:40:57.094Z",
+  "startedAt": "2026-12-01T21:40:57.088Z"
+}

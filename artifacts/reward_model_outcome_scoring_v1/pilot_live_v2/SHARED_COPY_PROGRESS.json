@@ -1,0 +1,8 @@
+{
+  "durationMs": 208,
+  "exitCode": 0,
+  "stderr": "",
+  "stdout": "{\"shared_files\": {\"LICENSE\": 7627, \"README.md\": 16124, \"chat_template.jinja\": 389, \"config.json\": 993, \"model-00001-of-00004.safetensors\": 4976698672, \"special_tokens_map.json\": 340, \"tokenizer.json\": 17209920, \"tokenizer_config.json\": 50565}, \"pilot_log_tail\": {}}\n",
+  "timedOut": false,
+  "truncated": false
+}

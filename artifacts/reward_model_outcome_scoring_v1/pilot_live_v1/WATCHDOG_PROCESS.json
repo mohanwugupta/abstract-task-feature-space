@@ -1,0 +1,6 @@
+{
+  "pid": 37011,
+  "independent_session": true,
+  "keeps_controller_awake": true,
+  "scope": "Only exact unique pilot name/ID; absolute 2-hour termination"
+}
