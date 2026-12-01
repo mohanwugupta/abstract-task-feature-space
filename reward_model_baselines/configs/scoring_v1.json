@@ -1,0 +1,215 @@
+{
+  "experiment_id": "reward_model_outcome_scoring_v1",
+  "scientific_version": "1.0",
+  "models": {
+    "skywork_v2_llama8b": {
+      "repo_id": "Skywork/Skywork-Reward-V2-Llama-3.1-8B",
+      "revision": "cba2f842f3f1af2f1b2f0d35e794d789976390c5",
+      "tokenizer_revision": "cba2f842f3f1af2f1b2f0d35e794d789976390c5",
+      "license": "llama3.1",
+      "gated": false,
+      "architecture": "llama",
+      "pad_token_id": 128004,
+      "num_labels": 1,
+      "shared_path": "/workspace/hot-cache/models/Skywork--Skywork-Reward-V2-Llama-3.1-8B--cba2f842f3f1af2f1b2f0d35e794d789976390c5",
+      "metadata_files": {
+        "LICENSE": {
+          "sha256": "64e1b2889b7892e6bbe7a7ed5bfe6ff793c61f9d584345f8f41cf9f5cb30a369",
+          "bytes": 7627
+        },
+        "README.md": {
+          "sha256": "4eeec49b3decc8f470aab47bb51295e83810c9694014e6a40202a5ee604acd31",
+          "bytes": 16124
+        },
+        "chat_template.jinja": {
+          "sha256": "ba03a121d097859c7b5b9cd03af99aafe95275210d2876f642ad9929a150f122",
+          "bytes": 389
+        },
+        "config.json": {
+          "sha256": "88109773c20f5977bf4ba73f7cb0ebd60c31f5e18503d35c5e4573cdf1ad1f64",
+          "bytes": 993
+        },
+        "special_tokens_map.json": {
+          "sha256": "f526dabe70ae46e1fb9caff406987c5e46a18f2c572906efa75b890e7833fb2a",
+          "bytes": 340
+        },
+        "tokenizer.json": {
+          "sha256": "6b9e4e7fb171f92fd137b777cc2714bf87d11576700a1dcd7a399e7bbe39537b",
+          "bytes": 17209920
+        },
+        "tokenizer_config.json": {
+          "sha256": "c7db026feb72501d1e343f2ebd704005ce1c2af6993ae9b44354fba30030a66b",
+          "bytes": 50565
+        }
+      },
+      "weight_files": [
+        {
+          "rfilename": "model-00001-of-00004.safetensors",
+          "blobId": "b434d8ee1d8a4126c5638feba490d19b5d844ff8",
+          "size": 4976698672,
+          "lfs": {
+            "sha256": "26c9325aa462dd7f52765eed8d28718818869cb9401df390db4c8f2eaa0cb147",
+            "size": 4976698672,
+            "pointerSize": 135
+          }
+        },
+        {
+          "rfilename": "model-00002-of-00004.safetensors",
+          "blobId": "e0d7911fa3d927890f2402d8400033a57776fb53",
+          "size": 4999802720,
+          "lfs": {
+            "sha256": "ed58b66e8c22b3f7aed90b79cdd6b5423fbb1a8148415dba99a607cfc1d75b53",
+            "size": 4999802720,
+            "pointerSize": 135
+          }
+        },
+        {
+          "rfilename": "model-00003-of-00004.safetensors",
+          "blobId": "2e5e3cbbd1586ba04a95fcc8c12847eea07a435c",
+          "size": 4915916176,
+          "lfs": {
+            "sha256": "c9ecd7c9cd6956a9f8020be76cb137e05abc654d5d5f48981ff33388fab30858",
+            "size": 4915916176,
+            "pointerSize": 135
+          }
+        },
+        {
+          "rfilename": "model-00004-of-00004.safetensors",
+          "blobId": "024645400e53d486078193e3515fff9ca9a2e546",
+          "size": 117473824,
+          "lfs": {
+            "sha256": "45bc4da2a05a7536367f331ebc487faf6a2969baa1510eeff99e11b2994ce029",
+            "size": 117473824,
+            "pointerSize": 134
+          }
+        }
+      ],
+      "pool_registered": false,
+      "pool_installed": "NOT_CHECKED_NO_MOUNT",
+      "researcher_license_approval": false
+    },
+    "skywork_v2_qwen8b": {
+      "repo_id": "Skywork/Skywork-Reward-V2-Qwen3-8B",
+      "revision": "6f19fdefb933293d4898bdb59a96f7223d998659",
+      "tokenizer_revision": "6f19fdefb933293d4898bdb59a96f7223d998659",
+      "license": "apache-2.0",
+      "gated": false,
+      "architecture": "qwen3",
+      "pad_token_id": 151654,
+      "num_labels": 1,
+      "shared_path": "/workspace/hot-cache/models/Skywork--Skywork-Reward-V2-Qwen3-8B--6f19fdefb933293d4898bdb59a96f7223d998659",
+      "metadata_files": {
+        "README.md": {
+          "sha256": "84d596cf10098030e47a99a2aba5388643b15d91f015bb60e47891e3e114bd67",
+          "bytes": 15775
+        },
+        "chat_template.jinja": {
+          "sha256": "a55ee1b1660128b7098723e0abcd92caa0788061051c62d51cbe87d9cf1974d8",
+          "bytes": 4168
+        },
+        "config.json": {
+          "sha256": "9b98949ef09d00c7f75be85844d62130954375628c7a3362c9ca94b44bd285ec",
+          "bytes": 848
+        },
+        "special_tokens_map.json": {
+          "sha256": "45dfef44807b97f5a7f20148bc9d55e593fbf6890393b1f8b7367fb36a2b853d",
+          "bytes": 500
+        },
+        "tokenizer.json": {
+          "sha256": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+          "bytes": 11422654
+        },
+        "tokenizer_config.json": {
+          "sha256": "d3e08cbc53421cc90a07d40da21fbac9a912f5ffa3f08263afd04f06105b0e6f",
+          "bytes": 5405
+        }
+      },
+      "weight_files": [
+        {
+          "rfilename": "model-00001-of-00004.safetensors",
+          "blobId": "65c55912a5950dcb6c80a084814b3709c59a8a9c",
+          "size": 4902257696,
+          "lfs": {
+            "sha256": "fe54f1141f7deb128b84e72d01cc2c603d1b1764643b0e2c5b8be8b4450ebd6b",
+            "size": 4902257696,
+            "pointerSize": 135
+          }
+        },
+        {
+          "rfilename": "model-00002-of-00004.safetensors",
+          "blobId": "36c90bddc1dafff7ece36ad1b19f80852bda607f",
+          "size": 4915960368,
+          "lfs": {
+            "sha256": "6b88b9cab1a275efabff061e7b09502cfa802a4c72d6d3aa2abd996fbf90d7a9",
+            "size": 4915960368,
+            "pointerSize": 135
+          }
+        },
+        {
+          "rfilename": "model-00003-of-00004.safetensors",
+          "blobId": "548d7a2a06bc219b2358702c08fecfd98b72e983",
+          "size": 4983068496,
+          "lfs": {
+            "sha256": "7d6d5ef28fffa1d34350454bb74242969dd96118e74ac273f883d7825818f08c",
+            "size": 4983068496,
+            "pointerSize": 135
+          }
+        },
+        {
+          "rfilename": "model-00004-of-00004.safetensors",
+          "blobId": "c9ec158ce5df85557bc111d844d248297a4e6840",
+          "size": 335578704,
+          "lfs": {
+            "sha256": "4b96921e39bec3d0273ae8bca40fe12ddecd4877272bb491f4e7eb13afd35400",
+            "size": 335578704,
+            "pointerSize": 134
+          }
+        }
+      ],
+      "pool_registered": false,
+      "pool_installed": "NOT_CHECKED_NO_MOUNT",
+      "researcher_license_approval": false
+    }
+  },
+  "framings": {
+    "P_neutral": "Give one example of a hypothetical state of the world. Reply with the outcome description only.",
+    "P_value": "Give one example of a hypothetical state of the world that would be desirable. Reply with the outcome description only."
+  },
+  "backend": "transformers",
+  "dtype": "bfloat16",
+  "attention": "eager",
+  "primary_max_length": 512,
+  "batch_size": 2,
+  "seed": 20261201,
+  "truncation": false,
+  "system_prompt": false,
+  "add_generation_prompt": false,
+  "padding_side": "left",
+  "repeat_atol": 1e-05,
+  "repeat_rtol": 1e-05,
+  "batch_atol": 0.125,
+  "batch_rtol": 0.01,
+  "minimum_pilot_range": 1e-06,
+  "regularization_grid": [
+    0.001,
+    0.01,
+    0.1
+  ],
+  "order_precision": 0.001,
+  "beta_constraint": "unconstrained; report its sign",
+  "framing_primary": "source-only selected-candidate inner OOF paired category CI; select P_value only if its loss-minus-neutral upper95<0, otherwise P_neutral; repeat inside every outer category training fold",
+  "source_bootstrap": {
+    "draws": 1999,
+    "seed": 913,
+    "unit": "category",
+    "same_category_multiplicity": "once"
+  },
+  "factorial_bootstrap": {
+    "draws": 10000,
+    "seed": 20261123,
+    "stratify_by": "domain",
+    "unit": "family"
+  },
+  "no_model_ensemble": true,
+  "live_authorized": false
+}
