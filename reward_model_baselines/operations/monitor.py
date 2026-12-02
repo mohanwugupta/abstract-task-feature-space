@@ -22,7 +22,7 @@ def main(root):
 from pathlib import Path
 local=Path('/root/scratch/rm_pilot');archive=Path('/root/scratch/pilot_controller_final.tar.gz')
 with tarfile.open(archive,'w:gz') as t:t.add(local,arcname='pilot_live_v1')
-target=Path('/workspace/results/reward_model_outcome_scoring_v1')/('pilot_live_v1_'+POD)/archive.name
+target=Path(__PERMANENT_ARCHIVE_TARGET__)
 target.parent.mkdir(parents=True,exist_ok=True)
 assert not target.exists(),'Preserve existing archive'
 shutil.copyfile(archive,target);os.sync()
@@ -35,7 +35,7 @@ assert sha(archive)==sha(target)
 result=dict(path=str(target),sha256=sha(target),bytes=target.stat().st_size,readback_verified=True)
 (target.parent/'CONTROLLER_VERIFIED.json').write_text(json.dumps(result)+'\\n')
 print(json.dumps(result))
-""".replace("POD",repr(pid))
+""".replace('__PERMANENT_ARCHIVE_TARGET__',repr('/workspace/results/'+cfg.get('storage_namespace','reward_model_outcome_scoring_v1')+('/full_fp32_v2_' if cfg.get('storage_namespace')=='reward_model_outcome_scoring_v2' else '/pilot_live_v1_')+pid+'/pilot_controller_final.tar.gz'))
     r=api.execute(pid,['python3','-c',code],timeout=25)
     if r.get('timedOut') or r['exitCode']!=0:raise RuntimeError('Final persistent archive failed: '+r.get('stderr','')[-1500:])
     receipt=json.loads(r['stdout']);write(root/'PERSISTENT_STORAGE_VERIFIED.json',receipt)

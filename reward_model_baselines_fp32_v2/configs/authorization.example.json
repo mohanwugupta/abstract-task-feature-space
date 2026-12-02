@@ -1,0 +1,27 @@
+{
+  "authorized": false,
+  "approval_record": null,
+  "scope": [
+    "pilot"
+  ],
+  "model_ids": [
+    "skywork_v2_llama8b",
+    "skywork_v2_qwen8b"
+  ],
+  "compute_budget_usd": null,
+  "total_budget_usd": null,
+  "non_compute_max_liability_usd": null,
+  "gpu_rate_usd_hour": null,
+  "max_runtime_seconds": 3600,
+  "checkpoint_download_authorized": false,
+  "maintainer_approved": false,
+  "license_approved": false,
+  "billing_timeout_verified": false,
+  "pod_id": null,
+  "pod_started_at_utc": null,
+  "billing_deadline_utc": null,
+  "approved_model_paths": {
+    "skywork_v2_llama8b": "/workspace/hot-cache/models/Skywork--Skywork-Reward-V2-Llama-3.1-8B--cba2f842f3f1af2f1b2f0d35e794d789976390c5",
+    "skywork_v2_qwen8b": "/workspace/hot-cache/models/Skywork--Skywork-Reward-V2-Qwen3-8B--6f19fdefb933293d4898bdb59a96f7223d998659"
+  }
+}
