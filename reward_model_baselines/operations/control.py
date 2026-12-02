@@ -1,5 +1,5 @@
 """Pilot-only Runpod control. Secrets stay on the local controller."""
-import json,time,os,sys,urllib.request,urllib.error
+import json,time,os,sys,urllib.request,urllib.error,threading
 import math
 from pathlib import Path
 
@@ -16,16 +16,26 @@ def validate_plan(cfg):
 class API:
     def __init__(self,envfile):
         self.key=None
+        self._lock=threading.Lock();self._last_request=0.
         for line in Path(envfile).read_text().splitlines():
             s=line.strip().removeprefix('export ')
             if '=' in s and s.split('=',1)[0].strip()=='RUNPOD_API_KEY':self.key=s.split('=',1)[1].strip().strip(chr(34)+chr(39))
         if not self.key:raise ValueError('Missing Runpod credential')
     def call(self,method,path,data=None):
         req=urllib.request.Request('https://api.runpod.io/v2/'+path,method=method,headers={'Authorization':'Bearer '+self.key,'Content-Type':'application/json'},data=None if data is None else json.dumps(data).encode())
-        try:
-            with urllib.request.urlopen(req,timeout=45) as r:
-                b=r.read();return json.loads(b) if b else {}
-        except urllib.error.HTTPError as e:raise RuntimeError('Runpod HTTP '+str(e.code)) from None
+        for attempt in range(6):
+            with self._lock:
+                time.sleep(max(0.,1.5-(time.monotonic()-self._last_request)));self._last_request=time.monotonic()
+            try:
+                with urllib.request.urlopen(req,timeout=45) as r:
+                    b=r.read();return json.loads(b) if b else {}
+            except urllib.error.HTTPError as e:
+                if e.code!=429 or attempt==5:raise RuntimeError('Runpod HTTP '+str(e.code)) from None
+                # A rate-limit rejection did not dispatch work. Never retry
+                # timed-out creation/exec calls or other uncertain responses.
+                try:pause=float(e.headers.get('Retry-After',20))
+                except ValueError:pause=20.
+                time.sleep(min(45.,max(2.,pause)))
     def execute(self,pod,argv,timeout=20):
         # The REST API caps each argv element at 4096 characters.
         if len(argv)==3 and argv[:2]==['python3','-c'] and len(argv[2])>3500:

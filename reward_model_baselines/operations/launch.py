@@ -4,10 +4,10 @@ from pathlib import Path
 from datetime import datetime,timezone
 from .control import API,write,validate_plan,shutdown
 
-def main(root):
+def main(root,worker_source='remote_pilot.py'):
     root=Path(root);root.mkdir(parents=True,exist_ok=True)
     if (root/'CONTROL.json').exists():raise ValueError('Use a new immutable attempt directory')
-    started=time.time();cfg=dict(name='mohan-pref-rm-pilot-'+uuid.uuid4().hex[:8],pod_id=None,envfile=str(Path('.env').resolve()),total_budget=19.8,prior_attempt_reserve_usd=.2,compute_hours=2,max_gpu_rate=1.,non_compute_liability=12.,start_epoch=started,deadline_epoch=started+7200)
+    started=time.time();cfg=dict(name='mohan-pref-rm-pilot-'+uuid.uuid4().hex[:8],pod_id=None,envfile=str(Path('.env').resolve()),total_budget=19.6,prior_attempt_reserve_usd=.4,compute_hours=2,max_gpu_rate=1.,non_compute_liability=12.,start_epoch=started,deadline_epoch=started+7200)
     validate_plan(cfg);write(root/'CONTROL.json',cfg);api=API(cfg['envfile'])
     with (root/'watchdog.log').open('wb') as log:
         process=subprocess.Popen(['/usr/bin/caffeinate','-is',sys.executable,'-m','reward_model_baselines.operations.control',str((root/'CONTROL.json').resolve())],stdin=subprocess.DEVNULL,stdout=log,stderr=log,start_new_session=True)
@@ -42,7 +42,7 @@ os.chmod(p/'pixi',0o755);print('INSTALLER_VERIFIED')
 """
         r=api.execute(pid,['python3','-c',installer],timeout=25);write(root/'PIXI_INSTALL.json',r)
         if r['exitCode']!=0:raise ValueError('Pixi installer failed')
-        bundle=Path('artifacts/reward_model_outcome_scoring_v1/PREFLIGHT_BUNDLE_v2.tar.gz').read_bytes();chunks=[bundle[i:i+45000] for i in range(0,len(bundle),45000)]
+        bundle=Path('artifacts/reward_model_outcome_scoring_v1/PREFLIGHT_BUNDLE_v2.tar.gz').read_bytes();chunks=[bundle[i:i+600000] for i in range(0,len(bundle),600000)]
         def upload(item):
             i,b=item;path=f'/root/scratch/rm-transfer/{i:04d}.part'
             code="import base64,hashlib;from pathlib import Path;p=Path("+repr(path)+");p.parent.mkdir(parents=True,exist_ok=True);b=base64.b64decode("+repr(base64.b64encode(b).decode())+");assert not p.exists() or hashlib.sha256(p.read_bytes()).hexdigest()=="+repr(hashlib.sha256(b).hexdigest())+";p.write_bytes(b)"
@@ -57,9 +57,9 @@ os.chmod(p/'pixi',0o755);print('INSTALLER_VERIFIED')
         r=api.execute(pid,['python3','-c',code]);write(root/'TRANSFER_VERIFICATION.json',r)
         if r['exitCode']!=0:raise ValueError('Bundle verification failed')
         auth=json.loads(Path('reward_model_baselines/configs/authorization.example.json').read_text())
-        auth.update(authorized=True,approval_record='User authorized $20 total, approved checkpoint additions as maintainer, requested persistent results and pilot; prior attempt preserved',scope=['pilot'],compute_budget_usd=2,total_budget_usd=19.8,non_compute_max_liability_usd=12,gpu_rate_usd_hour=pod['cost'],max_runtime_seconds=7200,checkpoint_download_authorized=True,maintainer_approved=True,license_approved=True,billing_timeout_verified=True,pod_id=pid,pod_started_at_utc=datetime.fromtimestamp(started,timezone.utc).isoformat(),billing_deadline_utc=datetime.fromtimestamp(cfg['deadline_epoch'],timezone.utc).isoformat(),approved_local_staging=True,approved_model_paths={mid:'/root/scratch/models/'+Path(p).name for mid,p in auth['approved_model_paths'].items()})
+        auth.update(authorized=True,approval_record='Original $20 total; user requested debugging; earlier two attempts preserved with $0.40 reserve',scope=['pilot'],compute_budget_usd=2,total_budget_usd=19.6,non_compute_max_liability_usd=12,gpu_rate_usd_hour=pod['cost'],max_runtime_seconds=7200,checkpoint_download_authorized=True,maintainer_approved=True,license_approved=True,billing_timeout_verified=True,pod_id=pid,pod_started_at_utc=datetime.fromtimestamp(started,timezone.utc).isoformat(),billing_deadline_utc=datetime.fromtimestamp(cfg['deadline_epoch'],timezone.utc).isoformat(),approved_local_staging=True,approved_model_paths={mid:'/root/scratch/models/'+Path(p).name for mid,p in auth['approved_model_paths'].items()},operations_scope='numerical_diagnostics' if worker_source!='remote_pilot.py' else 'pilot')
         write(root/'AUTHORIZATION.json',auth)
-        for source,destination in [('remote_pilot.py','/root/scratch/remote_pilot.py'),('bootstrap.py','/root/scratch/rm_pilot/bootstrap.py')]:
+        for source,destination in [(worker_source,'/root/scratch/remote_pilot.py'),('bootstrap.py','/root/scratch/rm_pilot/bootstrap.py')]:
             b=(Path(__file__).parent/source).read_bytes();compile(b,source,'exec')
             code="from pathlib import Path;import base64;p=Path("+repr(destination)+");p.parent.mkdir(parents=True,exist_ok=True);p.write_bytes(base64.b64decode("+repr(base64.b64encode(b).decode())+"))"
             r=api.execute(pid,['python3','-c',code]);assert r['exitCode']==0
@@ -74,4 +74,4 @@ os.chmod(p/'pixi',0o755);print('INSTALLER_VERIFIED')
     from .monitor import main as monitor
     monitor(root)
 
-if __name__=='__main__':main(sys.argv[1])
+if __name__=='__main__':main(sys.argv[1],sys.argv[2] if len(sys.argv)>2 else 'remote_pilot.py')

@@ -1,0 +1,8 @@
+{
+  "durationMs": 78,
+  "exitCode": 0,
+  "stderr": "",
+  "stdout": "{\"results\": [\"DEBUG_RESULTS_fp32_activations.json\", \"DEBUG_RESULTS.json\"], \"checkpoint_bytes\": 15009891392, \"repeats\": [\"FP32_REPEAT_P_neutral.json\", \"FP32_REPEAT_P_value.json\"], \"failure\": null}\n",
+  "timedOut": false,
+  "truncated": false
+}
