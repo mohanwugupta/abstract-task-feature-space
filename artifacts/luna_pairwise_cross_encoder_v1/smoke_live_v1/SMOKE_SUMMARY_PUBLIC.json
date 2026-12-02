@@ -1,0 +1,50 @@
+{
+  "status": "PASS_BOTH_REAL_GPU_SMOKES",
+  "source_pairs": 20,
+  "training_pairs": 12,
+  "validation_pairs": 8,
+  "technical_checks": [
+    {
+      "architecture": "independent",
+      "repeat_max_abs": 0.0,
+      "swap_max_abs": 0.0,
+      "reload_max_abs": 0.0,
+      "max_unclipped_gradient_norm": 2.7215566635131836,
+      "peak_cuda_bytes": 3146300928,
+      "train_seconds": 0.6199808327946812,
+      "edges_per_second": 19.355437080058948,
+      "optimizer_steps": 1,
+      "initial_backbone": "fd5e2311ec00dfee0d91a45ac7a636b5e7cc1efe8490831a0b35c2665a7cde64",
+      "initial_head": "ed7f4bd6d91e8fe55fb75b6ff675fab12b554a8c7b5a9fc11c1c89646653d5a2"
+    },
+    {
+      "architecture": "cross",
+      "repeat_max_abs": 0.0,
+      "swap_max_abs": 0.0,
+      "reload_max_abs": 0.0,
+      "max_unclipped_gradient_norm": 1.2491960525512695,
+      "peak_cuda_bytes": 3146630656,
+      "train_seconds": 0.45571906585246325,
+      "edges_per_second": 26.332012196050933,
+      "optimizer_steps": 1,
+      "initial_backbone": "fd5e2311ec00dfee0d91a45ac7a636b5e7cc1efe8490831a0b35c2665a7cde64",
+      "initial_head": "ed7f4bd6d91e8fe55fb75b6ff675fab12b554a8c7b5a9fc11c1c89646653d5a2"
+    }
+  ],
+  "gpu": "NVIDIA RTX A5000",
+  "gpu_rate_usd_hour": 0.27,
+  "pretrained_model_revision": "8949b909ec900327062f0ebf497f51aef5e6f0c8",
+  "dtype": "FP32 parameters / BF16 autocast / FP32 count loss",
+  "scientific_code_unchanged": true,
+  "science_archive_sha256": "3483315b640cdb7619b8c1f45aa65e9c295b09197301a6a45770919dc137a5d2",
+  "science_archive_bytes": 1110385067,
+  "permanent_and_independent_backup_verified": true,
+  "pod_terminated": true,
+  "total_gpu_plus_disk_estimate_usd": 0.01864718727535672,
+  "provider_invoice_reconciled": false,
+  "storage_requests_additional": true,
+  "full_study_status": "NOT_RUN",
+  "new_preference_calls": 0,
+  "registry_pull_request": "https://github.com/mohanwugupta/SPAR-Super-Lab-Infra/pull/2",
+  "caveat": "Training timings come from one12-edge optimizer step per architecture, include warmup/initialization effects and are not a steady-state architecture speed comparison."
+}
