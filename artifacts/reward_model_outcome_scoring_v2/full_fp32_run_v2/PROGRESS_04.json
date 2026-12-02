@@ -1,0 +1,8 @@
+{
+  "durationMs": 76,
+  "exitCode": 0,
+  "stderr": "",
+  "stdout": "{\"copied_weight_bytes\": 12881183888, \"staged\": [], \"pilots\": {}}\n",
+  "timedOut": false,
+  "truncated": false
+}

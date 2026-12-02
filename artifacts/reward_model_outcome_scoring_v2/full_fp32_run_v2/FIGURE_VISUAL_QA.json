@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "figures": {
+    "figure1_source_and_transfer.png": "b115f001f009e52aad88283d97eb4fd2c13d425e8f72fc0e815d6f7a59d7896a",
+    "figure2_factorial_tradeoffs.png": "58a48a17e2de73530de6f9c1ef84003be8def29cc9bc8241ac0e327875cfc114",
+    "figure3_calibration_and_length.png": "6e8a9af47e4446597e942402fc427b8dc5f07b96e3a4eefce33c78da2df8401c"
+  },
+  "review": "Visually inspected all three full-size figures: legible labels/legends, no clipping, correct chance line, source/factorial populations separated. Figure 2 broad baseline scale makes tiny RM differences hard to distinguish; exact table and paired intervals retained.",
+  "scientific_figures_unchanged": true
+}

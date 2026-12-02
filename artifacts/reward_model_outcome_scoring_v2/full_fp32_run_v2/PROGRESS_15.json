@@ -1,0 +1,8 @@
+{
+  "durationMs": 152,
+  "exitCode": 0,
+  "stderr": "",
+  "stdout": "{\"counts\": {\"skywork_v2_llama8b\": 1576, \"skywork_v2_qwen8b\": 40}, \"coverage\": [], \"failure\": false}\n",
+  "timedOut": false,
+  "truncated": false
+}

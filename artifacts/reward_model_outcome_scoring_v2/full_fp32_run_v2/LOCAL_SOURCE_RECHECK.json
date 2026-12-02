@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "original_inputs": "VERIFIED",
+  "original_files_checked": 22,
+  "logical_outcomes": 910,
+  "source": 510,
+  "factorial": 400,
+  "seals_verified": [
+    "DATA_SEAL.json",
+    "TOKENIZATION_SEAL.json",
+    "SOURCE_REFERENCE_SEAL.json",
+    "EXECUTION_PREFLIGHT_SEAL.json"
+  ],
+  "paid_calls": 0,
+  "reward_scores": "NOT_CHECKED_BY_PREFLIGHT_VERIFIER",
+  "new_preferences": 0
+}

@@ -1,0 +1,8 @@
+{
+  "durationMs": 75,
+  "exitCode": 0,
+  "stderr": "",
+  "stdout": "{\"pilots\": {}, \"weights\": 14216938640, \"storage\": []}\n",
+  "timedOut": false,
+  "truncated": false
+}

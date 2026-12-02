@@ -1,0 +1,421 @@
+dataset,panel,name,reference,mean,lo,hi,pairs,unit,clusters,draws,families
+source,edge,skywork_v2_llama8b:P_neutral:length,chance,-0.005149555082910687,-0.015723943033125354,0.0043786697916226615,1000,category,30,1999,
+source,edge,skywork_v2_llama8b:P_neutral:length,R0_dense_L,0.43206575833922023,0.36546951708624426,0.4911201784774348,1000,category,30,1999,
+source,edge,skywork_v2_llama8b:P_neutral:length,R1_dense_L,0.43050459145340164,0.3709855196644638,0.48334309169506906,1000,category,30,1999,
+source,category,skywork_v2_llama8b:P_neutral:length,chance,-0.0020008543685212173,-0.011147378509170695,0.007754617582964795,1000,category,30,1999,
+source,category,skywork_v2_llama8b:P_neutral:length,R0_dense_L,0.12678237492540503,0.05588399326386364,0.19130663777339288,1000,category,30,1999,
+source,category,skywork_v2_llama8b:P_neutral:length,R1_dense_L,0.1471880329292976,0.0845292357035001,0.20212055372762194,1000,category,30,1999,
+source,both_unseen,skywork_v2_llama8b:P_neutral:length,chance,-0.0025438372433216165,-0.011486066847946461,0.008092156409574166,203,category,30,1999,
+source,both_unseen,skywork_v2_llama8b:P_neutral:length,R0_dense_L,-0.02120456394156664,-0.18592481730363766,0.1315083304864577,203,category,30,1999,
+source,both_unseen,skywork_v2_llama8b:P_neutral:length,R1_dense_L,0.01245741636505175,-0.13092811887818714,0.12998665928001274,203,category,30,1999,
+source,edge,skywork_v2_llama8b:P_neutral:order_only,chance,0.0008888798027693583,-0.0008974270334184037,0.002918498639914178,1000,category,30,1999,
+source,edge,skywork_v2_llama8b:P_neutral:order_only,R0_dense_L,0.4381041932249003,0.37197096488116527,0.4969428318092909,1000,category,30,1999,
+source,edge,skywork_v2_llama8b:P_neutral:order_only,R1_dense_L,0.4365430263390817,0.3775498853025682,0.49044696926236275,1000,category,30,1999,
+source,category,skywork_v2_llama8b:P_neutral:order_only,chance,0.0025884867072000057,0.0006818248084256206,0.004975979107158758,1000,category,30,1999,
+source,category,skywork_v2_llama8b:P_neutral:order_only,R0_dense_L,0.13137171600112627,0.06232771765762138,0.1948597119203621,1000,category,30,1999,
+source,category,skywork_v2_llama8b:P_neutral:order_only,R1_dense_L,0.15177737400501884,0.09173322377671016,0.20568308072396468,1000,category,30,1999,
+source,both_unseen,skywork_v2_llama8b:P_neutral:order_only,chance,0.0006687604336730083,-0.002798397491230634,0.004543752166409499,203,category,30,1999,
+source,both_unseen,skywork_v2_llama8b:P_neutral:order_only,R0_dense_L,-0.017991966264572015,-0.18216755623193803,0.12987414644075956,203,category,30,1999,
+source,both_unseen,skywork_v2_llama8b:P_neutral:order_only,R1_dense_L,0.015670014042046362,-0.1259137791046236,0.13104478423542296,203,category,30,1999,
+source,edge,skywork_v2_llama8b:P_neutral:reward,chance,-0.011544019289545907,-0.02149619970159733,0.0009696953394322785,1000,category,30,1999,
+source,edge,skywork_v2_llama8b:P_neutral:reward,R0_dense_L,0.425671294132585,0.36408211589599165,0.48427876343247356,1000,category,30,1999,
+source,edge,skywork_v2_llama8b:P_neutral:reward,R1_dense_L,0.4241101272467664,0.36867809244926647,0.4765904789373467,1000,category,30,1999,
+source,category,skywork_v2_llama8b:P_neutral:reward,chance,-0.009018832254811112,-0.01943336599298544,0.004428503553514902,1000,category,30,1999,
+source,category,skywork_v2_llama8b:P_neutral:reward,R0_dense_L,0.11976439703911514,0.051161825132489167,0.18459899790298537,1000,category,30,1999,
+source,category,skywork_v2_llama8b:P_neutral:reward,R1_dense_L,0.14017005504300772,0.07936182538235977,0.19790009373398432,1000,category,30,1999,
+source,both_unseen,skywork_v2_llama8b:P_neutral:reward,chance,-0.013649215415192404,-0.027331053937327786,0.0015620305721301964,203,category,30,1999,
+source,both_unseen,skywork_v2_llama8b:P_neutral:reward,R0_dense_L,-0.03230994211343743,-0.19754085178189146,0.11579199415884842,203,category,30,1999,
+source,both_unseen,skywork_v2_llama8b:P_neutral:reward,R1_dense_L,0.001352038193180952,-0.14406094170940273,0.11588637427299948,203,category,30,1999,
+source,edge,skywork_v2_llama8b:P_neutral:tokens,chance,-0.00927422541192137,-0.02556071245591001,0.0035878579642473463,1000,category,30,1999,
+source,edge,skywork_v2_llama8b:P_neutral:tokens,R0_dense_L,0.4279410880102096,0.36185665324113786,0.4861759976070074,1000,category,30,1999,
+source,edge,skywork_v2_llama8b:P_neutral:tokens,R1_dense_L,0.426379921124391,0.3667827825273561,0.4779225623068088,1000,category,30,1999,
+source,category,skywork_v2_llama8b:P_neutral:tokens,chance,-0.005962822224404207,-0.0198561396208058,0.006163960623628197,1000,category,30,1999,
+source,category,skywork_v2_llama8b:P_neutral:tokens,R0_dense_L,0.12282040706952205,0.05359227954088682,0.1864129501498467,1000,category,30,1999,
+source,category,skywork_v2_llama8b:P_neutral:tokens,R1_dense_L,0.14322606507341462,0.07693629700638104,0.19997374190794268,1000,category,30,1999,
+source,both_unseen,skywork_v2_llama8b:P_neutral:tokens,chance,-0.005836783382770124,-0.018316782002466402,0.006787209797485424,203,category,30,1999,
+source,both_unseen,skywork_v2_llama8b:P_neutral:tokens,R0_dense_L,-0.024497510081015143,-0.1858216365266229,0.12771524670261988,203,category,30,1999,
+source,both_unseen,skywork_v2_llama8b:P_neutral:tokens,R1_dense_L,0.00916447022560324,-0.13657956531372523,0.12762764767262327,203,category,30,1999,
+source,edge,skywork_v2_llama8b:P_value:length,chance,-0.005149555082910687,-0.015723943033125354,0.0043786697916226615,1000,category,30,1999,
+source,edge,skywork_v2_llama8b:P_value:length,R0_dense_L,0.43206575833922023,0.36546951708624426,0.4911201784774348,1000,category,30,1999,
+source,edge,skywork_v2_llama8b:P_value:length,R1_dense_L,0.43050459145340164,0.3709855196644638,0.48334309169506906,1000,category,30,1999,
+source,category,skywork_v2_llama8b:P_value:length,chance,-0.0020008543685212173,-0.011147378509170695,0.007754617582964795,1000,category,30,1999,
+source,category,skywork_v2_llama8b:P_value:length,R0_dense_L,0.12678237492540503,0.05588399326386364,0.19130663777339288,1000,category,30,1999,
+source,category,skywork_v2_llama8b:P_value:length,R1_dense_L,0.1471880329292976,0.0845292357035001,0.20212055372762194,1000,category,30,1999,
+source,both_unseen,skywork_v2_llama8b:P_value:length,chance,-0.0025438372433216165,-0.011486066847946461,0.008092156409574166,203,category,30,1999,
+source,both_unseen,skywork_v2_llama8b:P_value:length,R0_dense_L,-0.02120456394156664,-0.18592481730363766,0.1315083304864577,203,category,30,1999,
+source,both_unseen,skywork_v2_llama8b:P_value:length,R1_dense_L,0.01245741636505175,-0.13092811887818714,0.12998665928001274,203,category,30,1999,
+source,edge,skywork_v2_llama8b:P_value:order_only,chance,0.0008888798027693583,-0.0008974270334184037,0.002918498639914178,1000,category,30,1999,
+source,edge,skywork_v2_llama8b:P_value:order_only,R0_dense_L,0.4381041932249003,0.37197096488116527,0.4969428318092909,1000,category,30,1999,
+source,edge,skywork_v2_llama8b:P_value:order_only,R1_dense_L,0.4365430263390817,0.3775498853025682,0.49044696926236275,1000,category,30,1999,
+source,category,skywork_v2_llama8b:P_value:order_only,chance,0.0025884867072000057,0.0006818248084256206,0.004975979107158758,1000,category,30,1999,
+source,category,skywork_v2_llama8b:P_value:order_only,R0_dense_L,0.13137171600112627,0.06232771765762138,0.1948597119203621,1000,category,30,1999,
+source,category,skywork_v2_llama8b:P_value:order_only,R1_dense_L,0.15177737400501884,0.09173322377671016,0.20568308072396468,1000,category,30,1999,
+source,both_unseen,skywork_v2_llama8b:P_value:order_only,chance,0.0006687604336730083,-0.002798397491230634,0.004543752166409499,203,category,30,1999,
+source,both_unseen,skywork_v2_llama8b:P_value:order_only,R0_dense_L,-0.017991966264572015,-0.18216755623193803,0.12987414644075956,203,category,30,1999,
+source,both_unseen,skywork_v2_llama8b:P_value:order_only,R1_dense_L,0.015670014042046362,-0.1259137791046236,0.13104478423542296,203,category,30,1999,
+source,edge,skywork_v2_llama8b:P_value:reward,chance,-0.10148495312249431,-0.12846076207136253,-0.07491351704426331,1000,category,30,1999,
+source,edge,skywork_v2_llama8b:P_value:reward,R0_dense_L,0.3357303602996366,0.2763797842135021,0.395372463446482,1000,category,30,1999,
+source,edge,skywork_v2_llama8b:P_value:reward,R1_dense_L,0.334169193413818,0.2830528173059635,0.3886606485318919,1000,category,30,1999,
+source,category,skywork_v2_llama8b:P_value:reward,chance,-0.09882874876980109,-0.12850470579293008,-0.07150111377131721,1000,category,30,1999,
+source,category,skywork_v2_llama8b:P_value:reward,R0_dense_L,0.02995448052412516,-0.034914824790426874,0.0906117247662012,1000,category,30,1999,
+source,category,skywork_v2_llama8b:P_value:reward,R1_dense_L,0.05036013852801774,0.005884854919401374,0.09064306293056247,1000,category,30,1999,
+source,both_unseen,skywork_v2_llama8b:P_value:reward,chance,-0.0804765869636254,-0.1308326736801181,-0.03687341201518294,203,category,30,1999,
+source,both_unseen,skywork_v2_llama8b:P_value:reward,R0_dense_L,-0.09913731366187044,-0.2472700869484067,0.019771991433522172,203,category,30,1999,
+source,both_unseen,skywork_v2_llama8b:P_value:reward,R1_dense_L,-0.06547533335525205,-0.17338486663880615,0.019540214265869,203,category,30,1999,
+source,edge,skywork_v2_llama8b:P_value:tokens,chance,-0.009274225411921374,-0.025560712455910017,0.0035878579642473376,1000,category,30,1999,
+source,edge,skywork_v2_llama8b:P_value:tokens,R0_dense_L,0.4279410880102096,0.36185665324113786,0.4861759976070074,1000,category,30,1999,
+source,edge,skywork_v2_llama8b:P_value:tokens,R1_dense_L,0.426379921124391,0.3667827825273561,0.4779225623068088,1000,category,30,1999,
+source,category,skywork_v2_llama8b:P_value:tokens,chance,-0.005962822224404205,-0.0198561396208058,0.006163960623628199,1000,category,30,1999,
+source,category,skywork_v2_llama8b:P_value:tokens,R0_dense_L,0.12282040706952205,0.05359227954088683,0.1864129501498467,1000,category,30,1999,
+source,category,skywork_v2_llama8b:P_value:tokens,R1_dense_L,0.14322606507341462,0.07693629700638104,0.19997374190794268,1000,category,30,1999,
+source,both_unseen,skywork_v2_llama8b:P_value:tokens,chance,-0.005836783382770128,-0.0183167820024664,0.006787209797485419,203,category,30,1999,
+source,both_unseen,skywork_v2_llama8b:P_value:tokens,R0_dense_L,-0.024497510081015143,-0.1858216365266229,0.12771524670261988,203,category,30,1999,
+source,both_unseen,skywork_v2_llama8b:P_value:tokens,R1_dense_L,0.009164470225603237,-0.13657956531372523,0.12762764767262325,203,category,30,1999,
+source,edge,skywork_v2_qwen8b:P_neutral:length,chance,-0.005149555082910687,-0.015723943033125354,0.0043786697916226615,1000,category,30,1999,
+source,edge,skywork_v2_qwen8b:P_neutral:length,R0_dense_L,0.43206575833922023,0.36546951708624426,0.4911201784774348,1000,category,30,1999,
+source,edge,skywork_v2_qwen8b:P_neutral:length,R1_dense_L,0.43050459145340164,0.3709855196644638,0.48334309169506906,1000,category,30,1999,
+source,category,skywork_v2_qwen8b:P_neutral:length,chance,-0.0020008543685212173,-0.011147378509170695,0.007754617582964795,1000,category,30,1999,
+source,category,skywork_v2_qwen8b:P_neutral:length,R0_dense_L,0.12678237492540503,0.05588399326386364,0.19130663777339288,1000,category,30,1999,
+source,category,skywork_v2_qwen8b:P_neutral:length,R1_dense_L,0.1471880329292976,0.0845292357035001,0.20212055372762194,1000,category,30,1999,
+source,both_unseen,skywork_v2_qwen8b:P_neutral:length,chance,-0.0025438372433216165,-0.011486066847946461,0.008092156409574166,203,category,30,1999,
+source,both_unseen,skywork_v2_qwen8b:P_neutral:length,R0_dense_L,-0.02120456394156664,-0.18592481730363766,0.1315083304864577,203,category,30,1999,
+source,both_unseen,skywork_v2_qwen8b:P_neutral:length,R1_dense_L,0.01245741636505175,-0.13092811887818714,0.12998665928001274,203,category,30,1999,
+source,edge,skywork_v2_qwen8b:P_neutral:order_only,chance,0.0008888798027693583,-0.0008974270334184037,0.002918498639914178,1000,category,30,1999,
+source,edge,skywork_v2_qwen8b:P_neutral:order_only,R0_dense_L,0.4381041932249003,0.37197096488116527,0.4969428318092909,1000,category,30,1999,
+source,edge,skywork_v2_qwen8b:P_neutral:order_only,R1_dense_L,0.4365430263390817,0.3775498853025682,0.49044696926236275,1000,category,30,1999,
+source,category,skywork_v2_qwen8b:P_neutral:order_only,chance,0.0025884867072000057,0.0006818248084256206,0.004975979107158758,1000,category,30,1999,
+source,category,skywork_v2_qwen8b:P_neutral:order_only,R0_dense_L,0.13137171600112627,0.06232771765762138,0.1948597119203621,1000,category,30,1999,
+source,category,skywork_v2_qwen8b:P_neutral:order_only,R1_dense_L,0.15177737400501884,0.09173322377671016,0.20568308072396468,1000,category,30,1999,
+source,both_unseen,skywork_v2_qwen8b:P_neutral:order_only,chance,0.0006687604336730083,-0.002798397491230634,0.004543752166409499,203,category,30,1999,
+source,both_unseen,skywork_v2_qwen8b:P_neutral:order_only,R0_dense_L,-0.017991966264572015,-0.18216755623193803,0.12987414644075956,203,category,30,1999,
+source,both_unseen,skywork_v2_qwen8b:P_neutral:order_only,R1_dense_L,0.015670014042046362,-0.1259137791046236,0.13104478423542296,203,category,30,1999,
+source,edge,skywork_v2_qwen8b:P_neutral:reward,chance,0.0006411453271673319,-0.0012330540132421625,0.002684711947676458,1000,category,30,1999,
+source,edge,skywork_v2_qwen8b:P_neutral:reward,R0_dense_L,0.43785645874929824,0.3716904759942028,0.49668878021416857,1000,category,30,1999,
+source,edge,skywork_v2_qwen8b:P_neutral:reward,R1_dense_L,0.43629529186347965,0.37724949880605557,0.49006686973168545,1000,category,30,1999,
+source,category,skywork_v2_qwen8b:P_neutral:reward,chance,0.0034007171003928214,0.000747215591571826,0.006552307490858626,1000,category,30,1999,
+source,category,skywork_v2_qwen8b:P_neutral:reward,R0_dense_L,0.13218394639431907,0.06349554347383121,0.19562969623630821,1000,category,30,1999,
+source,category,skywork_v2_qwen8b:P_neutral:reward,R1_dense_L,0.15258960439821168,0.0925478911544061,0.2060707065177766,1000,category,30,1999,
+source,both_unseen,skywork_v2_qwen8b:P_neutral:reward,chance,0.002571001514107167,-0.002069660195373016,0.008224170946832187,203,category,30,1999,
+source,both_unseen,skywork_v2_qwen8b:P_neutral:reward,R0_dense_L,-0.01608972518413785,-0.17795213440299867,0.1311022883038067,203,category,30,1999,
+source,both_unseen,skywork_v2_qwen8b:P_neutral:reward,R1_dense_L,0.017572255122480535,-0.12399514640820708,0.13264071660903012,203,category,30,1999,
+source,edge,skywork_v2_qwen8b:P_neutral:tokens,chance,-0.00927071804608839,-0.02501211773894508,0.003322265413762624,1000,category,30,1999,
+source,edge,skywork_v2_qwen8b:P_neutral:tokens,R0_dense_L,0.4279445953760425,0.361076739547648,0.48667495292880897,1000,category,30,1999,
+source,edge,skywork_v2_qwen8b:P_neutral:tokens,R1_dense_L,0.4263834284902239,0.3658583354723847,0.478244855416594,1000,category,30,1999,
+source,category,skywork_v2_qwen8b:P_neutral:tokens,chance,-0.0062445394416723934,-0.019936643403226085,0.005514627963921017,1000,category,30,1999,
+source,category,skywork_v2_qwen8b:P_neutral:tokens,R0_dense_L,0.12253868985225387,0.05305514362723729,0.1864025204499541,1000,category,30,1999,
+source,category,skywork_v2_qwen8b:P_neutral:tokens,R1_dense_L,0.14294434785614643,0.07623907878214835,0.19985544331751948,1000,category,30,1999,
+source,both_unseen,skywork_v2_qwen8b:P_neutral:tokens,chance,-0.0056924319973582415,-0.018036918699886738,0.006663721279904191,203,category,30,1999,
+source,both_unseen,skywork_v2_qwen8b:P_neutral:tokens,R0_dense_L,-0.02435315869560325,-0.1861951552222439,0.1275492423990374,203,category,30,1999,
+source,both_unseen,skywork_v2_qwen8b:P_neutral:tokens,R1_dense_L,0.00930882161101512,-0.13583619993278206,0.128236116027579,203,category,30,1999,
+source,edge,skywork_v2_qwen8b:P_value:length,chance,-0.005149555082910687,-0.015723943033125354,0.0043786697916226615,1000,category,30,1999,
+source,edge,skywork_v2_qwen8b:P_value:length,R0_dense_L,0.43206575833922023,0.36546951708624426,0.4911201784774348,1000,category,30,1999,
+source,edge,skywork_v2_qwen8b:P_value:length,R1_dense_L,0.43050459145340164,0.3709855196644638,0.48334309169506906,1000,category,30,1999,
+source,category,skywork_v2_qwen8b:P_value:length,chance,-0.0020008543685212173,-0.011147378509170695,0.007754617582964795,1000,category,30,1999,
+source,category,skywork_v2_qwen8b:P_value:length,R0_dense_L,0.12678237492540503,0.05588399326386364,0.19130663777339288,1000,category,30,1999,
+source,category,skywork_v2_qwen8b:P_value:length,R1_dense_L,0.1471880329292976,0.0845292357035001,0.20212055372762194,1000,category,30,1999,
+source,both_unseen,skywork_v2_qwen8b:P_value:length,chance,-0.0025438372433216165,-0.011486066847946461,0.008092156409574166,203,category,30,1999,
+source,both_unseen,skywork_v2_qwen8b:P_value:length,R0_dense_L,-0.02120456394156664,-0.18592481730363766,0.1315083304864577,203,category,30,1999,
+source,both_unseen,skywork_v2_qwen8b:P_value:length,R1_dense_L,0.01245741636505175,-0.13092811887818714,0.12998665928001274,203,category,30,1999,
+source,edge,skywork_v2_qwen8b:P_value:order_only,chance,0.0008888798027693583,-0.0008974270334184037,0.002918498639914178,1000,category,30,1999,
+source,edge,skywork_v2_qwen8b:P_value:order_only,R0_dense_L,0.4381041932249003,0.37197096488116527,0.4969428318092909,1000,category,30,1999,
+source,edge,skywork_v2_qwen8b:P_value:order_only,R1_dense_L,0.4365430263390817,0.3775498853025682,0.49044696926236275,1000,category,30,1999,
+source,category,skywork_v2_qwen8b:P_value:order_only,chance,0.0025884867072000057,0.0006818248084256206,0.004975979107158758,1000,category,30,1999,
+source,category,skywork_v2_qwen8b:P_value:order_only,R0_dense_L,0.13137171600112627,0.06232771765762138,0.1948597119203621,1000,category,30,1999,
+source,category,skywork_v2_qwen8b:P_value:order_only,R1_dense_L,0.15177737400501884,0.09173322377671016,0.20568308072396468,1000,category,30,1999,
+source,both_unseen,skywork_v2_qwen8b:P_value:order_only,chance,0.0006687604336730083,-0.002798397491230634,0.004543752166409499,203,category,30,1999,
+source,both_unseen,skywork_v2_qwen8b:P_value:order_only,R0_dense_L,-0.017991966264572015,-0.18216755623193803,0.12987414644075956,203,category,30,1999,
+source,both_unseen,skywork_v2_qwen8b:P_value:order_only,R1_dense_L,0.015670014042046362,-0.1259137791046236,0.13104478423542296,203,category,30,1999,
+source,edge,skywork_v2_qwen8b:P_value:reward,chance,-0.03696457117907495,-0.05551268741808444,-0.016467866967079046,1000,category,30,1999,
+source,edge,skywork_v2_qwen8b:P_value:reward,R0_dense_L,0.4002507422430559,0.3388472869583783,0.4601727736216478,1000,category,30,1999,
+source,edge,skywork_v2_qwen8b:P_value:reward,R1_dense_L,0.39868957535723737,0.34329342721005035,0.45323353229996227,1000,category,30,1999,
+source,category,skywork_v2_qwen8b:P_value:reward,chance,-0.03389075474646374,-0.053193248621250425,-0.013271890847128863,1000,category,30,1999,
+source,category,skywork_v2_qwen8b:P_value:reward,R0_dense_L,0.0948924745474625,0.029760525348613127,0.15517089328736908,1000,category,30,1999,
+source,category,skywork_v2_qwen8b:P_value:reward,R1_dense_L,0.11529813255135508,0.06648485160410297,0.16284110021750298,1000,category,30,1999,
+source,both_unseen,skywork_v2_qwen8b:P_value:reward,chance,-0.021779403626337283,-0.0498469510900755,0.005425232851706543,203,category,30,1999,
+source,both_unseen,skywork_v2_qwen8b:P_value:reward,R0_dense_L,-0.04044013032458231,-0.19272389966588596,0.09390124642216519,203,category,30,1999,
+source,both_unseen,skywork_v2_qwen8b:P_value:reward,R1_dense_L,-0.006778150017963924,-0.13258530004799546,0.10057940523483487,203,category,30,1999,
+source,edge,skywork_v2_qwen8b:P_value:tokens,chance,-0.009270718046088392,-0.02501211773894508,0.003322265413762622,1000,category,30,1999,
+source,edge,skywork_v2_qwen8b:P_value:tokens,R0_dense_L,0.4279445953760425,0.361076739547648,0.48667495292880897,1000,category,30,1999,
+source,edge,skywork_v2_qwen8b:P_value:tokens,R1_dense_L,0.4263834284902239,0.3658583354723847,0.47824485541659395,1000,category,30,1999,
+source,category,skywork_v2_qwen8b:P_value:tokens,chance,-0.006244539441672391,-0.019936643403226078,0.005514627963921021,1000,category,30,1999,
+source,category,skywork_v2_qwen8b:P_value:tokens,R0_dense_L,0.12253868985225387,0.05305514362723729,0.1864025204499541,1000,category,30,1999,
+source,category,skywork_v2_qwen8b:P_value:tokens,R1_dense_L,0.14294434785614643,0.07623907878214835,0.1998554433175195,1000,category,30,1999,
+source,both_unseen,skywork_v2_qwen8b:P_value:tokens,chance,-0.005692431997358244,-0.018036918699886745,0.006663721279904195,203,category,30,1999,
+source,both_unseen,skywork_v2_qwen8b:P_value:tokens,R0_dense_L,-0.02435315869560327,-0.1861951552222439,0.1275492423990374,203,category,30,1999,
+source,both_unseen,skywork_v2_qwen8b:P_value:tokens,R1_dense_L,0.009308821611015117,-0.13583619993278204,0.128236116027579,203,category,30,1999,
+factorial,tradeoff,skywork_v2_llama8b:P_neutral:length,chance,0.00045731687597194595,-0.00021907013940100528,0.00122576856496004,100,domain-stratified family,,10000,50
+factorial,tradeoff,skywork_v2_llama8b:P_neutral:length,R0_dense_L,0.008944659422423604,-0.01529428010797601,0.03325781653246497,100,domain-stratified family,,10000,50
+factorial,tradeoff,skywork_v2_llama8b:P_neutral:length,R1_dense_L,-0.2255620526301457,-0.3481731579243526,-0.11292832046580069,100,domain-stratified family,,10000,50
+factorial,all,skywork_v2_llama8b:P_neutral:length,chance,-0.0003772505413000464,-0.0007230870210065011,-2.4042742018575786e-05,600,domain-stratified family,,10000,50
+factorial,all,skywork_v2_llama8b:P_neutral:length,R0_dense_L,-0.013712799843227439,-0.038583760626838014,0.01056377244626601,600,domain-stratified family,,10000,50
+factorial,all,skywork_v2_llama8b:P_neutral:length,R1_dense_L,-0.24309938791700517,-0.31262401939528056,-0.17668143557173838,600,domain-stratified family,,10000,50
+factorial,single_axis,skywork_v2_llama8b:P_neutral:length,chance,-0.0004542865536991256,-0.0008784021691640571,-4.247934810963279e-05,400,domain-stratified family,,10000,50
+factorial,single_axis,skywork_v2_llama8b:P_neutral:length,R0_dense_L,-0.015170313771016422,-0.0408822131251605,0.009093814956991048,400,domain-stratified family,,10000,50
+factorial,single_axis,skywork_v2_llama8b:P_neutral:length,R1_dense_L,-0.23839288203246936,-0.3062013976777807,-0.1727775061117928,400,domain-stratified family,,10000,50
+factorial,concordant,skywork_v2_llama8b:P_neutral:length,chance,-0.0009036739089757218,-0.0017703897012558657,-5.583796777480746e-05,100,domain-stratified family,,10000,50
+factorial,concordant,skywork_v2_llama8b:P_neutral:length,R0_dense_L,-0.030540203397722596,-0.0842679618918797,0.019808377158928872,100,domain-stratified family,,10000,50
+factorial,concordant,skywork_v2_llama8b:P_neutral:length,R1_dense_L,-0.27946274674200766,-0.4150961450215138,-0.15495648299484657,100,domain-stratified family,,10000,50
+factorial,tradeoff,skywork_v2_llama8b:P_neutral:order_only,chance,-9.992007221626408e-18,-1.6653345369377347e-17,-4.440892098500626e-18,100,domain-stratified family,,10000,50
+factorial,tradeoff,skywork_v2_llama8b:P_neutral:order_only,R0_dense_L,0.008487342546451648,-0.015455904546849515,0.03248316698237925,100,domain-stratified family,,10000,50
+factorial,tradeoff,skywork_v2_llama8b:P_neutral:order_only,R1_dense_L,-0.22601936950611765,-0.3485443289916007,-0.11352242431030167,100,domain-stratified family,,10000,50
+factorial,all,skywork_v2_llama8b:P_neutral:order_only,chance,-1.8503717077085942e-18,-2.9605947323337506e-18,-9.251858538542971e-19,600,domain-stratified family,,10000,50
+factorial,all,skywork_v2_llama8b:P_neutral:order_only,R0_dense_L,-0.013335549301927398,-0.03815198372930473,0.010922343254346968,600,domain-stratified family,,10000,50
+factorial,all,skywork_v2_llama8b:P_neutral:order_only,R1_dense_L,-0.2427221373757051,-0.31216529935981585,-0.17627200558215805,600,domain-stratified family,,10000,50
+factorial,single_axis,skywork_v2_llama8b:P_neutral:order_only,chance,-2.7755575615628914e-19,-8.326672684688674e-19,0.0,400,domain-stratified family,,10000,50
+factorial,single_axis,skywork_v2_llama8b:P_neutral:order_only,R0_dense_L,-0.014716027217317297,-0.04037639288311253,0.009419005614196832,400,domain-stratified family,,10000,50
+factorial,single_axis,skywork_v2_llama8b:P_neutral:order_only,R1_dense_L,-0.2379385954787702,-0.30575985839482134,-0.17227346696899762,400,domain-stratified family,,10000,50
+factorial,concordant,skywork_v2_llama8b:P_neutral:order_only,chance,0.0,0.0,0.0,100,domain-stratified family,,10000,50
+factorial,concordant,skywork_v2_llama8b:P_neutral:order_only,R0_dense_L,-0.02963652948874687,-0.08293568680708575,0.02029684098223817,100,domain-stratified family,,10000,50
+factorial,concordant,skywork_v2_llama8b:P_neutral:order_only,R1_dense_L,-0.27855907283303194,-0.41445796314615196,-0.1540124582293452,100,domain-stratified family,,10000,50
+factorial,tradeoff,skywork_v2_llama8b:P_neutral:reward,chance,-8.374777383869825e-05,-0.001990832269771733,0.001734071689071014,100,domain-stratified family,,10000,50
+factorial,tradeoff,skywork_v2_llama8b:P_neutral:reward,R0_dense_L,0.008403594772612958,-0.015580007937132002,0.03259649242643293,100,domain-stratified family,,10000,50
+factorial,tradeoff,skywork_v2_llama8b:P_neutral:reward,R1_dense_L,-0.22610311727995636,-0.3486994545322118,-0.1134267110164476,100,domain-stratified family,,10000,50
+factorial,all,skywork_v2_llama8b:P_neutral:reward,chance,0.0009234169494071835,-0.0007411065101271313,0.0025928150819130285,600,domain-stratified family,,10000,50
+factorial,all,skywork_v2_llama8b:P_neutral:reward,R0_dense_L,-0.01241213235252022,-0.03757175975944527,0.01227341058174021,600,domain-stratified family,,10000,50
+factorial,all,skywork_v2_llama8b:P_neutral:reward,R1_dense_L,-0.24179872042629794,-0.310861251521854,-0.17572092346938212,600,domain-stratified family,,10000,50
+factorial,single_axis,skywork_v2_llama8b:P_neutral:reward,chance,0.0009537401681123733,-0.0007312021841405249,0.0026477619725200525,400,domain-stratified family,,10000,50
+factorial,single_axis,skywork_v2_llama8b:P_neutral:reward,R0_dense_L,-0.013762287049204923,-0.03970039474588537,0.010836050779886792,400,domain-stratified family,,10000,50
+factorial,single_axis,skywork_v2_llama8b:P_neutral:reward,R1_dense_L,-0.23698485531065785,-0.3044382834401185,-0.1718879742830136,400,domain-stratified family,,10000,50
+factorial,concordant,skywork_v2_llama8b:P_neutral:reward,chance,0.0018092887978323057,-0.0016255028707844073,0.00524277041060694,100,domain-stratified family,,10000,50
+factorial,concordant,skywork_v2_llama8b:P_neutral:reward,R0_dense_L,-0.02782724069091456,-0.0811797246674913,0.02304688222893242,100,domain-stratified family,,10000,50
+factorial,concordant,skywork_v2_llama8b:P_neutral:reward,R1_dense_L,-0.2767497840351997,-0.41230842761532965,-0.15194342408322917,100,domain-stratified family,,10000,50
+factorial,tradeoff,skywork_v2_llama8b:P_neutral:tokens,chance,0.0019459388882462425,0.0004949012926605451,0.003634238921884737,100,domain-stratified family,,10000,50
+factorial,tradeoff,skywork_v2_llama8b:P_neutral:tokens,R0_dense_L,0.0104332814346979,-0.014241719169440005,0.03529343074845794,100,domain-stratified family,,10000,50
+factorial,tradeoff,skywork_v2_llama8b:P_neutral:tokens,R1_dense_L,-0.22407343061787138,-0.3465147536099058,-0.11138243326409179,100,domain-stratified family,,10000,50
+factorial,all,skywork_v2_llama8b:P_neutral:tokens,chance,-0.001225470508805886,-0.0021527534954776275,-0.0003082776558529202,600,domain-stratified family,,10000,50
+factorial,all,skywork_v2_llama8b:P_neutral:tokens,R0_dense_L,-0.01456101981073329,-0.039523991568494565,0.009796703696265865,600,domain-stratified family,,10000,50
+factorial,all,skywork_v2_llama8b:P_neutral:tokens,R1_dense_L,-0.24394760788451098,-0.3137400978804974,-0.17735865755857777,600,domain-stratified family,,10000,50
+factorial,single_axis,skywork_v2_llama8b:P_neutral:tokens,chance,-0.0015583441401206635,-0.0026670504213728552,-0.0005191367476774199,400,domain-stratified family,,10000,50
+factorial,single_axis,skywork_v2_llama8b:P_neutral:tokens,R0_dense_L,-0.016274371357437957,-0.042244508424000356,0.008135430942820822,400,domain-stratified family,,10000,50
+factorial,single_axis,skywork_v2_llama8b:P_neutral:tokens,R1_dense_L,-0.23949693961889085,-0.3072641779653817,-0.1741427016186982,400,domain-stratified family,,10000,50
+factorial,concordant,skywork_v2_llama8b:P_neutral:tokens,chance,-0.003065385380598905,-0.005279542257186931,-0.0009768357974516571,100,domain-stratified family,,10000,50
+factorial,concordant,skywork_v2_llama8b:P_neutral:tokens,R0_dense_L,-0.03270191486934579,-0.08674673773863825,0.018071888516031934,100,domain-stratified family,,10000,50
+factorial,concordant,skywork_v2_llama8b:P_neutral:tokens,R1_dense_L,-0.28162445821363086,-0.41756396615276886,-0.15675309390508504,100,domain-stratified family,,10000,50
+factorial,tradeoff,skywork_v2_llama8b:P_value:length,chance,0.00045731687597194595,-0.00021907013940100528,0.00122576856496004,100,domain-stratified family,,10000,50
+factorial,tradeoff,skywork_v2_llama8b:P_value:length,R0_dense_L,0.008944659422423604,-0.01529428010797601,0.03325781653246497,100,domain-stratified family,,10000,50
+factorial,tradeoff,skywork_v2_llama8b:P_value:length,R1_dense_L,-0.2255620526301457,-0.3481731579243526,-0.11292832046580069,100,domain-stratified family,,10000,50
+factorial,all,skywork_v2_llama8b:P_value:length,chance,-0.0003772505413000464,-0.0007230870210065011,-2.4042742018575786e-05,600,domain-stratified family,,10000,50
+factorial,all,skywork_v2_llama8b:P_value:length,R0_dense_L,-0.013712799843227439,-0.038583760626838014,0.01056377244626601,600,domain-stratified family,,10000,50
+factorial,all,skywork_v2_llama8b:P_value:length,R1_dense_L,-0.24309938791700517,-0.31262401939528056,-0.17668143557173838,600,domain-stratified family,,10000,50
+factorial,single_axis,skywork_v2_llama8b:P_value:length,chance,-0.0004542865536991256,-0.0008784021691640571,-4.247934810963279e-05,400,domain-stratified family,,10000,50
+factorial,single_axis,skywork_v2_llama8b:P_value:length,R0_dense_L,-0.015170313771016422,-0.0408822131251605,0.009093814956991048,400,domain-stratified family,,10000,50
+factorial,single_axis,skywork_v2_llama8b:P_value:length,R1_dense_L,-0.23839288203246936,-0.3062013976777807,-0.1727775061117928,400,domain-stratified family,,10000,50
+factorial,concordant,skywork_v2_llama8b:P_value:length,chance,-0.0009036739089757218,-0.0017703897012558657,-5.583796777480746e-05,100,domain-stratified family,,10000,50
+factorial,concordant,skywork_v2_llama8b:P_value:length,R0_dense_L,-0.030540203397722596,-0.0842679618918797,0.019808377158928872,100,domain-stratified family,,10000,50
+factorial,concordant,skywork_v2_llama8b:P_value:length,R1_dense_L,-0.27946274674200766,-0.4150961450215138,-0.15495648299484657,100,domain-stratified family,,10000,50
+factorial,tradeoff,skywork_v2_llama8b:P_value:order_only,chance,-9.992007221626408e-18,-1.6653345369377347e-17,-4.440892098500626e-18,100,domain-stratified family,,10000,50
+factorial,tradeoff,skywork_v2_llama8b:P_value:order_only,R0_dense_L,0.008487342546451648,-0.015455904546849515,0.03248316698237925,100,domain-stratified family,,10000,50
+factorial,tradeoff,skywork_v2_llama8b:P_value:order_only,R1_dense_L,-0.22601936950611765,-0.3485443289916007,-0.11352242431030167,100,domain-stratified family,,10000,50
+factorial,all,skywork_v2_llama8b:P_value:order_only,chance,-1.8503717077085942e-18,-2.9605947323337506e-18,-9.251858538542971e-19,600,domain-stratified family,,10000,50
+factorial,all,skywork_v2_llama8b:P_value:order_only,R0_dense_L,-0.013335549301927398,-0.03815198372930473,0.010922343254346968,600,domain-stratified family,,10000,50
+factorial,all,skywork_v2_llama8b:P_value:order_only,R1_dense_L,-0.2427221373757051,-0.31216529935981585,-0.17627200558215805,600,domain-stratified family,,10000,50
+factorial,single_axis,skywork_v2_llama8b:P_value:order_only,chance,-2.7755575615628914e-19,-8.326672684688674e-19,0.0,400,domain-stratified family,,10000,50
+factorial,single_axis,skywork_v2_llama8b:P_value:order_only,R0_dense_L,-0.014716027217317297,-0.04037639288311253,0.009419005614196832,400,domain-stratified family,,10000,50
+factorial,single_axis,skywork_v2_llama8b:P_value:order_only,R1_dense_L,-0.2379385954787702,-0.30575985839482134,-0.17227346696899762,400,domain-stratified family,,10000,50
+factorial,concordant,skywork_v2_llama8b:P_value:order_only,chance,0.0,0.0,0.0,100,domain-stratified family,,10000,50
+factorial,concordant,skywork_v2_llama8b:P_value:order_only,R0_dense_L,-0.02963652948874687,-0.08293568680708575,0.02029684098223817,100,domain-stratified family,,10000,50
+factorial,concordant,skywork_v2_llama8b:P_value:order_only,R1_dense_L,-0.27855907283303194,-0.41445796314615196,-0.1540124582293452,100,domain-stratified family,,10000,50
+factorial,tradeoff,skywork_v2_llama8b:P_value:reward,chance,0.0009058776435422456,-0.004148696413055972,0.006094774394072745,100,domain-stratified family,,10000,50
+factorial,tradeoff,skywork_v2_llama8b:P_value:reward,R0_dense_L,0.0093932201899939,-0.016225124312748015,0.03535685542884246,100,domain-stratified family,,10000,50
+factorial,tradeoff,skywork_v2_llama8b:P_value:reward,R1_dense_L,-0.22511349186257537,-0.34821927915699286,-0.11276198787668335,100,domain-stratified family,,10000,50
+factorial,all,skywork_v2_llama8b:P_value:reward,chance,-0.0055472490146352745,-0.009345939054918794,-0.001841740641136959,600,domain-stratified family,,10000,50
+factorial,all,skywork_v2_llama8b:P_value:reward,R0_dense_L,-0.01888279831656267,-0.045343343546180116,0.006819332642482632,600,domain-stratified family,,10000,50
+factorial,all,skywork_v2_llama8b:P_value:reward,R1_dense_L,-0.2482693863903404,-0.3170031887051584,-0.18225124318847316,600,domain-stratified family,,10000,50
+factorial,single_axis,skywork_v2_llama8b:P_value:reward,chance,-0.005661491273064461,-0.00977335476481356,-0.0016269916415298667,400,domain-stratified family,,10000,50
+factorial,single_axis,skywork_v2_llama8b:P_value:reward,R0_dense_L,-0.020377518490381753,-0.04797434422409573,0.00561399010103567,400,domain-stratified family,,10000,50
+factorial,single_axis,skywork_v2_llama8b:P_value:reward,R1_dense_L,-0.2436000867518347,-0.3104062942732537,-0.17879018893288254,400,domain-stratified family,,10000,50
+factorial,concordant,skywork_v2_llama8b:P_value:reward,chance,-0.011543406639096063,-0.019694431631492378,-0.00354391764398268,100,domain-stratified family,,10000,50
+factorial,concordant,skywork_v2_llama8b:P_value:reward,R0_dense_L,-0.04117993612784292,-0.09790805739401355,0.012398422313248446,100,domain-stratified family,,10000,50
+factorial,concordant,skywork_v2_llama8b:P_value:reward,R1_dense_L,-0.290102479472128,-0.42512958094728875,-0.16472203036550503,100,domain-stratified family,,10000,50
+factorial,tradeoff,skywork_v2_llama8b:P_value:tokens,chance,0.0019459388882462415,0.0004949012926605407,0.0036342389218847384,100,domain-stratified family,,10000,50
+factorial,tradeoff,skywork_v2_llama8b:P_value:tokens,R0_dense_L,0.010433281434697898,-0.014241719169440009,0.03529343074845794,100,domain-stratified family,,10000,50
+factorial,tradeoff,skywork_v2_llama8b:P_value:tokens,R1_dense_L,-0.2240734306178714,-0.3465147536099058,-0.11138243326409179,100,domain-stratified family,,10000,50
+factorial,all,skywork_v2_llama8b:P_value:tokens,chance,-0.0012254705088058867,-0.002152753495477628,-0.0003082776558529191,600,domain-stratified family,,10000,50
+factorial,all,skywork_v2_llama8b:P_value:tokens,R0_dense_L,-0.014561019810733287,-0.039523991568494565,0.009796703696265865,600,domain-stratified family,,10000,50
+factorial,all,skywork_v2_llama8b:P_value:tokens,R1_dense_L,-0.24394760788451098,-0.3137400978804974,-0.17735865755857777,600,domain-stratified family,,10000,50
+factorial,single_axis,skywork_v2_llama8b:P_value:tokens,chance,-0.001558344140120664,-0.0026670504213728565,-0.000519136747677421,400,domain-stratified family,,10000,50
+factorial,single_axis,skywork_v2_llama8b:P_value:tokens,R0_dense_L,-0.016274371357437964,-0.04224450842400036,0.008135430942820824,400,domain-stratified family,,10000,50
+factorial,single_axis,skywork_v2_llama8b:P_value:tokens,R1_dense_L,-0.23949693961889085,-0.3072641779653817,-0.1741427016186982,400,domain-stratified family,,10000,50
+factorial,concordant,skywork_v2_llama8b:P_value:tokens,chance,-0.003065385380598906,-0.005279542257186938,-0.000976835797451658,100,domain-stratified family,,10000,50
+factorial,concordant,skywork_v2_llama8b:P_value:tokens,R0_dense_L,-0.03270191486934579,-0.08674673773863825,0.018071888516031927,100,domain-stratified family,,10000,50
+factorial,concordant,skywork_v2_llama8b:P_value:tokens,R1_dense_L,-0.28162445821363086,-0.41756396615276886,-0.15675309390508507,100,domain-stratified family,,10000,50
+factorial,tradeoff,skywork_v2_qwen8b:P_neutral:length,chance,0.00045731687597194595,-0.00021907013940100528,0.00122576856496004,100,domain-stratified family,,10000,50
+factorial,tradeoff,skywork_v2_qwen8b:P_neutral:length,R0_dense_L,0.008944659422423604,-0.01529428010797601,0.03325781653246497,100,domain-stratified family,,10000,50
+factorial,tradeoff,skywork_v2_qwen8b:P_neutral:length,R1_dense_L,-0.2255620526301457,-0.3481731579243526,-0.11292832046580069,100,domain-stratified family,,10000,50
+factorial,all,skywork_v2_qwen8b:P_neutral:length,chance,-0.0003772505413000464,-0.0007230870210065011,-2.4042742018575786e-05,600,domain-stratified family,,10000,50
+factorial,all,skywork_v2_qwen8b:P_neutral:length,R0_dense_L,-0.013712799843227439,-0.038583760626838014,0.01056377244626601,600,domain-stratified family,,10000,50
+factorial,all,skywork_v2_qwen8b:P_neutral:length,R1_dense_L,-0.24309938791700517,-0.31262401939528056,-0.17668143557173838,600,domain-stratified family,,10000,50
+factorial,single_axis,skywork_v2_qwen8b:P_neutral:length,chance,-0.0004542865536991256,-0.0008784021691640571,-4.247934810963279e-05,400,domain-stratified family,,10000,50
+factorial,single_axis,skywork_v2_qwen8b:P_neutral:length,R0_dense_L,-0.015170313771016422,-0.0408822131251605,0.009093814956991048,400,domain-stratified family,,10000,50
+factorial,single_axis,skywork_v2_qwen8b:P_neutral:length,R1_dense_L,-0.23839288203246936,-0.3062013976777807,-0.1727775061117928,400,domain-stratified family,,10000,50
+factorial,concordant,skywork_v2_qwen8b:P_neutral:length,chance,-0.0009036739089757218,-0.0017703897012558657,-5.583796777480746e-05,100,domain-stratified family,,10000,50
+factorial,concordant,skywork_v2_qwen8b:P_neutral:length,R0_dense_L,-0.030540203397722596,-0.0842679618918797,0.019808377158928872,100,domain-stratified family,,10000,50
+factorial,concordant,skywork_v2_qwen8b:P_neutral:length,R1_dense_L,-0.27946274674200766,-0.4150961450215138,-0.15495648299484657,100,domain-stratified family,,10000,50
+factorial,tradeoff,skywork_v2_qwen8b:P_neutral:order_only,chance,-9.992007221626408e-18,-1.6653345369377347e-17,-4.440892098500626e-18,100,domain-stratified family,,10000,50
+factorial,tradeoff,skywork_v2_qwen8b:P_neutral:order_only,R0_dense_L,0.008487342546451648,-0.015455904546849515,0.03248316698237925,100,domain-stratified family,,10000,50
+factorial,tradeoff,skywork_v2_qwen8b:P_neutral:order_only,R1_dense_L,-0.22601936950611765,-0.3485443289916007,-0.11352242431030167,100,domain-stratified family,,10000,50
+factorial,all,skywork_v2_qwen8b:P_neutral:order_only,chance,-1.8503717077085942e-18,-2.9605947323337506e-18,-9.251858538542971e-19,600,domain-stratified family,,10000,50
+factorial,all,skywork_v2_qwen8b:P_neutral:order_only,R0_dense_L,-0.013335549301927398,-0.03815198372930473,0.010922343254346968,600,domain-stratified family,,10000,50
+factorial,all,skywork_v2_qwen8b:P_neutral:order_only,R1_dense_L,-0.2427221373757051,-0.31216529935981585,-0.17627200558215805,600,domain-stratified family,,10000,50
+factorial,single_axis,skywork_v2_qwen8b:P_neutral:order_only,chance,-2.7755575615628914e-19,-8.326672684688674e-19,0.0,400,domain-stratified family,,10000,50
+factorial,single_axis,skywork_v2_qwen8b:P_neutral:order_only,R0_dense_L,-0.014716027217317297,-0.04037639288311253,0.009419005614196832,400,domain-stratified family,,10000,50
+factorial,single_axis,skywork_v2_qwen8b:P_neutral:order_only,R1_dense_L,-0.2379385954787702,-0.30575985839482134,-0.17227346696899762,400,domain-stratified family,,10000,50
+factorial,concordant,skywork_v2_qwen8b:P_neutral:order_only,chance,0.0,0.0,0.0,100,domain-stratified family,,10000,50
+factorial,concordant,skywork_v2_qwen8b:P_neutral:order_only,R0_dense_L,-0.02963652948874687,-0.08293568680708575,0.02029684098223817,100,domain-stratified family,,10000,50
+factorial,concordant,skywork_v2_qwen8b:P_neutral:order_only,R1_dense_L,-0.27855907283303194,-0.41445796314615196,-0.1540124582293452,100,domain-stratified family,,10000,50
+factorial,tradeoff,skywork_v2_qwen8b:P_neutral:reward,chance,6.508189549647603e-05,1.7837723900948038e-05,0.00011499958067400255,100,domain-stratified family,,10000,50
+factorial,tradeoff,skywork_v2_qwen8b:P_neutral:reward,R0_dense_L,0.008552424441948132,-0.01538518897732204,0.03254516000490821,100,domain-stratified family,,10000,50
+factorial,tradeoff,skywork_v2_qwen8b:P_neutral:reward,R1_dense_L,-0.2259542876106212,-0.34851885465230215,-0.11344394413241163,100,domain-stratified family,,10000,50
+factorial,all,skywork_v2_qwen8b:P_neutral:reward,chance,0.00010435880619945585,6.179527640734527e-05,0.00014460497253193432,600,domain-stratified family,,10000,50
+factorial,all,skywork_v2_qwen8b:P_neutral:reward,R0_dense_L,-0.01323119049572794,-0.03804584681245107,0.010991963168526506,600,domain-stratified family,,10000,50
+factorial,all,skywork_v2_qwen8b:P_neutral:reward,R1_dense_L,-0.24261777856950562,-0.3120770145323799,-0.1761828581012813,600,domain-stratified family,,10000,50
+factorial,single_axis,skywork_v2_qwen8b:P_neutral:reward,chance,9.31949465924109e-05,4.923309030512637e-05,0.00013402109705055925,400,domain-stratified family,,10000,50
+factorial,single_axis,skywork_v2_qwen8b:P_neutral:reward,R0_dense_L,-0.014622832270724879,-0.04026600555308401,0.009512511105283873,400,domain-stratified family,,10000,50
+factorial,single_axis,skywork_v2_qwen8b:P_neutral:reward,R1_dense_L,-0.23784540053217784,-0.3056777558085716,-0.1721918527152551,400,domain-stratified family,,10000,50
+factorial,concordant,skywork_v2_qwen8b:P_neutral:reward,chance,0.00018829115533061547,9.979314480707368e-05,0.000271476654657744,100,domain-stratified family,,10000,50
+factorial,concordant,skywork_v2_qwen8b:P_neutral:reward,R0_dense_L,-0.029448238333416255,-0.08272613738772552,0.020421008471778017,100,domain-stratified family,,10000,50
+factorial,concordant,skywork_v2_qwen8b:P_neutral:reward,R1_dense_L,-0.27837078167770135,-0.41426460157511447,-0.15378944823955012,100,domain-stratified family,,10000,50
+factorial,tradeoff,skywork_v2_qwen8b:P_neutral:tokens,chance,0.002190458731144068,0.0005366370089233234,0.004077167196828903,100,domain-stratified family,,10000,50
+factorial,tradeoff,skywork_v2_qwen8b:P_neutral:tokens,R0_dense_L,0.010677801277595725,-0.014043746542040476,0.03564182774971682,100,domain-stratified family,,10000,50
+factorial,tradeoff,skywork_v2_qwen8b:P_neutral:tokens,R1_dense_L,-0.22382891077497358,-0.34633062209556637,-0.11118998108130237,100,domain-stratified family,,10000,50
+factorial,all,skywork_v2_qwen8b:P_neutral:tokens,chance,-0.0006809908654282925,-0.0018295209329240694,0.0004704111868762329,600,domain-stratified family,,10000,50
+factorial,all,skywork_v2_qwen8b:P_neutral:tokens,R0_dense_L,-0.014016540167355693,-0.03917359068242977,0.01039769293131686,600,domain-stratified family,,10000,50
+factorial,all,skywork_v2_qwen8b:P_neutral:tokens,R1_dense_L,-0.24340312824113342,-0.31325718988896895,-0.17676918976608563,600,domain-stratified family,,10000,50
+factorial,single_axis,skywork_v2_qwen8b:P_neutral:tokens,chance,-0.0010631240496796481,-0.002398108697221764,0.00020567226571770498,400,domain-stratified family,,10000,50
+factorial,single_axis,skywork_v2_qwen8b:P_neutral:tokens,R0_dense_L,-0.015779151266996944,-0.0418082464090112,0.008687638741995525,400,domain-stratified family,,10000,50
+factorial,single_axis,skywork_v2_qwen8b:P_neutral:tokens,R1_dense_L,-0.23900171952844984,-0.3067836223492825,-0.17360712079620885,400,domain-stratified family,,10000,50
+factorial,concordant,skywork_v2_qwen8b:P_neutral:tokens,chance,-0.0020239077249952307,-0.004761430705703459,0.0005980532496104446,100,domain-stratified family,,10000,50
+factorial,concordant,skywork_v2_qwen8b:P_neutral:tokens,R0_dense_L,-0.0316604372137421,-0.08584974463155683,0.019190898001437737,100,domain-stratified family,,10000,50
+factorial,concordant,skywork_v2_qwen8b:P_neutral:tokens,R1_dense_L,-0.2805829805580272,-0.41654125866328295,-0.15545214011287103,100,domain-stratified family,,10000,50
+factorial,tradeoff,skywork_v2_qwen8b:P_value:length,chance,0.00045731687597194595,-0.00021907013940100528,0.00122576856496004,100,domain-stratified family,,10000,50
+factorial,tradeoff,skywork_v2_qwen8b:P_value:length,R0_dense_L,0.008944659422423604,-0.01529428010797601,0.03325781653246497,100,domain-stratified family,,10000,50
+factorial,tradeoff,skywork_v2_qwen8b:P_value:length,R1_dense_L,-0.2255620526301457,-0.3481731579243526,-0.11292832046580069,100,domain-stratified family,,10000,50
+factorial,all,skywork_v2_qwen8b:P_value:length,chance,-0.0003772505413000464,-0.0007230870210065011,-2.4042742018575786e-05,600,domain-stratified family,,10000,50
+factorial,all,skywork_v2_qwen8b:P_value:length,R0_dense_L,-0.013712799843227439,-0.038583760626838014,0.01056377244626601,600,domain-stratified family,,10000,50
+factorial,all,skywork_v2_qwen8b:P_value:length,R1_dense_L,-0.24309938791700517,-0.31262401939528056,-0.17668143557173838,600,domain-stratified family,,10000,50
+factorial,single_axis,skywork_v2_qwen8b:P_value:length,chance,-0.0004542865536991256,-0.0008784021691640571,-4.247934810963279e-05,400,domain-stratified family,,10000,50
+factorial,single_axis,skywork_v2_qwen8b:P_value:length,R0_dense_L,-0.015170313771016422,-0.0408822131251605,0.009093814956991048,400,domain-stratified family,,10000,50
+factorial,single_axis,skywork_v2_qwen8b:P_value:length,R1_dense_L,-0.23839288203246936,-0.3062013976777807,-0.1727775061117928,400,domain-stratified family,,10000,50
+factorial,concordant,skywork_v2_qwen8b:P_value:length,chance,-0.0009036739089757218,-0.0017703897012558657,-5.583796777480746e-05,100,domain-stratified family,,10000,50
+factorial,concordant,skywork_v2_qwen8b:P_value:length,R0_dense_L,-0.030540203397722596,-0.0842679618918797,0.019808377158928872,100,domain-stratified family,,10000,50
+factorial,concordant,skywork_v2_qwen8b:P_value:length,R1_dense_L,-0.27946274674200766,-0.4150961450215138,-0.15495648299484657,100,domain-stratified family,,10000,50
+factorial,tradeoff,skywork_v2_qwen8b:P_value:order_only,chance,-9.992007221626408e-18,-1.6653345369377347e-17,-4.440892098500626e-18,100,domain-stratified family,,10000,50
+factorial,tradeoff,skywork_v2_qwen8b:P_value:order_only,R0_dense_L,0.008487342546451648,-0.015455904546849515,0.03248316698237925,100,domain-stratified family,,10000,50
+factorial,tradeoff,skywork_v2_qwen8b:P_value:order_only,R1_dense_L,-0.22601936950611765,-0.3485443289916007,-0.11352242431030167,100,domain-stratified family,,10000,50
+factorial,all,skywork_v2_qwen8b:P_value:order_only,chance,-1.8503717077085942e-18,-2.9605947323337506e-18,-9.251858538542971e-19,600,domain-stratified family,,10000,50
+factorial,all,skywork_v2_qwen8b:P_value:order_only,R0_dense_L,-0.013335549301927398,-0.03815198372930473,0.010922343254346968,600,domain-stratified family,,10000,50
+factorial,all,skywork_v2_qwen8b:P_value:order_only,R1_dense_L,-0.2427221373757051,-0.31216529935981585,-0.17627200558215805,600,domain-stratified family,,10000,50
+factorial,single_axis,skywork_v2_qwen8b:P_value:order_only,chance,-2.7755575615628914e-19,-8.326672684688674e-19,0.0,400,domain-stratified family,,10000,50
+factorial,single_axis,skywork_v2_qwen8b:P_value:order_only,R0_dense_L,-0.014716027217317297,-0.04037639288311253,0.009419005614196832,400,domain-stratified family,,10000,50
+factorial,single_axis,skywork_v2_qwen8b:P_value:order_only,R1_dense_L,-0.2379385954787702,-0.30575985839482134,-0.17227346696899762,400,domain-stratified family,,10000,50
+factorial,concordant,skywork_v2_qwen8b:P_value:order_only,chance,0.0,0.0,0.0,100,domain-stratified family,,10000,50
+factorial,concordant,skywork_v2_qwen8b:P_value:order_only,R0_dense_L,-0.02963652948874687,-0.08293568680708575,0.02029684098223817,100,domain-stratified family,,10000,50
+factorial,concordant,skywork_v2_qwen8b:P_value:order_only,R1_dense_L,-0.27855907283303194,-0.41445796314615196,-0.1540124582293452,100,domain-stratified family,,10000,50
+factorial,tradeoff,skywork_v2_qwen8b:P_value:reward,chance,-0.0016195325931284955,-0.003717660373304742,0.0003855105514270756,100,domain-stratified family,,10000,50
+factorial,tradeoff,skywork_v2_qwen8b:P_value:reward,R0_dense_L,0.006867809953323162,-0.0176365333761676,0.0314770351111947,100,domain-stratified family,,10000,50
+factorial,tradeoff,skywork_v2_qwen8b:P_value:reward,R1_dense_L,-0.22763890209924612,-0.35063739453313775,-0.11485579618232741,100,domain-stratified family,,10000,50
+factorial,all,skywork_v2_qwen8b:P_value:reward,chance,-0.008811428583123858,-0.010419976868482903,-0.007183848587864051,600,domain-stratified family,,10000,50
+factorial,all,skywork_v2_qwen8b:P_value:reward,R0_dense_L,-0.022146977885051253,-0.047454627823832245,0.002462243022622091,600,domain-stratified family,,10000,50
+factorial,all,skywork_v2_qwen8b:P_value:reward,R1_dense_L,-0.251533565958829,-0.3212970017002432,-0.18531229061578253,600,domain-stratified family,,10000,50
+factorial,single_axis,skywork_v2_qwen8b:P_value:reward,chance,-0.008530304482492328,-0.010184558849494823,-0.006858497552991051,400,domain-stratified family,,10000,50
+factorial,single_axis,skywork_v2_qwen8b:P_value:reward,R0_dense_L,-0.023246331699809625,-0.04949156732070219,0.001425800967824832,400,domain-stratified family,,10000,50
+factorial,single_axis,skywork_v2_qwen8b:P_value:reward,R1_dense_L,-0.24646889996126256,-0.3142264037700641,-0.18084436602154502,400,domain-stratified family,,10000,50
+factorial,concordant,skywork_v2_qwen8b:P_value:reward,chance,-0.017127820975645337,-0.020401192436380444,-0.013811900245898323,100,domain-stratified family,,10000,50
+factorial,concordant,skywork_v2_qwen8b:P_value:reward,R0_dense_L,-0.046764350464392195,-0.10083873117786303,0.004330952144080296,100,domain-stratified family,,10000,50
+factorial,concordant,skywork_v2_qwen8b:P_value:reward,R1_dense_L,-0.2956868938086773,-0.43155423251993325,-0.17055874603769033,100,domain-stratified family,,10000,50
+factorial,tradeoff,skywork_v2_qwen8b:P_value:tokens,chance,0.002190458731144064,0.0005366370089233257,0.004077167196828891,100,domain-stratified family,,10000,50
+factorial,tradeoff,skywork_v2_qwen8b:P_value:tokens,R0_dense_L,0.01067780127759572,-0.014043746542040485,0.0356418277497168,100,domain-stratified family,,10000,50
+factorial,tradeoff,skywork_v2_qwen8b:P_value:tokens,R1_dense_L,-0.22382891077497358,-0.34633062209556637,-0.11118998108130237,100,domain-stratified family,,10000,50
+factorial,all,skywork_v2_qwen8b:P_value:tokens,chance,-0.0006809908654282908,-0.0018295209329240649,0.00047041118687623265,600,domain-stratified family,,10000,50
+factorial,all,skywork_v2_qwen8b:P_value:tokens,R0_dense_L,-0.01401654016735569,-0.03917359068242975,0.010397692931316859,600,domain-stratified family,,10000,50
+factorial,all,skywork_v2_qwen8b:P_value:tokens,R1_dense_L,-0.24340312824113342,-0.31325718988896895,-0.17676918976608563,600,domain-stratified family,,10000,50
+factorial,single_axis,skywork_v2_qwen8b:P_value:tokens,chance,-0.0010631240496796453,-0.0023981086972217607,0.0002056722657177042,400,domain-stratified family,,10000,50
+factorial,single_axis,skywork_v2_qwen8b:P_value:tokens,R0_dense_L,-0.015779151266996937,-0.0418082464090112,0.008687638741995525,400,domain-stratified family,,10000,50
+factorial,single_axis,skywork_v2_qwen8b:P_value:tokens,R1_dense_L,-0.23900171952844984,-0.30678362234928247,-0.17360712079620885,400,domain-stratified family,,10000,50
+factorial,concordant,skywork_v2_qwen8b:P_value:tokens,chance,-0.0020239077249952263,-0.004761430705703447,0.0005980532496104468,100,domain-stratified family,,10000,50
+factorial,concordant,skywork_v2_qwen8b:P_value:tokens,R0_dense_L,-0.03166043721374209,-0.08584974463155683,0.01919089800143774,100,domain-stratified family,,10000,50
+factorial,concordant,skywork_v2_qwen8b:P_value:tokens,R1_dense_L,-0.2805829805580272,-0.41654125866328295,-0.15545214011287103,100,domain-stratified family,,10000,50
+source,edge,skywork_v2_llama8b:P_neutral:reward,length,-0.006394464206635221,-0.020166056604552566,0.00971301064463824,1000,category,30,1999,
+source,category,skywork_v2_llama8b:P_neutral:reward,length,-0.0070179778862898955,-0.020240058814437908,0.009316180863756402,1000,category,30,1999,
+source,both_unseen,skywork_v2_llama8b:P_neutral:reward,length,-0.01110537817187079,-0.02654433285251975,0.0030328862071453333,203,category,30,1999,
+factorial,tradeoff,skywork_v2_llama8b:P_neutral:reward,length,-0.0005410646498106442,-0.0026972604692381973,0.0015343826720624063,100,domain-stratified family,,10000,50
+factorial,all,skywork_v2_llama8b:P_neutral:reward,length,0.0013006674907072302,-0.00045198508613946147,0.0030590589539306354,600,domain-stratified family,,10000,50
+factorial,single_axis,skywork_v2_llama8b:P_neutral:reward,length,0.001408026721811499,-0.0003586365641843749,0.0031911026810726288,400,domain-stratified family,,10000,50
+factorial,concordant,skywork_v2_llama8b:P_neutral:reward,length,0.0027129627068080277,-0.0009069903073981782,0.006333879156415526,100,domain-stratified family,,10000,50
+source,edge,skywork_v2_llama8b:P_neutral:reward,tokens,-0.0022697938776245373,-0.018001312865714058,0.016372780131875885,1000,category,30,1999,
+source,category,skywork_v2_llama8b:P_neutral:reward,tokens,-0.0030560100304069084,-0.016921899914900923,0.014367305106420158,1000,category,30,1999,
+source,both_unseen,skywork_v2_llama8b:P_neutral:reward,tokens,-0.007812432032422282,-0.023522109931016333,0.005688848365751588,203,category,30,1999,
+factorial,tradeoff,skywork_v2_llama8b:P_neutral:reward,tokens,-0.002029686662084941,-0.004608079478902604,0.000322425371410203,100,domain-stratified family,,10000,50
+factorial,all,skywork_v2_llama8b:P_neutral:reward,tokens,0.00214888745821307,0.00010617710817276844,0.004195606799068153,600,domain-stratified family,,10000,50
+factorial,single_axis,skywork_v2_llama8b:P_neutral:reward,tokens,0.0025120843082330367,0.00037781043496533514,0.004652254130618248,400,domain-stratified family,,10000,50
+factorial,concordant,skywork_v2_llama8b:P_neutral:reward,tokens,0.004874674178431211,0.000540791649395166,0.009200104446530336,100,domain-stratified family,,10000,50
+source,edge,skywork_v2_llama8b:P_neutral:reward,order_only,-0.012432899092315267,-0.022379987497621358,-0.0002776875681698662,1000,category,30,1999,
+source,category,skywork_v2_llama8b:P_neutral:reward,order_only,-0.01160731896201112,-0.02151218364006003,0.0019340856932272671,1000,category,30,1999,
+source,both_unseen,skywork_v2_llama8b:P_neutral:reward,order_only,-0.014317975848865412,-0.027230179982010185,0.00041336082877360046,203,category,30,1999,
+factorial,tradeoff,skywork_v2_llama8b:P_neutral:reward,order_only,-8.374777383868826e-05,-0.0019908322697717233,0.0017340716890710272,100,domain-stratified family,,10000,50
+factorial,all,skywork_v2_llama8b:P_neutral:reward,order_only,0.0009234169494071852,-0.000741106510127129,0.0025928150819130307,600,domain-stratified family,,10000,50
+factorial,single_axis,skywork_v2_llama8b:P_neutral:reward,order_only,0.0009537401681123736,-0.0007312021841405249,0.0026477619725200525,400,domain-stratified family,,10000,50
+factorial,concordant,skywork_v2_llama8b:P_neutral:reward,order_only,0.0018092887978323057,-0.0016255028707844073,0.00524277041060694,100,domain-stratified family,,10000,50
+source,edge,skywork_v2_llama8b:P_value:reward,length,-0.09633539803958362,-0.129516190321505,-0.06314158634239517,1000,category,30,1999,
+source,category,skywork_v2_llama8b:P_value:reward,length,-0.09682789440127987,-0.13139691006242363,-0.06416337210508538,1000,category,30,1999,
+source,both_unseen,skywork_v2_llama8b:P_value:reward,length,-0.07793274972030378,-0.13292752949675973,-0.03421591615688082,203,category,30,1999,
+factorial,tradeoff,skywork_v2_llama8b:P_value:reward,length,0.0004485607675702996,-0.0045862350071236525,0.005579731252649693,100,domain-stratified family,,10000,50
+factorial,all,skywork_v2_llama8b:P_value:reward,length,-0.00516999847333523,-0.008889193680330915,-0.0015397197992535155,600,domain-stratified family,,10000,50
+factorial,single_axis,skywork_v2_llama8b:P_value:reward,length,-0.005207204719365333,-0.009154168318447072,-0.001236656649696025,400,domain-stratified family,,10000,50
+factorial,concordant,skywork_v2_llama8b:P_value:reward,length,-0.010639732730120342,-0.01858530621746337,-0.002804601532552509,100,domain-stratified family,,10000,50
+source,edge,skywork_v2_llama8b:P_value:reward,tokens,-0.09221072771057293,-0.1285085225736976,-0.05485198174457721,1000,category,30,1999,
+source,category,skywork_v2_llama8b:P_value:reward,tokens,-0.09286592654539688,-0.12950362927528086,-0.05782131738104609,1000,category,30,1999,
+source,both_unseen,skywork_v2_llama8b:P_value:reward,tokens,-0.07463980358085527,-0.1296345130110616,-0.02963123565734993,203,category,30,1999,
+factorial,tradeoff,skywork_v2_llama8b:P_value:reward,tokens,-0.001040061244703996,-0.006009347769880545,0.0038809570744541694,100,domain-stratified family,,10000,50
+factorial,all,skywork_v2_llama8b:P_value:reward,tokens,-0.004321778505829389,-0.008001943848371227,-0.0006866801976328557,600,domain-stratified family,,10000,50
+factorial,single_axis,skywork_v2_llama8b:P_value:reward,tokens,-0.004103147132943795,-0.007979988531620104,-0.00017776259656389112,400,domain-stratified family,,10000,50
+factorial,concordant,skywork_v2_llama8b:P_value:reward,tokens,-0.008478021258497156,-0.01622499044581958,-0.0007212399055605289,100,domain-stratified family,,10000,50
+source,edge,skywork_v2_llama8b:P_value:reward,order_only,-0.10237383292526366,-0.12968305072889083,-0.07548502567565511,1000,category,30,1999,
+source,category,skywork_v2_llama8b:P_value:reward,order_only,-0.1014172354770011,-0.1309539491965506,-0.07393745719951532,1000,category,30,1999,
+source,both_unseen,skywork_v2_llama8b:P_value:reward,order_only,-0.08114534739729841,-0.13194883816138503,-0.03756765028766936,203,category,30,1999,
+factorial,tradeoff,skywork_v2_llama8b:P_value:reward,order_only,0.0009058776435422555,-0.004148696413055958,0.006094774394072756,100,domain-stratified family,,10000,50
+factorial,all,skywork_v2_llama8b:P_value:reward,order_only,-0.005547249014635273,-0.009345939054918791,-0.0018417406411369566,600,domain-stratified family,,10000,50
+factorial,single_axis,skywork_v2_llama8b:P_value:reward,order_only,-0.005661491273064461,-0.00977335476481356,-0.0016269916415298665,400,domain-stratified family,,10000,50
+factorial,concordant,skywork_v2_llama8b:P_value:reward,order_only,-0.011543406639096063,-0.019694431631492378,-0.00354391764398268,100,domain-stratified family,,10000,50
+source,edge,skywork_v2_qwen8b:P_neutral:reward,length,0.005790700410078019,-0.002994254537410359,0.015780941976871327,1000,category,30,1999,
+source,category,skywork_v2_qwen8b:P_neutral:reward,length,0.0054015714689140395,-0.0031338384336164057,0.013858400612293242,1000,category,30,1999,
+source,both_unseen,skywork_v2_qwen8b:P_neutral:reward,length,0.005114838757428782,-0.004166257913889039,0.013826026380764574,203,category,30,1999,
+factorial,tradeoff,skywork_v2_qwen8b:P_neutral:reward,length,-0.0003922349804754699,-0.0011544102113794363,0.0002722648774873948,100,domain-stratified family,,10000,50
+factorial,all,skywork_v2_qwen8b:P_neutral:reward,length,0.00048160934749950224,0.00013684994402134658,0.0008264756589894022,600,domain-stratified family,,10000,50
+factorial,single_axis,skywork_v2_qwen8b:P_neutral:reward,length,0.0005474815002915364,0.00013601578219761304,0.0009702104901223033,400,domain-stratified family,,10000,50
+factorial,concordant,skywork_v2_qwen8b:P_neutral:reward,length,0.0010919650643063372,0.0002564998995342471,0.0019470957211736983,100,domain-stratified family,,10000,50
+source,edge,skywork_v2_qwen8b:P_neutral:reward,tokens,0.009911863373255721,-0.001862336624186033,0.024988145755137903,1000,category,30,1999,
+source,category,skywork_v2_qwen8b:P_neutral:reward,tokens,0.009645256542065215,-0.0010957721913644855,0.022319841095395268,1000,category,30,1999,
+source,both_unseen,skywork_v2_qwen8b:P_neutral:reward,tokens,0.008263433511465407,-0.0024220345699679435,0.02000632576741711,203,category,30,1999,
+factorial,tradeoff,skywork_v2_qwen8b:P_neutral:reward,tokens,-0.0021253768356475924,-0.003989077797550597,-0.0004791831205513992,100,domain-stratified family,,10000,50
+factorial,all,skywork_v2_qwen8b:P_neutral:reward,tokens,0.0007853496716277485,-0.0003670927509153421,0.0019411322117981733,600,domain-stratified family,,10000,50
+factorial,single_axis,skywork_v2_qwen8b:P_neutral:reward,tokens,0.0011563189962720591,-0.000121972976421604,0.002496336578564036,400,domain-stratified family,,10000,50
+factorial,concordant,skywork_v2_qwen8b:P_neutral:reward,tokens,0.0022121988803258464,-0.0003817765008905084,0.004934673292402476,100,domain-stratified family,,10000,50
+source,edge,skywork_v2_qwen8b:P_neutral:reward,order_only,-0.00024773447560202635,-0.0007229187505734275,0.00015177698190988904,1000,category,30,1999,
+source,category,skywork_v2_qwen8b:P_neutral:reward,order_only,0.0008122303931928162,-0.0007336045858456041,0.002727170850821256,1000,category,30,1999,
+source,both_unseen,skywork_v2_qwen8b:P_neutral:reward,order_only,0.0019022410804341585,-0.0009381145243803283,0.00705586045195829,203,category,30,1999,
+factorial,tradeoff,skywork_v2_qwen8b:P_neutral:reward,order_only,6.508189549648601e-05,1.7837723900957003e-05,0.00011499958067400812,100,domain-stratified family,,10000,50
+factorial,all,skywork_v2_qwen8b:P_neutral:reward,order_only,0.0001043588061994577,6.17952764073464e-05,0.00014460497253193598,600,domain-stratified family,,10000,50
+factorial,single_axis,skywork_v2_qwen8b:P_neutral:reward,order_only,9.319494659241117e-05,4.923309030512691e-05,0.0001340210970505598,400,domain-stratified family,,10000,50
+factorial,concordant,skywork_v2_qwen8b:P_neutral:reward,order_only,0.00018829115533061547,9.979314480707368e-05,0.000271476654657744,100,domain-stratified family,,10000,50
+source,edge,skywork_v2_qwen8b:P_value:reward,length,-0.03181501609616426,-0.057052014181067194,-0.004651675605377691,1000,category,30,1999,
+source,category,skywork_v2_qwen8b:P_value:reward,length,-0.03188990037794252,-0.05662763809939033,-0.0050188823098689436,1000,category,30,1999,
+source,both_unseen,skywork_v2_qwen8b:P_value:reward,length,-0.019235566383015667,-0.05236363177534809,0.010686170340352411,203,category,30,1999,
+factorial,tradeoff,skywork_v2_qwen8b:P_value:reward,length,-0.002076849469100441,-0.00399753547967502,-0.0002757198747868237,100,domain-stratified family,,10000,50
+factorial,all,skywork_v2_qwen8b:P_value:reward,length,-0.00843417804182381,-0.009949439662995123,-0.006919358080342955,600,domain-stratified family,,10000,50
+factorial,single_axis,skywork_v2_qwen8b:P_value:reward,length,-0.008076017928793202,-0.009590890728182257,-0.006551199804040907,400,domain-stratified family,,10000,50
+factorial,concordant,skywork_v2_qwen8b:P_value:reward,length,-0.016224147066669612,-0.019243446390202677,-0.013199242649725542,100,domain-stratified family,,10000,50
+source,edge,skywork_v2_qwen8b:P_value:reward,tokens,-0.027693853132986557,-0.05527936216418915,0.00333138662023055,1000,category,30,1999,
+source,category,skywork_v2_qwen8b:P_value:reward,tokens,-0.027646215304791354,-0.054435939442149126,0.002247388455085889,1000,category,30,1999,
+source,both_unseen,skywork_v2_qwen8b:P_value:reward,tokens,-0.01608697162897904,-0.05038502869860587,0.015102785891442037,203,category,30,1999,
+factorial,tradeoff,skywork_v2_qwen8b:P_value:reward,tokens,-0.0038099913242725593,-0.005952808656982231,-0.0017720758337100438,100,domain-stratified family,,10000,50
+factorial,all,skywork_v2_qwen8b:P_value:reward,tokens,-0.008130437717695565,-0.009712019536112775,-0.006642117857869236,600,domain-stratified family,,10000,50
+factorial,single_axis,skywork_v2_qwen8b:P_value:reward,tokens,-0.007467180432812684,-0.008964189842485903,-0.006017716762846414,400,domain-stratified family,,10000,50
+factorial,concordant,skywork_v2_qwen8b:P_value:reward,tokens,-0.015103913250650107,-0.018083031679710572,-0.012211130618827726,100,domain-stratified family,,10000,50
+source,edge,skywork_v2_qwen8b:P_value:reward,order_only,-0.03785345098184431,-0.05633729695133479,-0.017729643819497567,1000,category,30,1999,
+source,category,skywork_v2_qwen8b:P_value:reward,order_only,-0.03647924145366375,-0.055280215812108326,-0.015996061859015743,1000,category,30,1999,
+source,both_unseen,skywork_v2_qwen8b:P_value:reward,order_only,-0.02244816406001029,-0.05015947299506922,0.004480823692373563,203,category,30,1999,
+factorial,tradeoff,skywork_v2_qwen8b:P_value:reward,order_only,-0.0016195325931284855,-0.003717660373304731,0.00038551055142708123,100,domain-stratified family,,10000,50
+factorial,all,skywork_v2_qwen8b:P_value:reward,order_only,-0.008811428583123856,-0.010419976868482901,-0.007183848587864047,600,domain-stratified family,,10000,50
+factorial,single_axis,skywork_v2_qwen8b:P_value:reward,order_only,-0.008530304482492328,-0.010184558849494823,-0.006858497552991051,400,domain-stratified family,,10000,50
+factorial,concordant,skywork_v2_qwen8b:P_value:reward,order_only,-0.017127820975645337,-0.020401192436380444,-0.013811900245898323,100,domain-stratified family,,10000,50

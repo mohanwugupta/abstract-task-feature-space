@@ -1,0 +1,8 @@
+{
+  "durationMs": 72,
+  "exitCode": 0,
+  "stderr": "",
+  "stdout": "{\"pilots\": {}, \"storage_verified\": [], \"download_logs\": []}\n",
+  "timedOut": false,
+  "truncated": false
+}
