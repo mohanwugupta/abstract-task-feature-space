@@ -1,0 +1,15 @@
+{
+  "checked_client_date": "2026-12-02",
+  "source": "https://www.runpod.io/pricing",
+  "public_displayed_usd_hour": {
+    "RTX A5000 24GB": 0.27,
+    "RTX3090 24GB": 0.5,
+    "RTX4090 24GB": 0.89,
+    "A40 48GB": 0.59
+  },
+  "status": "PUBLIC_PLANNING_NOT_ACCOUNT_QUOTE_OR_AVAILABILITY",
+  "actual_gpu_memory_and_speed": "NOT_MEASURED",
+  "smoke_rate_ceiling_usd_hour": 1,
+  "smoke_total_cap_proposal_usd": 3,
+  "launch_authorized": false
+}

@@ -1,0 +1,23 @@
+{
+  "commit": "4cde20faec336b8613aa6de2177a6272f7619f25",
+  "latest_main_reverified_client_date": "2026-12-02",
+  "endpoint": "https://api.github.com/repos/mohanwugupta/SPAR-Super-Lab-Infra/commits/main",
+  "files": {
+    "README.md": "bb4d3066f6f5254d1f37b8a3c479aeca2bac1e52a5e7f0c6fe1ad5a8fae2fb3a",
+    "template/spar_inference/metadata.py": "81b13306be21f47bc6e9f0c92a0d47e6ea1dbadf50b0842bc79a67e194c875eb",
+    "docs/pixi.md": "6272397751b2ed99dca57072ab0e543152b1d2368cb364135fe7897a9a1e72d9",
+    "docs/storage.md": "8bcd370a5fa3d5d86ddc4a0718f307552958ed4fd47f4ef927d403d8dd74a95e",
+    "docs/huggingface.md": "8d4a7dd9df071d518d388e3c5506068281c077da6fc4e61adadb85c2ad5e0000",
+    "docs/first_experiment.md": "18c4833b05cff333ea1edf25ee7d90d7b070839fb962f2b8c3181ec1458638c6",
+    "docs/model_pool.md": "cded8ab24bcff5d58ea4bfb11fddb4b7cf3e12736dd0ce338a9c9a52e9bd8f67",
+    "docs/compute_policy.md": "75878d986e1668a6a828086f1fbd8509c8a9818e4471c561b8bcaaea32a545ac",
+    "docs/runpod.md": "253db0ad012915d6e1f4b84fcc7c637d67f6a119c88fc9e3cea18e96ee8c6563",
+    "docs/research_workflow.md": "b39070db51ba1eea861fc3e7994e572f750b9ce8a4dd5ed8ffca86897157cc25",
+    "docs/quickstart.md": "b05dbe24cab337a304c12f9925526e884f7f0316178070983a205e905180d5ba",
+    "docs/github_data.md": "71532b62bb539405d4d6f585f328e34c868e6e2af2199ab17221b9b37c991309",
+    "configs/model_registry.yaml": "8c47b79a87f1f215338c370a220baf1516868cfe68b027a6aa368482c8d88a88"
+  },
+  "modernbert_in_registry": false,
+  "mount_availability": "NOT_CHECKED",
+  "registry_not_modified": true
+}

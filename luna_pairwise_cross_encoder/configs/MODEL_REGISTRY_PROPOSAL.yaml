@@ -1,0 +1,14 @@
+# PROPOSED ONLY. Requires fresh maintainer approval and mounted model-check.
+# Training encoder; no vLLM generation endpoint.
+models:
+  modernbert_base:
+    repo_id: answerdotai/ModernBERT-base
+    revision: 8949b909ec900327062f0ebf497f51aef5e6f0c8
+    local_dir_name: answerdotai--ModernBERT-base--8949b909ec900327062f0ebf497f51aef5e6f0c8
+    shared_path: /workspace/hot-cache/models/answerdotai--ModernBERT-base--8949b909ec900327062f0ebf497f51aef5e6f0c8
+    served_model_name: ModernBERT-base
+    tensor_parallel_size: 1
+    gpus: 1
+    min_vram_gb: 24
+    max_model_len: 256
+    gated: false
