@@ -1,0 +1,8 @@
+{
+  "durationMs": 74,
+  "exitCode": 0,
+  "stderr": "",
+  "stdout": "{\"status\": {\"stage\": \"RUNNING_PINNED_MODEL_PILOTS\", \"time\": 1796173175.5590866}, \"local_weight_bytes\": 7012771120, \"storage_receipts\": [], \"pilots\": {}}\n",
+  "timedOut": false,
+  "truncated": false
+}

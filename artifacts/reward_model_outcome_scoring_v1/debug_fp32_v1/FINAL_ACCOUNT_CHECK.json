@@ -1,0 +1,11 @@
+{
+  "status": "ALL_FOUR_OWNED_PODS_TERMINATED",
+  "ids": [
+    "y95yve43rtmde3",
+    "s6s12ohdeq9dp8",
+    "dls9yq17wjmi3j",
+    "oh30i8tm1hw4zg"
+  ],
+  "remaining": [],
+  "unrelated_pods_untouched": true
+}

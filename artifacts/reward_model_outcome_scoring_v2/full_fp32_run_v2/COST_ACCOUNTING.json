@@ -1,0 +1,17 @@
+{
+  "status": "LIFECYCLE_ESTIMATE_NOT_PROVIDER_INVOICE",
+  "total_authorized_usd": 20,
+  "prior_gpu_plus_disk_estimate_usd": 0.3212253129450995,
+  "current_pod_id": "y6izq36n4259ng",
+  "current_elapsed_seconds": 1817.1755847930908,
+  "current_gpu_rate_usd_hour": 0.57,
+  "current_gpu_estimate_usd": 0.2877194675922394,
+  "current_100GB_container_disk_estimate_usd": 0.007010708274664702,
+  "disk_rate_assumption_usd_GB_month": 0.1,
+  "combined_gpu_plus_disk_estimate_usd": 0.6159554888120036,
+  "checkpoint_storage_and_request_fees_additional": true,
+  "storage_request_allowance_reserved_usd": 12,
+  "ongoing_checkpoint_retention_maintainer_responsibility": true,
+  "provider_invoice_reconciled": false,
+  "all_five_owned_pods_terminated": true
+}

@@ -1,0 +1,31 @@
+{
+  "status": "LIFECYCLE_ESTIMATE_NOT_INVOICE",
+  "total_authorized_usd": 20,
+  "attempts": [
+    {
+      "attempt": "pilot_live_v1",
+      "pod_id": "y95yve43rtmde3",
+      "terminated": true,
+      "seconds": 502.6978771686554,
+      "gpu_estimate_usd": 0.07959383055170376,
+      "disk_estimate_usd": 0.001939420822409936
+    },
+    {
+      "attempt": "pilot_live_v2",
+      "pod_id": "s6s12ohdeq9dp8",
+      "terminated": true,
+      "seconds": 470.7680940628052,
+      "gpu_estimate_usd": 0.07453828155994416,
+      "disk_estimate_usd": 0.0018162349307978595
+    }
+  ],
+  "gpu_plus_container_estimate_usd": 0.1578877678648557,
+  "checkpoint_storage_and_requests": "Additional usage-based charges; retained in shared lab cache; not included in compute estimate",
+  "checkpoint_storage_allowance_usd": 12,
+  "models_downloaded": [
+    "skywork_v2_llama8b"
+  ],
+  "models_not_downloaded": [
+    "skywork_v2_qwen8b"
+  ]
+}

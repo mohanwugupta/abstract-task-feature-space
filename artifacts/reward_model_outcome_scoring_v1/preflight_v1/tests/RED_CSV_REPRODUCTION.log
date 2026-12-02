@@ -1,0 +1,33 @@
+F                                                                        [100%]
+=================================== FAILURES ===================================
+________ test_immutable_csv_reproduction_preserves_newlines_and_unicode ________
+
+tmp_path = PosixPath('/private/var/folders/zt/vtsl21k13z9bd24ft4trvf140000gq/T/pytest-of-mg9965/pytest-512/test_immutable_csv_reproductio0')
+
+    def test_immutable_csv_reproduction_preserves_newlines_and_unicode(tmp_path):
+        from reward_model_baselines.core import table
+        rr=[dict(text='Five whales do not die. €5',value=-2.5)]
+>       p=tmp_path/'x.csv';table(p,rr);before=p.read_bytes();table(p,rr)
+                                                             ^^^^^^^^^^^
+
+reward_model_baselines/tests/test_extended.py:159: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+reward_model_baselines/core.py:38: in table
+    f=io.StringIO(newline='');w=csv.DictWriter(f,fields);w.writeheader();w.writerows(rr);text(p,f.getvalue())
+                                                                                         ^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+p = PosixPath('/private/var/folders/zt/vtsl21k13z9bd24ft4trvf140000gq/T/pytest-of-mg9965/pytest-512/test_immutable_csv_reproductio0/x.csv')
+s = 'text,value\r\nFive whales do not die. €5,-2.5\r\n'
+
+    def text(p,s):
+        p=Path(p);p.parent.mkdir(parents=True,exist_ok=True)
+        if p.exists():
+>           if p.read_text()!=s:raise ValueError('Immutable document differs: '+str(p))
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E           ValueError: Immutable document differs: /private/var/folders/zt/vtsl21k13z9bd24ft4trvf140000gq/T/pytest-of-mg9965/pytest-512/test_immutable_csv_reproductio0/x.csv
+
+reward_model_baselines/core.py:33: ValueError
+=========================== short test summary info ============================
+FAILED reward_model_baselines/tests/test_extended.py::test_immutable_csv_reproduction_preserves_newlines_and_unicode
+1 failed in 3.16s

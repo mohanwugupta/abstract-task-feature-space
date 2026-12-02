@@ -1,0 +1,6 @@
+.pixi/
+.offline_deps/
+__pycache__/
+.pytest_cache/
+model_metadata/*/tokenizer.json
+model_metadata/*/tokenizer.model

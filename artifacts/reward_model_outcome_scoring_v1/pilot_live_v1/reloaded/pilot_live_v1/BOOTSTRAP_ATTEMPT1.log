@@ -1,0 +1,4 @@
+  File "/root/scratch/rm_pilot/bootstrap.py", line 4
+    os.environ.update(PYTHONPATH=str(project),RUN'y95yve43rtmde3'_'y95yve43rtmde3'_ID='y95yve43rtmde3',HF_HOME='/root/scratch/hf',SPAR_SCRATCH='/root/scratch',CUDA_VISIBLE_DEVICES='0',HF_HUB_OFFLINE='1',TRANSFORMERS_OFFLINE='1',HF_HUB_DISABLE_XET='1',PIXI_CACHE_DIR='/root/scratch/pixi-cache')
+                                                 ^^^^^^^^^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?

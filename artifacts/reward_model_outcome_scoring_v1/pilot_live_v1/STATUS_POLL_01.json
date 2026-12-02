@@ -1,0 +1,8 @@
+{
+  "durationMs": 110,
+  "exitCode": 0,
+  "stderr": "",
+  "stdout": "{\"stage\": \"VERIFYING_PREPARED_INPUTS\", \"time\": 1796161021.5036032}\n\n WARN Encountered 1 warning while parsing the manifest:\n  \u26a0 the `[system-requirements]` table is deprecated in favor of virtual\n  \u2502 packages on `platforms`\n    \u256d\u2500[/root/projects/abstract-task-feature-space/reward_model_baselines/pixi.toml:7:1]\n  6 \u2502     \n  7 \u2502 \u256d\u2500\u25b6 [system-requirements]\n  8 \u2502 \u2502   cuda = \"12.8\"\n  9 \u2502 \u251c\u2500\u25b6 libc = { family = \"glibc\", version = \"2.28\" }\n    \u00b7 \u2570\u2500\u2500\u2500\u2500 declare these on the `platforms` entries instead\n 10 \u2502     \n    \u2570\u2500\u2500\u2500\u2500\n  help: e.g. platforms = [{ name = \"my-linux-64\", subdir = \"linux-64\", cuda =\n        \"12.8\", glibc = \"2.28\" }, \"osx-arm64\"]\n\nThe default environment has been installed.\n{\n  \"status\": \"PASS\",\n  \"original_inputs\": \"NOT_RECHECKED_ON_THIS_HOST\",\n  \"original_files_checked\": 0,\n  \"logical_outcomes\": 910,\n  \"source\": 510,\n  \"factorial\": 400,\n  \"seals_verified\": [\n    \"DATA_SEAL.json\",\n    \"TOKENIZATION_SEAL.json\",\n    \"SOURCE_REFERENCE_SEAL.json\",\n    \"PREFLIGHT_SEAL_v2.json\"\n  ],\n  \"paid_calls\": 0,\n  \"reward_scores\": \"NOT_CHECKED_BY_PREFLIGHT_VERIFIER\",\n  \"new_preferences\": 0\n}\n\n",
+  "timedOut": false,
+  "truncated": false
+}

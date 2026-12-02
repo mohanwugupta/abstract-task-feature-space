@@ -1,0 +1,33 @@
+{
+  "time": 1796161256.47596,
+  "request": {
+    "name": "mohan-pref-rm-pilot-e91184de",
+    "image": "runpod/pytorch@sha256:0a360022e8de4375af99430f84e8b38951acc397252163a37ceac7204d01be35",
+    "gpu": {
+      "id": "NVIDIA RTX PRO 4000 Blackwell",
+      "count": 1,
+      "minRamPerGpu": 24,
+      "minVcpuCountPerGpu": 8,
+      "minCudaVersion": "12.8"
+    },
+    "cloud": "SECURE",
+    "dataCenterIds": [
+      "EU-RO-1"
+    ],
+    "disk": 100,
+    "mounts": {
+      "global": [
+        {
+          "volumeId": "cmubcjykw000007jkeffgf2jh",
+          "path": "/workspace"
+        }
+      ]
+    },
+    "cmd": [
+      "sleep",
+      "infinity"
+    ],
+    "ports": [],
+    "env": {}
+  }
+}

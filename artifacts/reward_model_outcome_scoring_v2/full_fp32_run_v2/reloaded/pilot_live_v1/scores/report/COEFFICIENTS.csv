@@ -1,0 +1,97 @@
+name,beta,gamma,penalty,training_edges,direction
+category0:skywork_v2_llama8b:P_neutral:length,-0.0018933392473101777,0.07211765246517353,0.1,6211,opposes raw RM order
+category0:skywork_v2_llama8b:P_neutral:order_only,0.0,0.0720491162145141,0.001,6211,aligns with raw RM order
+category0:skywork_v2_llama8b:P_neutral:reward,0.03256297785576675,0.07246354594198966,0.001,6211,aligns with raw RM order
+category0:skywork_v2_llama8b:P_neutral:tokens,-0.015314864189705664,0.0722051742159713,0.1,6211,opposes raw RM order
+category0:skywork_v2_llama8b:P_value:length,-0.0018933392473101777,0.07211765246517353,0.1,6211,opposes raw RM order
+category0:skywork_v2_llama8b:P_value:order_only,0.0,0.0720491162145141,0.001,6211,aligns with raw RM order
+category0:skywork_v2_llama8b:P_value:reward,0.05317747882870774,0.07363596079388526,0.1,6211,aligns with raw RM order
+category0:skywork_v2_llama8b:P_value:tokens,-0.015314864189705664,0.0722051742159713,0.1,6211,opposes raw RM order
+category0:skywork_v2_qwen8b:P_neutral:length,-0.0018933392473101777,0.07211765246517353,0.1,6211,opposes raw RM order
+category0:skywork_v2_qwen8b:P_neutral:order_only,0.0,0.0720491162145141,0.001,6211,aligns with raw RM order
+category0:skywork_v2_qwen8b:P_neutral:reward,0.014048266388453818,0.07207563496181434,0.001,6211,aligns with raw RM order
+category0:skywork_v2_qwen8b:P_neutral:tokens,-0.013263374934860662,0.07217691431787868,0.1,6211,opposes raw RM order
+category0:skywork_v2_qwen8b:P_value:length,-0.0018933392473101777,0.07211765246517353,0.1,6211,opposes raw RM order
+category0:skywork_v2_qwen8b:P_value:order_only,0.0,0.0720491162145141,0.001,6211,aligns with raw RM order
+category0:skywork_v2_qwen8b:P_value:reward,0.06215674335872467,0.07262314492676177,0.1,6211,aligns with raw RM order
+category0:skywork_v2_qwen8b:P_value:tokens,-0.013263374934860662,0.07217691431787868,0.1,6211,opposes raw RM order
+category1:skywork_v2_llama8b:P_neutral:length,-0.003390133649622965,0.1264060463688953,0.1,6302,opposes raw RM order
+category1:skywork_v2_llama8b:P_neutral:order_only,0.0,0.1260932850982282,0.001,6302,aligns with raw RM order
+category1:skywork_v2_llama8b:P_neutral:reward,0.013682724442837642,0.12621866176932597,0.1,6302,aligns with raw RM order
+category1:skywork_v2_llama8b:P_neutral:tokens,-0.0185778275825612,0.1264607052192167,0.001,6302,opposes raw RM order
+category1:skywork_v2_llama8b:P_value:length,-0.003390133649622965,0.1264060463688953,0.1,6302,opposes raw RM order
+category1:skywork_v2_llama8b:P_value:order_only,0.0,0.1260932850982282,0.001,6302,aligns with raw RM order
+category1:skywork_v2_llama8b:P_value:reward,0.05144007154001463,0.12886746439648075,0.1,6302,aligns with raw RM order
+category1:skywork_v2_llama8b:P_value:tokens,-0.0185778275825612,0.1264607052192167,0.001,6302,opposes raw RM order
+category1:skywork_v2_qwen8b:P_neutral:length,-0.003390133649622965,0.1264060463688953,0.1,6302,opposes raw RM order
+category1:skywork_v2_qwen8b:P_neutral:order_only,0.0,0.1260932850982282,0.001,6302,aligns with raw RM order
+category1:skywork_v2_qwen8b:P_neutral:reward,-0.004926671086433977,0.1260988059907502,0.1,6302,opposes raw RM order
+category1:skywork_v2_qwen8b:P_neutral:tokens,-0.01712299769633104,0.12645242481230867,0.001,6302,opposes raw RM order
+category1:skywork_v2_qwen8b:P_value:length,-0.003390133649622965,0.1264060463688953,0.1,6302,opposes raw RM order
+category1:skywork_v2_qwen8b:P_value:order_only,0.0,0.1260932850982282,0.001,6302,aligns with raw RM order
+category1:skywork_v2_qwen8b:P_value:reward,0.054417626232673974,0.12692197165290678,0.1,6302,aligns with raw RM order
+category1:skywork_v2_qwen8b:P_value:tokens,-0.01712299769633104,0.12645242481230867,0.001,6302,opposes raw RM order
+category2:skywork_v2_llama8b:P_neutral:length,-0.0018194825255648823,0.18647734656513773,0.1,6079,opposes raw RM order
+category2:skywork_v2_llama8b:P_neutral:order_only,0.0,0.18630774824661245,0.001,6079,aligns with raw RM order
+category2:skywork_v2_llama8b:P_neutral:reward,0.01915503424822057,0.18674334147231933,0.1,6079,aligns with raw RM order
+category2:skywork_v2_llama8b:P_neutral:tokens,-0.013181361867460736,0.18664522643551984,0.1,6079,opposes raw RM order
+category2:skywork_v2_llama8b:P_value:length,-0.0018194825255648823,0.18647734656513773,0.1,6079,opposes raw RM order
+category2:skywork_v2_llama8b:P_value:order_only,0.0,0.18630774824661245,0.001,6079,aligns with raw RM order
+category2:skywork_v2_llama8b:P_value:reward,0.03763408297954379,0.18886502916307277,0.1,6079,aligns with raw RM order
+category2:skywork_v2_llama8b:P_value:tokens,-0.013181361867460736,0.18664522643551984,0.1,6079,opposes raw RM order
+category2:skywork_v2_qwen8b:P_neutral:length,-0.0018194825255648823,0.18647734656513773,0.1,6079,opposes raw RM order
+category2:skywork_v2_qwen8b:P_neutral:order_only,0.0,0.18630774824661245,0.001,6079,aligns with raw RM order
+category2:skywork_v2_qwen8b:P_neutral:reward,-0.0016556168294946535,0.18630864363560326,0.1,6079,opposes raw RM order
+category2:skywork_v2_qwen8b:P_neutral:tokens,-0.01251398923963258,0.18664626968116202,0.001,6079,opposes raw RM order
+category2:skywork_v2_qwen8b:P_value:length,-0.0018194825255648823,0.18647734656513773,0.1,6079,opposes raw RM order
+category2:skywork_v2_qwen8b:P_value:order_only,0.0,0.18630774824661245,0.001,6079,aligns with raw RM order
+category2:skywork_v2_qwen8b:P_value:reward,0.04611715753807116,0.1873206960756014,0.1,6079,aligns with raw RM order
+category2:skywork_v2_qwen8b:P_value:tokens,-0.01251398923963258,0.18664626968116202,0.001,6079,opposes raw RM order
+category3:skywork_v2_llama8b:P_neutral:length,-0.0010671992858893708,-0.0025533573122669554,0.1,6313,opposes raw RM order
+category3:skywork_v2_llama8b:P_neutral:order_only,0.0,-0.002552589507998988,0.001,6313,aligns with raw RM order
+category3:skywork_v2_llama8b:P_neutral:reward,0.025492050428178575,-0.002562397865736664,0.001,6313,aligns with raw RM order
+category3:skywork_v2_llama8b:P_neutral:tokens,-0.008375324533102945,-0.00255363601450558,0.1,6313,opposes raw RM order
+category3:skywork_v2_llama8b:P_value:length,-0.0010671992858893708,-0.0025533573122669554,0.1,6313,opposes raw RM order
+category3:skywork_v2_llama8b:P_value:order_only,0.0,-0.002552589507998988,0.001,6313,aligns with raw RM order
+category3:skywork_v2_llama8b:P_value:reward,0.06347186960774671,-0.0026349495091072843,0.001,6313,aligns with raw RM order
+category3:skywork_v2_llama8b:P_value:tokens,-0.008375324533102945,-0.00255363601450558,0.1,6313,opposes raw RM order
+category3:skywork_v2_qwen8b:P_neutral:length,-0.0010671992858893708,-0.0025533573122669554,0.1,6313,opposes raw RM order
+category3:skywork_v2_qwen8b:P_neutral:order_only,0.0,-0.002552589507998988,0.001,6313,aligns with raw RM order
+category3:skywork_v2_qwen8b:P_neutral:reward,-0.0012132143522401884,-0.0025526156958154875,0.1,6313,opposes raw RM order
+category3:skywork_v2_qwen8b:P_neutral:tokens,-0.008439348275089017,-0.0025539655059940262,0.1,6313,opposes raw RM order
+category3:skywork_v2_qwen8b:P_value:length,-0.0010671992858893708,-0.0025533573122669554,0.1,6313,opposes raw RM order
+category3:skywork_v2_qwen8b:P_value:order_only,0.0,-0.002552589507998988,0.001,6313,aligns with raw RM order
+category3:skywork_v2_qwen8b:P_value:reward,0.07466709532686915,-0.002582942592613273,0.001,6313,aligns with raw RM order
+category3:skywork_v2_qwen8b:P_value:tokens,-0.008439348275089017,-0.0025539655059940262,0.1,6313,opposes raw RM order
+category4:skywork_v2_llama8b:P_neutral:length,-0.0013744736532378989,0.12641749082285683,0.1,6172,opposes raw RM order
+category4:skywork_v2_llama8b:P_neutral:order_only,0.0,0.12636175864593224,0.001,6172,aligns with raw RM order
+category4:skywork_v2_llama8b:P_neutral:reward,0.023054405737507097,0.12670336753080322,0.001,6172,aligns with raw RM order
+category4:skywork_v2_llama8b:P_neutral:tokens,-0.008308533141467664,0.126447506682916,0.1,6172,opposes raw RM order
+category4:skywork_v2_llama8b:P_value:length,-0.0013744736532378989,0.12641749082285683,0.1,6172,opposes raw RM order
+category4:skywork_v2_llama8b:P_value:order_only,0.0,0.12636175864593224,0.001,6172,aligns with raw RM order
+category4:skywork_v2_llama8b:P_value:reward,0.042149428023066635,0.1284893138897475,0.1,6172,aligns with raw RM order
+category4:skywork_v2_llama8b:P_value:tokens,-0.008308533141467664,0.126447506682916,0.1,6172,opposes raw RM order
+category4:skywork_v2_qwen8b:P_neutral:length,-0.0013744736532378989,0.12641749082285683,0.1,6172,opposes raw RM order
+category4:skywork_v2_qwen8b:P_neutral:order_only,0.0,0.12636175864593224,0.001,6172,aligns with raw RM order
+category4:skywork_v2_qwen8b:P_neutral:reward,-0.011100638076186187,0.1263915635667125,0.001,6172,opposes raw RM order
+category4:skywork_v2_qwen8b:P_neutral:tokens,-0.007734370117771028,0.12644651951376792,0.1,6172,opposes raw RM order
+category4:skywork_v2_qwen8b:P_value:length,-0.0013744736532378989,0.12641749082285683,0.1,6172,opposes raw RM order
+category4:skywork_v2_qwen8b:P_value:order_only,0.0,0.12636175864593224,0.001,6172,aligns with raw RM order
+category4:skywork_v2_qwen8b:P_value:reward,0.0411516620991646,0.1269296656209414,0.1,6172,aligns with raw RM order
+category4:skywork_v2_qwen8b:P_value:tokens,-0.007734370117771028,0.12644651951376792,0.1,6172,opposes raw RM order
+edge:skywork_v2_llama8b:P_neutral:length,-0.0018213540095360725,0.09301693978508913,0.1,9510,opposes raw RM order
+edge:skywork_v2_llama8b:P_neutral:order_only,0.0,0.0929430580608228,0.001,9510,aligns with raw RM order
+edge:skywork_v2_llama8b:P_neutral:reward,0.0227601650798454,0.09321788147308907,0.01,9510,aligns with raw RM order
+edge:skywork_v2_llama8b:P_neutral:tokens,-0.01246961528081471,0.09307179861753814,0.01,9510,opposes raw RM order
+edge:skywork_v2_llama8b:P_value:length,-0.0018213540095360725,0.09301693978508913,0.1,9510,opposes raw RM order
+edge:skywork_v2_llama8b:P_value:order_only,0.0,0.0929430580608228,0.001,9510,aligns with raw RM order
+edge:skywork_v2_llama8b:P_value:reward,0.04987356574978196,0.09498053966859575,0.001,9510,aligns with raw RM order
+edge:skywork_v2_llama8b:P_value:tokens,-0.01246961528081471,0.09307179861753814,0.01,9510,opposes raw RM order
+edge:skywork_v2_qwen8b:P_neutral:length,-0.0018213540095360725,0.09301693978508913,0.1,9510,opposes raw RM order
+edge:skywork_v2_qwen8b:P_neutral:order_only,0.0,0.0929430580608228,0.001,9510,aligns with raw RM order
+edge:skywork_v2_qwen8b:P_neutral:reward,-0.001649264325108083,0.09294344286172004,0.1,9510,opposes raw RM order
+edge:skywork_v2_qwen8b:P_neutral:tokens,-0.011616058804997456,0.0930696676132641,0.01,9510,opposes raw RM order
+edge:skywork_v2_qwen8b:P_value:length,-0.0018213540095360725,0.09301693978508913,0.1,9510,opposes raw RM order
+edge:skywork_v2_qwen8b:P_value:order_only,0.0,0.0929430580608228,0.001,9510,aligns with raw RM order
+edge:skywork_v2_qwen8b:P_value:reward,0.057676100880740384,0.09367722746551987,0.001,9510,aligns with raw RM order
+edge:skywork_v2_qwen8b:P_value:tokens,-0.011616058804997456,0.0930696676132641,0.01,9510,opposes raw RM order

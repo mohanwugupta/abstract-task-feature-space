@@ -1,0 +1,45 @@
+ WARN Encountered 1 warning while parsing the manifest:
+  ⚠ the `[system-requirements]` table is deprecated in favor of virtual
+  │ packages on `platforms`
+    ╭─[/Users/mg9965/Desktop/abstract-task-feature-space/reward_model_baselines/pixi.toml:7:1]
+  6 │     
+  7 │ ╭─▶ [system-requirements]
+  8 │ │   cuda = "12.8"
+  9 │ ├─▶ libc = { family = "glibc", version = "2.28" }
+    · ╰──── declare these on the `platforms` entries instead
+ 10 │     
+    ╰────
+  help: e.g. platforms = [{ name = "my-linux-64", subdir = "linux-64", cuda =
+        "12.8", glibc = "2.28" }, "osx-arm64"]
+
+✨ Pixi task (test): python -m pytest tests -q
+...........................                                              [100%]
+=============================== warnings summary ===============================
+reward_model_baselines/tests/test_pipeline_fixture.py::test_full_downstream_pipeline_synthetic_only
+  /Users/mg9965/Desktop/abstract-task-feature-space/reward_model_baselines/.pixi/envs/default/lib/python3.11/site-packages/matplotlib/_fontconfig_pattern.py:64: PyparsingDeprecationWarning: 'oneOf' deprecated - use 'one_of'
+    prop = Group((name + Suppress("=") + comma_separated(value)) | oneOf(_CONSTANTS))
+
+reward_model_baselines/tests/test_pipeline_fixture.py::test_full_downstream_pipeline_synthetic_only
+reward_model_baselines/tests/test_pipeline_fixture.py::test_full_downstream_pipeline_synthetic_only
+reward_model_baselines/tests/test_pipeline_fixture.py::test_full_downstream_pipeline_synthetic_only
+reward_model_baselines/tests/test_pipeline_fixture.py::test_full_downstream_pipeline_synthetic_only
+reward_model_baselines/tests/test_pipeline_fixture.py::test_full_downstream_pipeline_synthetic_only
+reward_model_baselines/tests/test_pipeline_fixture.py::test_full_downstream_pipeline_synthetic_only
+  /Users/mg9965/Desktop/abstract-task-feature-space/reward_model_baselines/.pixi/envs/default/lib/python3.11/site-packages/matplotlib/_fontconfig_pattern.py:85: PyparsingDeprecationWarning: 'parseString' deprecated - use 'parse_string'
+    parse = parser.parseString(pattern)
+
+reward_model_baselines/tests/test_pipeline_fixture.py::test_full_downstream_pipeline_synthetic_only
+reward_model_baselines/tests/test_pipeline_fixture.py::test_full_downstream_pipeline_synthetic_only
+reward_model_baselines/tests/test_pipeline_fixture.py::test_full_downstream_pipeline_synthetic_only
+reward_model_baselines/tests/test_pipeline_fixture.py::test_full_downstream_pipeline_synthetic_only
+reward_model_baselines/tests/test_pipeline_fixture.py::test_full_downstream_pipeline_synthetic_only
+reward_model_baselines/tests/test_pipeline_fixture.py::test_full_downstream_pipeline_synthetic_only
+  /Users/mg9965/Desktop/abstract-task-feature-space/reward_model_baselines/.pixi/envs/default/lib/python3.11/site-packages/matplotlib/_fontconfig_pattern.py:89: PyparsingDeprecationWarning: 'resetCache' deprecated - use 'reset_cache'
+    parser.resetCache()
+
+reward_model_baselines/tests/test_pipeline_fixture.py::test_full_downstream_pipeline_synthetic_only
+  /Users/mg9965/Desktop/abstract-task-feature-space/reward_model_baselines/.pixi/envs/default/lib/python3.11/site-packages/matplotlib/_mathtext.py:45: PyparsingDeprecationWarning: 'enablePackrat' deprecated - use 'enable_packrat'
+    ParserElement.enablePackrat()
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+27 passed, 14 warnings in 49.96s

@@ -1,0 +1,12 @@
+{
+  "status": "PASS_DIAGNOSTIC_CONTROL_NOT_FULL_PILOT",
+  "original_pilot_failure_preserved": true,
+  "all_four_fp32_comparisons_within_original_tolerance": true,
+  "repeated_single_difference": 0,
+  "stored_parameters_unchanged": true,
+  "new_preferences": 0,
+  "new_outcomes": 0,
+  "qwen_actual_checkpoint_tested": false,
+  "production_math_unchanged": true,
+  "fp32_candidate_matches_full_cast_reference_in_tiny_llama_and_qwen_tests": true
+}

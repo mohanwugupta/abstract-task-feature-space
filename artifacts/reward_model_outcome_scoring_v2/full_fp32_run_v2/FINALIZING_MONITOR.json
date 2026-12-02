@@ -1,0 +1,8 @@
+{
+  "pid": 73685,
+  "replaced_local_monitor_pid": 65796,
+  "time": 1796174133.307518,
+  "scientific_code_unchanged": true,
+  "independent_deadline_watchdog_unchanged": true,
+  "purpose": "Persist local source-only fit/evaluation/report to permanent storage before owned-Pod shutdown"
+}

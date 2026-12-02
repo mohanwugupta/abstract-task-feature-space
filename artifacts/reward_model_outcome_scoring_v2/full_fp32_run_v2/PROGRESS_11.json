@@ -1,0 +1,8 @@
+{
+  "durationMs": 76,
+  "exitCode": 0,
+  "stderr": "",
+  "stdout": "{\"pilots\": {\"skywork_v2_llama8b\": \"PASS\", \"skywork_v2_qwen8b\": \"PASS\"}, \"storage\": [\"skywork_v2_llama8b_STORAGE.json\", \"skywork_v2_qwen8b_STORAGE.json\"], \"logs\": {\"skywork_v2_llama8b_pilot.log\": \"[00:01<00:01,  1.17it/s]\\nLoading checkpoint shards:  75%|\\u2588\\u2588\\u2588\\u2588\\u2588\\u2588\\u2588\\u258c  | 3/4 [00:02<00:00,  1.18it/s]\\nLoading checkpoint shards: 100%|\\u2588\\u2588\\u2588\\u2588\\u2588\\u2588\\u2588\\u2588\\u2588\\u2588| 4/4 [00:02<00:00,  1.56it/s]\\nYou're using a PreTrainedTokenizerFast tokenizer. Please note that with a fast tokenizer, using the `__call__` method is faster than using a method to encode the text followed by a call to the `pad` method to get a padded encoding.\\n{\\n  \\\"status\\\": \\\"COMPLETE\\\",\\n  \\\"scope\\\": \\\"pilot\\\",\\n  \\\"model_id\\\": \\\"skywork_v2_llama8b\\\",\\n  \\\"rows\\\": 40\\n}\\n\", \"skywork_v2_qwen8b_pilot.log\": \"| 2/4 [00:03<00:02,  1.38s/it]\\nLoading checkpoint shards:  75%|\\u2588\\u2588\\u2588\\u2588\\u2588\\u2588\\u2588\\u258c  | 3/4 [00:03<00:01,  1.13s/it]\\nLoading checkpoint shards: 100%|\\u2588\\u2588\\u2588\\u2588\\u2588\\u2588\\u2588\\u2588\\u2588\\u2588| 4/4 [00:03<00:00,  1.02it/s]\\nYou're using a Qwen2TokenizerFast tokenizer. Please note that with a fast tokenizer, using the `__call__` method is faster than using a method to encode the text followed by a call to the `pad` method to get a padded encoding.\\n{\\n  \\\"status\\\": \\\"COMPLETE\\\",\\n  \\\"scope\\\": \\\"pilot\\\",\\n  \\\"model_id\\\": \\\"skywork_v2_qwen8b\\\",\\n  \\\"rows\\\": 40\\n}\\n\"}}\n",
+  "timedOut": false,
+  "truncated": false
+}

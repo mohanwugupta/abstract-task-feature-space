@@ -1,0 +1,13 @@
+{
+  "name": "mohan-pref-rm-pilot-07fa7057",
+  "pod_id": "y6izq36n4259ng",
+  "envfile": "/Users/mg9965/Desktop/abstract-task-feature-space/.env",
+  "total_budget": 19.0,
+  "prior_attempt_reserve_usd": 1.0,
+  "compute_hours": 2,
+  "max_gpu_rate": 1.0,
+  "non_compute_liability": 12.0,
+  "start_epoch": 1796173075.9247339,
+  "deadline_epoch": 1796174893.1006389,
+  "storage_namespace": "reward_model_outcome_scoring_v2"
+}

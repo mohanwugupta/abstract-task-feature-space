@@ -1,0 +1,8 @@
+{
+  "status": "TERMINATED",
+  "pod_id": "y95yve43rtmde3",
+  "time": 1796161117.169877,
+  "persistent_copy_verified": true,
+  "local_reload_verified": true,
+  "final_worker_stage": "FAILED"
+}

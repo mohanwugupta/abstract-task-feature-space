@@ -1,0 +1,12 @@
+{
+  "status": "PASS_RECEIPT_RECONSTRUCTION_PILOT_GATE_REMAINS_FAILED",
+  "canonical": 40,
+  "quality": 80,
+  "all_120_raw_values_match_report": true,
+  "all_frozen_input_hashes_match": true,
+  "scientific_run_contract_unchanged": true,
+  "failed_gate_not_sealed_as_pass": true,
+  "no_full_scores": true,
+  "model": "skywork_v2_llama8b",
+  "qwen_scored": false
+}

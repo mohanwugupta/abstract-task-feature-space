@@ -1,0 +1,8 @@
+{
+  "durationMs": 74,
+  "exitCode": 0,
+  "stderr": "",
+  "stdout": "{\"pilots\": {}, \"model_storage\": [], \"logs\": []}\n",
+  "timedOut": false,
+  "truncated": false
+}

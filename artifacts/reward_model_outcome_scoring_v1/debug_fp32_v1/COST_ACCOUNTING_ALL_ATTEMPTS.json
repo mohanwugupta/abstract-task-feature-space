@@ -1,0 +1,36 @@
+{
+  "status": "LIFECYCLE_ESTIMATE_NOT_PROVIDER_INVOICE",
+  "total_gpu_plus_disk_estimate_usd": 0.3212253129450995,
+  "total_cap_usd": 20,
+  "checkpoint_storage_and_request_charges_additional": true,
+  "attempts": [
+    {
+      "attempt": "pilot_live_v1",
+      "pod_id": "y95yve43rtmde3",
+      "seconds": 502.6978771686554,
+      "gpu_plus_disk_estimate_usd": 0.08153325137411369,
+      "terminated": true
+    },
+    {
+      "attempt": "pilot_live_v2",
+      "pod_id": "s6s12ohdeq9dp8",
+      "seconds": 470.7680940628052,
+      "gpu_plus_disk_estimate_usd": 0.07635451649074201,
+      "terminated": true
+    },
+    {
+      "attempt": "debug_batch_v1",
+      "pod_id": "dls9yq17wjmi3j",
+      "seconds": 514.3032500743866,
+      "gpu_plus_disk_estimate_usd": 0.08341554256607721,
+      "terminated": true
+    },
+    {
+      "attempt": "debug_fp32_v1",
+      "pod_id": "oh30i8tm1hw4zg",
+      "seconds": 492.763631105423,
+      "gpu_plus_disk_estimate_usd": 0.07992200251416659,
+      "terminated": true
+    }
+  ]
+}

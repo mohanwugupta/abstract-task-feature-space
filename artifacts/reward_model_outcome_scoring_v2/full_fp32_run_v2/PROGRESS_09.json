@@ -1,0 +1,8 @@
+{
+  "durationMs": 79,
+  "exitCode": 0,
+  "stderr": "",
+  "stdout": "{\"pilots\": {\"skywork_v2_llama8b\": {\"status\": \"PASS\", \"checks\": {\"P_neutral\": {\"repeat\": 0.0, \"batch\": 3.24249267578125e-05}, \"P_value\": {\"repeat\": 0.0, \"batch\": 2.3484230041503906e-05}}}}, \"storage\": [\"skywork_v2_llama8b_STORAGE.json\"], \"download\": [\"skywork_v2_qwen8b_download.log\"], \"canonical\": 40}\n",
+  "timedOut": false,
+  "truncated": false
+}

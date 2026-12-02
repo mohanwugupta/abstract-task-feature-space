@@ -1,0 +1,8 @@
+{
+  "durationMs": 445,
+  "exitCode": 0,
+  "stderr": "",
+  "stdout": "{\"pool_exists\": true, \"volume_root\": [\".cache\", \"hf-access-check\", \"hf-transfer-check\", \"hot-cache\", \"models\", \"projects\", \"results\", \"shared\", \"spar-break-1126\", \"spar-canonical-c2\", \"spar-experiment\", \"spar-internal-1130\", \"spar-loss-opt-1125\", \"spar-native-1125\", \"spar-noise-1125\"], \"gpu\": \"NVIDIA RTX PRO 4000 Blackwell, 24467 MiB, 595.112.07\"}\n",
+  "timedOut": false,
+  "truncated": false
+}

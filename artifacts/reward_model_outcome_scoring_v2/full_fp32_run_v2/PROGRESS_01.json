@@ -1,0 +1,8 @@
+{
+  "durationMs": 75,
+  "exitCode": 0,
+  "stderr": "",
+  "stdout": "{\"stage\": \"CHECKING_GPU_BF16\", \"time\": 1796173172.9527674}\n\n[]\n{}\n",
+  "timedOut": false,
+  "truncated": false
+}

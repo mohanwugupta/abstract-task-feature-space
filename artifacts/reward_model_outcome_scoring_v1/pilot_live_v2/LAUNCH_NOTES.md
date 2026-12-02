@@ -1,0 +1,11 @@
+# Authorized live pilot
+
+The user authorized $20 total and approved both pinned checkpoint additions as the infrastructure maintainer. The requested scope here is the 20-outcome pilot only. No full 910-outcome scoring, preference collection or fitting is authorized by this pilot worker.
+
+The first versioned attempt is preserved in ../pilot_live_v1. Its locked Linux software, sealed inputs, 9 interface tests and real-GPU BF16 checks passed; the inherited HF_HUB_ENABLE_HF_TRANSFER=1 setting caused a download setup failure before reward scoring. Failure receipts were archived to the existing Global Volume, copied back and hash-verified, and Pod termination was confirmed. About $0.08 GPU plus $0.002 disk is estimated from its observed lifecycle; $0.20 is reserved conservatively against the same $20 cap. This is not an invoice.
+
+The retry explicitly disables the unpinned transfer accelerator without changing the locked environment or any scientific prompt, outcome, tokenizer, checkpoint revision, batch size or tolerance. Both attempts have separate exact-name/ID shutdown controllers, no Runpod key is sent to a Pod, and unrelated Pods are untouched. A detached controller keeps the local machine awake while enforcing a fixed two-hour deadline; a separate completion monitor archives/reads back results and terminates this Pod when finished or failed.
+
+Global Volume: spar-super-lab-workspace, mounted at /workspace. It is object-backed and lacks POSIX locking/rename semantics. Downloads, environment and live ledgers stay on Pod-local disk; only checksum-verified immutable checkpoint files and archived receipts go to permanent storage. Each versioned results destination includes the Pod ID under /workspace/results/reward_model_outcome_scoring_v1/. Existing scientific artifacts and the sealed preflight code are unchanged. New operations code has its own source/hash archive.
+
+Final numerical pilot status and actual persistent URI are not asserted here; see the final report and verified shutdown receipt when available. Long-term shared checkpoint retention remains the maintainer's responsibility; the run budget includes a conservative storage allowance rather than an indefinite lifetime commitment.
