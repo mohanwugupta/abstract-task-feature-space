@@ -1,6 +1,6 @@
 # Luna: joint pair encoding versus independent scoring
 
-Status: implementation and offline verification, **awaiting new GPU and checkpoint authorization**. This is a new ModernBERT training experiment. The completed Skywork reward-model study and its budget are separate.
+Status: **both real GPU smoke tests passed**; the full20+6-fit experiment awaits a separate budget and long-run coordination. See `artifacts/luna_pairwise_cross_encoder_v1/smoke_live_v1/RESEARCHER_HANDOFF.md`. The original offline preflight is preserved below. The completed Skywork reward-model study and its budget are separate.
 
 Both predictors use `answerdotai/ModernBERT-base`, model/tokenizer commit `8949b909ec900327062f0ebf497f51aef5e6f0c8`. Independent scoring subtracts two separately encoded outcome values. Joint scoring uses the native tokenizer pair API and `0.5 * (g(A,B) - g(B,A))`. Both use the first CLS representation, a paired-seed scalar head without bias, full encoder training, and one display-order parameter supported by independently reconstructed raw source responses. No generated utilities, reward-model targets, outcome/category embeddings, new preferences, or factorial-based selection.
 
