@@ -1,0 +1,56 @@
+{
+  "version": "1.0",
+  "experiment": "luna_pairwise_cross_encoder_v1",
+  "architectures": [
+    "independent",
+    "cross"
+  ],
+  "backbone": "answerdotai/ModernBERT-base",
+  "learning_rates": [
+    1e-05,
+    3e-05
+  ],
+  "selection_seed": 20261202,
+  "epochs": [
+    1,
+    2,
+    3
+  ],
+  "final_seeds": [
+    20261202,
+    20261203,
+    20261204
+  ],
+  "category_folds": 5,
+  "effective_batch_edges": 16,
+  "microbatch_edges": 4,
+  "weight_decay": 0.01,
+  "warmup_fraction": 0.1,
+  "gradient_clip": 1.0,
+  "optimizer": "AdamW",
+  "adam_betas": [
+    0.9,
+    0.999
+  ],
+  "adam_eps": 1e-08,
+  "attention": "eager",
+  "training_dtype": "fp32_parameters_bf16_autocast_on_supported_cuda",
+  "loss_dtype": "float32",
+  "pooling": "verified first CLS special token",
+  "max_length": 256,
+  "truncation": false,
+  "padding_side": "right",
+  "head_bias": false,
+  "head_init_std": 0.02,
+  "model_selection": "pooled judgment-weighted excluded-training-edge NLL; categories may validate in two folds if endpoints in different folds; ties lower lr then earlier epoch",
+  "validation_population": "only original 9510 train edges excluded from each fold; never reserved answers",
+  "test_prediction": "orientation-conditioned; canonical q +1,-1 probabilities; equal seed probability means, not logit means",
+  "primary": "judgment-weighted tradeoff logloss(cross probability average)-logloss(independent probability average)",
+  "factorial_bootstrap": "original 10000 draws, domain-stratified50 families; ratio of resampled total NLL to valid judgments",
+  "source_bootstrap": "1999 category endpoint draws, same-category once, seed913; ratio of judgment sums",
+  "selection_scheduler": "each fold run3 epochs; final scheduler spans selected final epochs; ~10% warmup then linear decay; identical policy both architectures",
+  "selection_runs": 20,
+  "final_runs": 6,
+  "exploratory": true,
+  "new_preferences": 0
+}

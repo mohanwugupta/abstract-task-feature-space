@@ -1,0 +1,6 @@
+model,status,eligible_directional_pairs,both_fact_targets_recovered,other_observed_probe_states,margin_difference_both_minus_other,lo,hi,bootstrap_valid_draws,interpretation
+independent,NOT_ESTIMABLE_NO_COMPLETE_CASE_VARIATION,76,76,0,,,,0,All complete cases are in one probe category; missing probes are not failures
+cross,NOT_ESTIMABLE_NO_COMPLETE_CASE_VARIATION,76,76,0,,,,0,All complete cases are in one probe category; missing probes are not failures
+R0_dense_L,NOT_ESTIMABLE_NO_COMPLETE_CASE_VARIATION,76,76,0,,,,0,All complete cases are in one probe category; missing probes are not failures
+R1_dense_L,NOT_ESTIMABLE_NO_COMPLETE_CASE_VARIATION,76,76,0,,,,0,All complete cases are in one probe category; missing probes are not failures
+R2_dense_L,NOT_ESTIMABLE_NO_COMPLETE_CASE_VARIATION,76,76,0,,,,0,All complete cases are in one probe category; missing probes are not failures

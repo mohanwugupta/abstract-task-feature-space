@@ -1,0 +1,32 @@
+{
+  "status": "PASS",
+  "current_results": "analysis_v3",
+  "pair_rows": 600,
+  "families": 50,
+  "outcomes": 400,
+  "directional_pairs": 500,
+  "tradeoffs": 100,
+  "valid_responses": 11988,
+  "missing_or_invalid": 12,
+  "main_models": 5,
+  "individual_modernbert_seeds": 6,
+  "original_metric_reconstructions": 48,
+  "max_metric_difference": 0,
+  "tests": 12,
+  "figures": 3,
+  "figure_formats": [
+    "PNG",
+    "PDF"
+  ],
+  "raw_orientation_examples": 6,
+  "matched_construction_rows": 1500,
+  "optional_fact_association": "NOT_ESTIMABLE_NO_COMPLETE_CASE_VARIATION",
+  "numerical_replay": "EXACT",
+  "originals_unchanged": true,
+  "model_weights_read": 0,
+  "new_preferences": 0,
+  "model_fits": 0,
+  "network_requests": 0,
+  "runpod_launches": 0,
+  "paid_spend": 0
+}

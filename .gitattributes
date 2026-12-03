@@ -9,3 +9,6 @@ data/feature_space_pilot/references/** -text
 "Data Sheet 1.xlsx" -text -diff
 /pilot_abstract_translation_review.csv -text
 data/feature_space_pilot/tokenizers/*.tiktoken -text -diff
+
+# Preserve exact sealed diagnostic bytes.
+artifacts/luna_factorial_predictor_diagnostics_v1/** -text

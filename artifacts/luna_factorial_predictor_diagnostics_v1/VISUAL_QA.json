@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "figures": 3,
+  "formats": [
+    "PNG",
+    "PDF"
+  ],
+  "review": "All three figure designs visually inspected; final PNGs byte-identical to reviewed v2 figures; labels, axes, legends and interval panels readable",
+  "final_png_hashes": {
+    "figure1_favorable_choice_calibration.png": "473be24e504d80c9ecc65687c13fafaabca24ee33cb30066f79f8edfd7fdbbf9",
+    "figure3_domain_and_construction.png": "83db0b784ac0391cb9e55f0846257e12e027c5451cf51da52015c6a6a2190bdd",
+    "figure2_signed_margin_distributions.png": "260ae4231142e008c7c5b08c5b6b9a87ae031733931f16cdf8f2aef28e9dc5e0"
+  }
+}

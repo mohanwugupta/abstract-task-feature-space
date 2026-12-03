@@ -1,0 +1,12 @@
+{
+  "status": "COMPLETE",
+  "retained_checkpoints": 16,
+  "pruned_checkpoints": 52,
+  "retained_bytes": 9537190592,
+  "weight_bytes_removed": 30995869424,
+  "duplicate_archive_bytes_removed": 1110385067,
+  "metadata_archive_sha256": "36a80b48e5239f0958efaa5d1a0251e22a00e90873b84e6bb5617c0742816cdc",
+  "retained_hashes_verified": true,
+  "historical_manifests_unchanged": true,
+  "time": 1796320109.2924674
+}

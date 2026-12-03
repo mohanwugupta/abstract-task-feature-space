@@ -1,0 +1,13 @@
+{
+  "status": "ESTIMATE_NOT_INVOICE",
+  "components": {
+    "full_live_v1": 1.839701623533959,
+    "recovery_live_v2": 0.07404877508239115,
+    "cpu_archive": 0.0018033878593321441,
+    "prior_smoke": 0.0186472
+  },
+  "total_compute_disk_estimate": 1.9342009864756822,
+  "total_authorized_cap": 20,
+  "persistent_storage_and_request_fees_separate": true,
+  "failed_capacity_request_created_no_pod": true
+}

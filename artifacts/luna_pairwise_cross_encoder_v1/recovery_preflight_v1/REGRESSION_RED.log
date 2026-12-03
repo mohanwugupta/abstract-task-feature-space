@@ -1,0 +1,30 @@
+F.                                                                       [100%]
+=================================== FAILURES ===================================
+_______________ test_same_full_population_preserves_batch_shapes _______________
+
+    def test_same_full_population_preserves_batch_shapes():
+        edges,infer,pred=fixture()
+>       error,diagnostic=check_swaps(None,None,edges,None,dict(max_length=256,microbatch_edges=4),pred,'cpu',infer)
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+runpod_cross_recovery_v1/test_recovery.py:15: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+model = None, tok = None
+edges = [{'a': '0', 'b': '1', 'pair_id': '0'}, {'a': '1', 'b': '2', 'pair_id': '1'}, {'a': '2', 'b': '3', 'pair_id': '2'}, {'a': '3', 'b': '4', 'pair_id': '3'}, {'a': '4', 'b': '5', 'pair_id': '4'}, {'a': '5', 'b': '6', 'pair_id': '5'}, ...]
+index = None, cfg = {'max_length': 256, 'microbatch_edges': 4}
+pred = [{'delta': -1.026}, {'delta': -1.026}, {'delta': -1.026}, {'delta': -1.026}, {'delta': -1.026}, {'delta': -1.026}, ...]
+device = 'cpu', infer_fn = <function fixture.<locals>.infer at 0x10b5132e0>
+
+    def check_swaps(model,tok,edges,index,cfg,pred,device,infer_fn):
+        swapped=[dict(e,a=e['b'],b=e['a']) for e in edges[:20]]
+        inv=infer_fn(model,tok,swapped,index,cfg['max_length'],cfg['microbatch_edges'],device)
+        error=max(abs(p['delta']+q['delta']) for p,q in zip(pred,inv))
+>       if error>1e-5:raise ValueError('Inference antisymmetry failed')
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       ValueError: Inference antisymmetry failed
+
+runpod_cross_recovery_v1/validation_patch.py:6: ValueError
+=========================== short test summary info ============================
+FAILED runpod_cross_recovery_v1/test_recovery.py::test_same_full_population_preserves_batch_shapes
+1 failed, 1 passed in 0.17s

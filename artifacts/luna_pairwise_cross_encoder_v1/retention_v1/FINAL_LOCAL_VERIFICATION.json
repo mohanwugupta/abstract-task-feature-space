@@ -1,0 +1,8 @@
+{
+  "status": "PASS_RETENTION_AWARE_VERIFICATION",
+  "retained_checkpoints": 16,
+  "intentionally_pruned_checkpoints": 52,
+  "nonweight_artifacts_verified": 331,
+  "historical_seals_unchanged": true,
+  "legacy_full_weight_verifier_expected_to_fail_on_pruned_epochs": true
+}

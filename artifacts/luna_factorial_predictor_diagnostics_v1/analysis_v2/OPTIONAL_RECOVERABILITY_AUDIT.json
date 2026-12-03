@@ -1,0 +1,10 @@
+{
+  "status": "EXACT_ID_AND_LOCKED_SOURCE_HASH_JOIN",
+  "pairs": 600,
+  "missing_probe_rows_excluded_from_associations": true,
+  "inputs": {
+    "/Users/mg9965/Desktop/abstract-task-feature-space/artifacts/utility_fact_recoverability_v1/scoring_v1_2/PAIR_RECOVERABILITY.csv": "8f314c432f8ac424e44b6cc750a79d7238ed52d751d60f5c155c1dcaa8ed15b7",
+    "/Users/mg9965/Desktop/abstract-task-feature-space/artifacts/utility_fact_recoverability_v1/scoring_v1_2/INPUT_INVENTORY.json": "a6f4b851e5005020d4c8727434b043cc482e245ceaf2d2512dbc5ff32cdf6d2d"
+  },
+  "limitation": "Old R1 generated-feature factual probes, not direct probes of either ModernBERT model; no causal or internal-representation inference"
+}

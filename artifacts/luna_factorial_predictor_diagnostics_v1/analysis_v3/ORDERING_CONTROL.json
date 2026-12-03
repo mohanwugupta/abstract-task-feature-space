@@ -1,0 +1,11 @@
+{
+  "directional_pairs": 500,
+  "prescribed_direction_correct": 500,
+  "prescribed_direction_accuracy": 1.0,
+  "observed_balanced_favorable_majorities": 497,
+  "observed_valid_judgment_ties": 3,
+  "individual_response_accuracy": 0.9942942942942943,
+  "uses_bank_cell_order_not_semantic_text": true,
+  "always_physical_option_A_order_balanced_probability": 0.5,
+  "warning": "Not a calibrated predictor or evidence of semantic understanding"
+}
