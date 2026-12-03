@@ -1,0 +1,13 @@
+{
+  "status": "COMPLETE",
+  "retained_checkpoints": 16,
+  "retained_bytes": 9537190592,
+  "pruned_checkpoints": 52,
+  "global_weight_bytes_removed": 30995869424,
+  "local_verified": true,
+  "global_verified": true,
+  "nonweight_artifacts_unchanged": 331,
+  "original_sources_unchanged": 22,
+  "receipt": "retention_v1/GLOBAL_PRUNING_RECEIPT.json",
+  "legacy_verification_is_historical": true
+}

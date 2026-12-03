@@ -1,0 +1,6 @@
+{
+  "status": "ESTIMATE_NOT_INVOICE",
+  "compute_disk_estimate_including_retention": 1.953872656608984,
+  "total_cap": 20,
+  "persistent_storage_requests_separate": true
+}

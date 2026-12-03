@@ -35,3 +35,6 @@ All owned GPU and CPU Pods are confirmed absent or terminated. Estimated
 compute/disk total$1.93420 including smoke/full/recovery/archive is below the
 $20 total cap. Persistent storage/request fees are separate; these are estimates
 rather than provider invoices. No new preferences or outcomes were collected.
+
+
+Checkpoint retention update: the user approved retaining16 weights (six final ensemble members plus ten selected folds,9.54GB). The original68-checkpoint verification is historical;52 unneeded weights were intentionally pruned locally and in permanent storage. All metrics, predictions and original seals remain unchanged. See [retention records](../retention_v1/README.md) and the retention-aware verifier.

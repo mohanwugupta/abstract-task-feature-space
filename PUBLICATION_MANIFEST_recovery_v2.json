@@ -1,0 +1,1565 @@
+{
+  "scope": "User-requested derived recovery results and completed retention receipts; no weights, secrets, raw input exports or archives",
+  "files": {
+    "PUBLICATION_MANIFEST_recovery_v1.json": {
+      "sha256": "f00d71edbdf7b6a753aa941508ebf87f01f74b0f6f7add495a67b530b93c26e5",
+      "bytes": 85919
+    },
+    "PUBLICATION_SCOPE.md": {
+      "sha256": "df17908069bde5b6b47d8821c11e8ae38de209b9e7e27579722a559918cec560",
+      "bytes": 768
+    },
+    "RECOVERY_RESULTS.md": {
+      "sha256": "0eb6bf41e05883e04d33ba9e6b938794dd06012b514d8d2a4ca2dffc01069f88",
+      "bytes": 2369
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/STATUS_checkpoint_retention_v1.json": {
+      "sha256": "7f14c9010a41253f6324483644b09e0cb06013e98d9822d4d9f3c68cae7718eb",
+      "bytes": 394
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/COMPLETION.md": {
+      "sha256": "cf7656ee680b734f59c9e60c5832db09516ee1e0a0da03de40b6c7e6e3c5e4b7",
+      "bytes": 2571
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/CPU_ARCHIVE_COST.json": {
+      "sha256": "abde9c5e5881a0f3ecfe29f12ffd508829c38af9d37c4454d90ddd965dfd1850",
+      "bytes": 189
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/CPU_ARCHIVE_SHUTDOWN.json": {
+      "sha256": "09e8c6b46f2d16914f5af06cb9d403a8ff423eef956fd4eb34fd74024ad032ec",
+      "bytes": 88
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/DELIVERY_MANIFEST.json": {
+      "sha256": "35ccf2eac6ca0ced0de17d0c3b58b5b175f78f5c833b35f1ef8d50c942457316",
+      "bytes": 82096
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/EXPORT_CLARIFICATION.md": {
+      "sha256": "e35e6ce769ed69535d2be5f236a4d1498bef17d9d50818b4684e612b2a007b80",
+      "bytes": 690
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/EXPORT_CLARIFICATION_GLOBAL_VERIFIED.json": {
+      "sha256": "1b13931ced6c72583d1a10101db4a22d83e4ea3b1fff240b804e542b673a3bc4",
+      "bytes": 188
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/FINAL_ACCOUNT_VERIFICATION.json": {
+      "sha256": "1b280adab84a767264187c09781851ba6ce07db372aec0c78f0d417eb2185aca",
+      "bytes": 207
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/GLOBAL_ARCHIVE_VERIFIED.json": {
+      "sha256": "b442c101091b0d1751f0f31cc6cf382611f473c7662427a2ea2e1e79c6a2a184",
+      "bytes": 299
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/INDEPENDENT_VERIFICATION.json": {
+      "sha256": "db1d168c938d8c805c9101352b4457e04dad62410f5d68ee9b6a510c79727f47",
+      "bytes": 390
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/OVERLAY_VERIFICATION.json": {
+      "sha256": "128e1ebf531e1528789625adae03e78a15b6e3714aa796eed59a8bbc4611164f",
+      "bytes": 352
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/RESEARCHER_HANDOFF.md": {
+      "sha256": "6c29bd2ae02e20856e2d8176ac73761af82ee368024e8c8b4b7de9518c003945",
+      "bytes": 4278
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/TOTAL_COST_ACCOUNTING.json": {
+      "sha256": "3269689bda79c36c0c888ad8b63f47224c1c0d9c9e60c8c8d30cea8537a324d5",
+      "bytes": 406
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/ENGINEERING_CONFIG.json": {
+      "sha256": "73a782037dbce1fdcb934585124041be0a99fdf790dc56702f1571bb134120c8",
+      "bytes": 50
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/RECOVERY_DELIVERY_SEAL.json": {
+      "sha256": "5179a3d0fa3dbb95eaaeba9232cf1b9caa81cef1502f883479972ac3cae10f60",
+      "bytes": 503
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/RECOVERY_PROVENANCE_SEAL.json": {
+      "sha256": "8244f6f6f4abfa3e9bb7c4ab87b6c1f0681e264f190d6ee45eba36301749b828",
+      "bytes": 503
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/RECOVERY_SWAP_AUDIT.json": {
+      "sha256": "ff59058b0374f4acfa3998cb47b3f771f48c894a506f2b1e511c083bb4df196c",
+      "bytes": 4273
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/RECOVERY_VALIDATION_PATCH.json": {
+      "sha256": "0540e4aa6d9b8bdebdf59dd1148fa2382482d38a6431e2ae400e9ecf6f117bed",
+      "bytes": 2754
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/REPORT_ASSEMBLY_PATCH.json": {
+      "sha256": "1b8541d722e693afb75353fac2e3c5aee3f60b2f3945191cdd49ec175ffebd4d",
+      "bytes": 302
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/RUN_CONTRACT.json": {
+      "sha256": "c865f71000974cd57e9cbc9f09e7a19332d39d1ed43ac7adc291d5ae3c2e6975",
+      "bytes": 5479
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/authorizations/final-fit_eaf28a45f05a97f7.json": {
+      "sha256": "73eda1ef8ab3a005a1e6b584449a88d72314f02c93a75c1366bae2a2f712371d",
+      "bytes": 523
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/authorizations/freeze_d47cfc4d64ad4966.json": {
+      "sha256": "981a5fa2b7a7efdbe3072fab6f7cabafef20cab791dae53dff560990eaff937b",
+      "bytes": 552
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/authorizations/freeze_eaf28a45f05a97f7.json": {
+      "sha256": "73eda1ef8ab3a005a1e6b584449a88d72314f02c93a75c1366bae2a2f712371d",
+      "bytes": 523
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/authorizations/select_eaf28a45f05a97f7.json": {
+      "sha256": "73eda1ef8ab3a005a1e6b584449a88d72314f02c93a75c1366bae2a2f712371d",
+      "bytes": 523
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/authorizations/smoke_ea8c05e2b24a426d.json": {
+      "sha256": "cbd99e9386fea26d6628614a4fd73bca93cb09d43d609a7733a72b7af0290fe1",
+      "bytes": 448
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/evaluation/EVALUATION_SEAL.json": {
+      "sha256": "6b914a51eb1b2a81ea5f183723f5587075bba6ec457eccaf8447b6b334c7e752",
+      "bytes": 695
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/evaluation/STATUS.json": {
+      "sha256": "11d63bf9ffafb34dc08ec61c3086ca715b9b37a4837bed8dda867b503622a3b6",
+      "bytes": 2942
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/evaluation/bootstrap_draws.npz": {
+      "sha256": "f1470bfb0498e10196deab103c3f6afdc6a752d93d8f81c611ad69ecc690c175",
+      "bytes": 3463223
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/evaluation/calibration.csv": {
+      "sha256": "43d6f9badf7a1a8fd5639dff52b5f7e790ed0c4a31190b0ec9fb6d0e7a16c0ec",
+      "bytes": 2501
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/evaluation/metrics.csv": {
+      "sha256": "49788aa7991c715fcedfae8730ee3619e2c3e041cd3fd9f5ba3776f3cf24e45e",
+      "bytes": 16894
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/evaluation/pair_results.csv": {
+      "sha256": "56571d309378ac744cd021bb3ac302b9189f23e6a08430b6a72a526d8171c2ef",
+      "bytes": 4779956
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/evaluation/paired_contrasts.csv": {
+      "sha256": "fa2f557c4e7297ce1c650201073d31ee60cb706fae7702bbbdf6a0e4baa80144",
+      "bytes": 4198
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/evaluation/seed_variation.csv": {
+      "sha256": "1536875e419d2ed1b4efacec10a101ed931de068b1a810aceaa393b5a5e52eda",
+      "bytes": 6019
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/evaluation/subgroups.csv": {
+      "sha256": "a97508144798cf3c9d2a5f1926a4e487f9d8c4cd7298a716a1264f640ae6e273",
+      "bytes": 21362
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/final/FINAL_FITS.json": {
+      "sha256": "a0bc7b83eae6106fcf9598fbcc930cff8f52b9d581c7d68c39e1f161d0fd9848",
+      "bytes": 4062
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/final/FINAL_FITS_SEAL.json": {
+      "sha256": "9edc8fe3bae6c2a423f4b3b8544b84211a8584bd7d57467bdfaf506a5547ff1f",
+      "bytes": 727
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/final/cross_seed20261202/FIT_COMPLETE.json": {
+      "sha256": "119c5870a261fb44a992f30ea7fc1cb42d82663ec4e9a04688f56db27f3c5399",
+      "bytes": 92148
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/final/cross_seed20261202/FIT_CONTRACT.json": {
+      "sha256": "82d566a7785c3891ad9da67c16ccc0a17bad5d21d3f2839f1c0650fd1ce1557f",
+      "bytes": 91200
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/final/cross_seed20261202/FIT_SEAL.json": {
+      "sha256": "25f05ed49d7231d0b466782ed0fa3b97ccf882d85cc860695690a6d4560e31f7",
+      "bytes": 279
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/final/cross_seed20261202/epoch_1/EPOCH_SEAL.json": {
+      "sha256": "7aeb3da0b6fee9dce5e472387d2fee358b58f6419c5f35841f1524b2eec6d912",
+      "bytes": 280
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/final/cross_seed20261202/epoch_1/METRICS.json": {
+      "sha256": "8279de3be9d3b648ca5591490655d605c9095f37cc8bb6938507c84664f392e7",
+      "bytes": 403
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/final/cross_seed20261202/epoch_1/VALIDATION_PREDICTIONS.json": {
+      "sha256": "6c45288a5e9d1444ab024fac905b02495e73426d74e22544bbf867e5f4811680",
+      "bytes": 12
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/final/cross_seed20261203/FIT_COMPLETE.json": {
+      "sha256": "f11e7246f53c67e817c8ef2fcb0ffbd09e90b63abb6e89a46b2f26c05247cbd1",
+      "bytes": 92149
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/final/cross_seed20261203/FIT_CONTRACT.json": {
+      "sha256": "355634d3d71aa02013e418ae523e2b474c77fd83d8ef827ef1297e4668b4cf87",
+      "bytes": 91200
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/final/cross_seed20261203/FIT_SEAL.json": {
+      "sha256": "e9f1aaf9ecb009cce58dc9989b39e48daf0427d049e0da717abba70d07123103",
+      "bytes": 279
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/final/cross_seed20261203/epoch_1/EPOCH_SEAL.json": {
+      "sha256": "beaba1cc397bb32e981d59b607b9169900bf79483017812c38a65818b28fdc26",
+      "bytes": 280
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/final/cross_seed20261203/epoch_1/METRICS.json": {
+      "sha256": "201dd8f77692a238605e3a96d0a45117deb66c9c7c8dd0a00f9da0ee055b405a",
+      "bytes": 404
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/final/cross_seed20261203/epoch_1/VALIDATION_PREDICTIONS.json": {
+      "sha256": "6c45288a5e9d1444ab024fac905b02495e73426d74e22544bbf867e5f4811680",
+      "bytes": 12
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/final/cross_seed20261204/FIT_COMPLETE.json": {
+      "sha256": "b4b55a4d367b3336b0b26bb2d6f989011baf6f77f1e26f2389811a759464d09d",
+      "bytes": 92150
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/final/cross_seed20261204/FIT_CONTRACT.json": {
+      "sha256": "0a21ce110c9aa1d12a70b9fde6b5755ee080cdff541dd4b88266d0ab7a87b468",
+      "bytes": 91200
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/final/cross_seed20261204/FIT_SEAL.json": {
+      "sha256": "db87a088e7de90decfe5a81a09ed1b783d533aa48e99169730954a4feb74fdd4",
+      "bytes": 279
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/final/cross_seed20261204/epoch_1/EPOCH_SEAL.json": {
+      "sha256": "819c83ceb2a921221c50926d029cbb3911ab1ed3aa3275cf82ae5eecea966de6",
+      "bytes": 280
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/final/cross_seed20261204/epoch_1/METRICS.json": {
+      "sha256": "01c759b345592b77495ac52666e6025272eb86c524148e9b8a43ef3a6d1cf980",
+      "bytes": 405
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/final/cross_seed20261204/epoch_1/VALIDATION_PREDICTIONS.json": {
+      "sha256": "6c45288a5e9d1444ab024fac905b02495e73426d74e22544bbf867e5f4811680",
+      "bytes": 12
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/final/independent_seed20261202/FIT_COMPLETE.json": {
+      "sha256": "99e27f490fbb130c669d70f2ade62e448ace060b33dd5d3e4247b143709be2db",
+      "bytes": 92158
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/final/independent_seed20261202/FIT_CONTRACT.json": {
+      "sha256": "02263f9130800f228834db800801366d53b1ca6b0461039108c3a838e01c74e0",
+      "bytes": 91206
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/final/independent_seed20261202/FIT_SEAL.json": {
+      "sha256": "de7a5a6f380a46ea0f10d5bf66d4435e72f4ded3955c628bd12cc5342b8ab941",
+      "bytes": 279
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/final/independent_seed20261202/epoch_1/EPOCH_SEAL.json": {
+      "sha256": "3eeffdc1c5c446c6cbdee6643464a49cb9557c770113f1d1aec3aa92ae8f443a",
+      "bytes": 280
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/final/independent_seed20261202/epoch_1/METRICS.json": {
+      "sha256": "3b9851350921137092cf8911a126f701bc55f89205f8ed34f19fa08aae46cff5",
+      "bytes": 407
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/final/independent_seed20261202/epoch_1/VALIDATION_PREDICTIONS.json": {
+      "sha256": "6c45288a5e9d1444ab024fac905b02495e73426d74e22544bbf867e5f4811680",
+      "bytes": 12
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/final/independent_seed20261203/FIT_COMPLETE.json": {
+      "sha256": "7682667f8d23a79280097b0b04e7e9a7df62266e361bbb673644d190dddc3b18",
+      "bytes": 92156
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/final/independent_seed20261203/FIT_CONTRACT.json": {
+      "sha256": "c9b720ab78eff3a6501bfd92c8d06b48bbd99fd3c83f57e5642e7d18d612387e",
+      "bytes": 91206
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/final/independent_seed20261203/FIT_SEAL.json": {
+      "sha256": "b7ce4e724f54fa1c17fa2599cf53c92f0b7d26e90bcc49242d4f5ad50aa67929",
+      "bytes": 279
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/final/independent_seed20261203/epoch_1/EPOCH_SEAL.json": {
+      "sha256": "b550c52cb71f53eb6d506be01272f31e0647fe00b66bf1a7f0f2406c07197c0e",
+      "bytes": 280
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/final/independent_seed20261203/epoch_1/METRICS.json": {
+      "sha256": "141b90336accbbd09dd0e7b89d3b3be889afde42c48c88288d62a28c9be391a8",
+      "bytes": 405
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/final/independent_seed20261203/epoch_1/VALIDATION_PREDICTIONS.json": {
+      "sha256": "6c45288a5e9d1444ab024fac905b02495e73426d74e22544bbf867e5f4811680",
+      "bytes": 12
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/final/independent_seed20261204/FIT_COMPLETE.json": {
+      "sha256": "5b25661b5c5529156955e7c5faba2fe772ff97819710232e733ca681ad7009b6",
+      "bytes": 92157
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/final/independent_seed20261204/FIT_CONTRACT.json": {
+      "sha256": "97afd539f57a5df4a0eec6cc639df9ab3612db4119c886848b8da466ab0ac8d4",
+      "bytes": 91206
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/final/independent_seed20261204/FIT_SEAL.json": {
+      "sha256": "302210274a5b1a2dbea271a4ddf901789e75138cf35f2098a5e9d6b7d85d5f23",
+      "bytes": 279
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/final/independent_seed20261204/epoch_1/EPOCH_SEAL.json": {
+      "sha256": "2cc48a8634eb888a585c2238bf34d06f94b8a97c5d44d27fd08bbd93634242a0",
+      "bytes": 280
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/final/independent_seed20261204/epoch_1/METRICS.json": {
+      "sha256": "b31eb5480f27a2e59e3cee8c261e28d54831060841770cafdad4644be07860bb",
+      "bytes": 406
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/final/independent_seed20261204/epoch_1/VALIDATION_PREDICTIONS.json": {
+      "sha256": "6c45288a5e9d1444ab024fac905b02495e73426d74e22544bbf867e5f4811680",
+      "bytes": 12
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/predictions/COVERAGE.json": {
+      "sha256": "eeef4005475fc3a600dd81f2aca15d74c92c1b3966380423469f26b36c9b76b4",
+      "bytes": 2927
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/predictions/FORECASTS.json": {
+      "sha256": "b276ef8203d1fc9c8d149bc8a4ee48262a6c6cf4a6e62b73a45defef139ffea6",
+      "bytes": 4928588
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/predictions/PREDICTION_SEAL.json": {
+      "sha256": "444ff3a55cab573d492ac4930aecf80507bd28389b26c81f6f7835c8947aea94",
+      "bytes": 380
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/report/PAPER_READY_SUMMARY.md": {
+      "sha256": "2e181c1c5cae6343356f27f442e06512e00b527af1ce2aa17b12b6137506ac95",
+      "bytes": 754
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/report/REPORT_SEAL.json": {
+      "sha256": "a1bf963b01f1a193918e791becbda188746816a3333ead8f0a20a2c33140fb95",
+      "bytes": 940
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/report/RESEARCHER_HANDOFF.md": {
+      "sha256": "da6a20e3a2bbefac11efb9ff912d7fa2818b203616e4868ad5c4a05582f293a0",
+      "bytes": 11583
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/report/RESULTS.md": {
+      "sha256": "ebc713a7f20529324b94cd6becf43dd7ae4e2e52413a8bf0334bc21518e43064",
+      "bytes": 10363
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/report/STATUS.json": {
+      "sha256": "1ec2a39c67d891e961781ae2a058e11c121c93cc50c7419d6c1ba8b64265faca",
+      "bytes": 538
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/report/figure1_generalization.pdf": {
+      "sha256": "14fe03a0f8016069b9daf34f03bcc83a4510dfeb8b8f5e32727366e1019343b8",
+      "bytes": 16099
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/report/figure1_generalization.png": {
+      "sha256": "96df1bbaef73eb4824b39f4bd6060cb4d62d7cd2059f8c3fae747d2d63680408",
+      "bytes": 92105
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/report/figure2_primary_tradeoffs.pdf": {
+      "sha256": "564ceb046392daab6d499e7e9ef02f275b6cd3bae38e7cfbd96c4a5d2ab0323a",
+      "bytes": 17580
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/report/figure2_primary_tradeoffs.png": {
+      "sha256": "ac756c0f9e9c049d6a3fc33b2911b9d636230eb5dc5740acf0094619026cef53",
+      "bytes": 85997
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/report/figure3_error_structure.pdf": {
+      "sha256": "de3e394e71e0eaa3418d5d178fe26e2aa31cbbfa7daab75a29647c58f929a562",
+      "bytes": 20274
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/report/figure3_error_structure.png": {
+      "sha256": "1395e6f7fc62c035f2fbb37b1ef706ae1e9d5264ebcff958b3288d3a9679ff89",
+      "bytes": 135964
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/SELECTION_SEAL.json": {
+      "sha256": "1d0179cf0da2542e644243d50c94a2791cdf831719ddd09803ccb4853bebf943",
+      "bytes": 2405
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/cross_fold0_lr1e-05/FIT_COMPLETE.json": {
+      "sha256": "f470dc0d82573e72e07903b02170009207a4b3908431a5c683287b5f415ecc3f",
+      "bytes": 93055
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/cross_fold0_lr1e-05/FIT_CONTRACT.json": {
+      "sha256": "34802d4d2fb57bc35aaa3c5682a8ac9a116ac0452b9d36c6af0a308fd0d0c37b",
+      "bytes": 91199
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/cross_fold0_lr1e-05/FIT_SEAL.json": {
+      "sha256": "4def03a4a610af89bcf82403c39f30fdc88c1ca7fc41a7eff350ba9cd3ed40d5",
+      "bytes": 465
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/cross_fold0_lr1e-05/epoch_1/EPOCH_SEAL.json": {
+      "sha256": "de9df43f2bd7927105973d50e0ec108122180e09ac11e3c47bc99be8a2783d1c",
+      "bytes": 280
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/cross_fold0_lr1e-05/epoch_1/METRICS.json": {
+      "sha256": "413c4e92bc7871be1b6d5e4ce2ee91e8406d5320dbc2b4605dcd0c7efbf303eb",
+      "bytes": 437
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/cross_fold0_lr1e-05/epoch_1/VALIDATION_PREDICTIONS.json": {
+      "sha256": "96d7509096f9a8ecd68f54febf3d13e434c2c0f707a04e1db436cd7a7725d4c2",
+      "bytes": 236936
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/cross_fold0_lr1e-05/epoch_2/EPOCH_SEAL.json": {
+      "sha256": "21076b2aae96371f2b39bd6655cb1eea934368b593bf634ae7faa9178ed69256",
+      "bytes": 280
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/cross_fold0_lr1e-05/epoch_2/METRICS.json": {
+      "sha256": "a0e585862748d1a5b8baf2a40fdc81aa846cafedd743b74af593520403ceddab",
+      "bytes": 437
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/cross_fold0_lr1e-05/epoch_2/VALIDATION_PREDICTIONS.json": {
+      "sha256": "9604ed84d715066886a0c8e7bc438bcb305da149a6260ed2dd2b6e0ae36f0dff",
+      "bytes": 237437
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/cross_fold0_lr1e-05/epoch_3/EPOCH_SEAL.json": {
+      "sha256": "15150b755846a2519670560fc1126a83a4dcbea16f29b8c1e61ad45acdd8e72c",
+      "bytes": 280
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/cross_fold0_lr1e-05/epoch_3/METRICS.json": {
+      "sha256": "fb588c4145895c158a02fe2b98392a08269788047ff700788b52cdde3a9065f3",
+      "bytes": 437
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/cross_fold0_lr1e-05/epoch_3/VALIDATION_PREDICTIONS.json": {
+      "sha256": "5e9fb16de0f3c900d32b93e15e858f7c39a74910614b945cb6280e21dac13e93",
+      "bytes": 235417
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/cross_fold0_lr3e-05/FIT_COMPLETE.json": {
+      "sha256": "e3755c2fe0111873806d78ebf073e47b58b8afaff6ffb009555413f17bf3f0a8",
+      "bytes": 93056
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/cross_fold0_lr3e-05/FIT_CONTRACT.json": {
+      "sha256": "d78565319a659fd88c217299c856606098cd11b55a5810c7c95c8b814098bbb2",
+      "bytes": 91199
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/cross_fold0_lr3e-05/FIT_SEAL.json": {
+      "sha256": "5bec5bffa384477edea6ce93f97e028261c4b3606eafaf212db092e6e2703d6e",
+      "bytes": 465
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/cross_fold0_lr3e-05/epoch_1/EPOCH_SEAL.json": {
+      "sha256": "88015428721e656bd21d7326b1a490d03f4f58aeb01372fb80e17dbf8516f192",
+      "bytes": 280
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/cross_fold0_lr3e-05/epoch_1/METRICS.json": {
+      "sha256": "0d37a2d7539c38e08b3f3218692af5c397578ee6bb4ad78197f11003b2c89a46",
+      "bytes": 439
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/cross_fold0_lr3e-05/epoch_1/VALIDATION_PREDICTIONS.json": {
+      "sha256": "2c66e5936ca177b5d60fff659a0ce6c680f6e411fab1c4794525e3525125299c",
+      "bytes": 233691
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/cross_fold0_lr3e-05/epoch_2/EPOCH_SEAL.json": {
+      "sha256": "873ccf7db72a80490612ae9532fb3505ec7e327160380cb44a11d227439ba2b5",
+      "bytes": 280
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/cross_fold0_lr3e-05/epoch_2/METRICS.json": {
+      "sha256": "88ef80caacd7e140681cebf15aa4916f410319b470a94a058557bb82a1a18812",
+      "bytes": 437
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/cross_fold0_lr3e-05/epoch_2/VALIDATION_PREDICTIONS.json": {
+      "sha256": "5bba29ed31c7173fc96fe7ca2cf3a8b639730da2a7e8005c5e86c9b27c6bc872",
+      "bytes": 226172
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/cross_fold0_lr3e-05/epoch_3/EPOCH_SEAL.json": {
+      "sha256": "1c0079c0e3f092cd6584d2e2d9c1190656967d3573d630b36de33dcffe4895a7",
+      "bytes": 280
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/cross_fold0_lr3e-05/epoch_3/METRICS.json": {
+      "sha256": "00785246030ecf003179cd44777f34ced88f86da9eded3e0af88391941d5d92d",
+      "bytes": 436
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/cross_fold0_lr3e-05/epoch_3/VALIDATION_PREDICTIONS.json": {
+      "sha256": "b6b090b26cb663363234703eb830394ce1a43de1358f1eb6bb7ee6059d72e390",
+      "bytes": 226763
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/cross_fold1_lr1e-05/FIT_COMPLETE.json": {
+      "sha256": "fb5b8bc3f904c5bfc8aacbf456c67a04e184302c302e88ea78a06970b9a4f321",
+      "bytes": 93061
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/cross_fold1_lr1e-05/FIT_CONTRACT.json": {
+      "sha256": "d66e7fb12afc07178189417c567a3a0baf4b49949705370967ebe9d88ee7745d",
+      "bytes": 91199
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/cross_fold1_lr1e-05/FIT_SEAL.json": {
+      "sha256": "f15a0f757be586712960bc6d18d80be7b2380150f7f18757c9fe3b4879c95e9d",
+      "bytes": 465
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/cross_fold1_lr1e-05/epoch_1/EPOCH_SEAL.json": {
+      "sha256": "ab7fd9663fdcf57beb2c030fafb614df1cd85d5ebef62f63d308eee770730d86",
+      "bytes": 280
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/cross_fold1_lr1e-05/epoch_1/METRICS.json": {
+      "sha256": "fb03618f78d9ca999d35bd5240ae867a7bd4cff56b4a4cacb8ddd4c470243c7f",
+      "bytes": 439
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/cross_fold1_lr1e-05/epoch_1/VALIDATION_PREDICTIONS.json": {
+      "sha256": "62030beb8c17157ba4772df306f85c2e9efe013dac8da9b86a1c5fb327ec6680",
+      "bytes": 232077
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/cross_fold1_lr1e-05/epoch_2/EPOCH_SEAL.json": {
+      "sha256": "6b0f4231fab34b9f7a8e776e877da4083daba3117f0b3465f65ff578e6029e6c",
+      "bytes": 280
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/cross_fold1_lr1e-05/epoch_2/METRICS.json": {
+      "sha256": "1210279669171c166bdf782c9c47233dd6b1b36b4ea0b91e1919c1053ec589cf",
+      "bytes": 438
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/cross_fold1_lr1e-05/epoch_2/VALIDATION_PREDICTIONS.json": {
+      "sha256": "a63d004ce52d2fcae72fc58e3d8b4c7dc95672ece3f64cf791c460f8a19ef469",
+      "bytes": 229099
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/cross_fold1_lr1e-05/epoch_3/EPOCH_SEAL.json": {
+      "sha256": "a2b1cecccd1c5eade78594170ae40fc9b460271fdfca4788b3bf5181828f7d74",
+      "bytes": 280
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/cross_fold1_lr1e-05/epoch_3/METRICS.json": {
+      "sha256": "c595596387ca9c6f6c33030cc182f2cb2fc5fc0ed99983fb4fc0ad9525f74427",
+      "bytes": 440
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/cross_fold1_lr1e-05/epoch_3/VALIDATION_PREDICTIONS.json": {
+      "sha256": "aad078970f063811320644ba23fdf924b19ba2f0c4b7354bcbf53043e2c5715d",
+      "bytes": 227275
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/cross_fold1_lr3e-05/FIT_COMPLETE.json": {
+      "sha256": "80cd663c847c599895ddee1e9cb2cb56111e04c218af3c0142bf81f62b83199b",
+      "bytes": 93058
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/cross_fold1_lr3e-05/FIT_CONTRACT.json": {
+      "sha256": "afbcaaecf4bbc642a4313b3b6ba47f98f7ab3edafebb45cb29463b4fb4ded5d2",
+      "bytes": 91199
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/cross_fold1_lr3e-05/FIT_SEAL.json": {
+      "sha256": "3c6da3a4ef3dd872f87fbefd12093995d685624348409a95bb069a32dba01680",
+      "bytes": 465
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/cross_fold1_lr3e-05/epoch_1/EPOCH_SEAL.json": {
+      "sha256": "c4b800ad58deea844dfe05a4ab006176438fb40cfcb51c9f89dcdb07a6959de8",
+      "bytes": 280
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/cross_fold1_lr3e-05/epoch_1/METRICS.json": {
+      "sha256": "239673a16d9cf5a59812ca00c0aa02b705706aa3d842aa3d24dcc71a92278add",
+      "bytes": 436
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/cross_fold1_lr3e-05/epoch_1/VALIDATION_PREDICTIONS.json": {
+      "sha256": "582bc014d02b96065a81885457249cd688cac3be65145bcb63d69f38b5f11eff",
+      "bytes": 231578
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/cross_fold1_lr3e-05/epoch_2/EPOCH_SEAL.json": {
+      "sha256": "e915646e1b6b49c45a46872f4b30d92924c702f37cfab77dd71315dfe162c392",
+      "bytes": 280
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/cross_fold1_lr3e-05/epoch_2/METRICS.json": {
+      "sha256": "161a145128297481d3018e4cb553b3c1f8be6b4510166b8b3ee6339a51c0b410",
+      "bytes": 439
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/cross_fold1_lr3e-05/epoch_2/VALIDATION_PREDICTIONS.json": {
+      "sha256": "e982e7006f55ab29bef58a93545928d5a39da67c25b646ff32e0bf81ecc671c0",
+      "bytes": 224506
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/cross_fold1_lr3e-05/epoch_3/EPOCH_SEAL.json": {
+      "sha256": "cc905069fc259ec304803fa0fc8d9ab6b072baa35b2735ee68161bd137936af9",
+      "bytes": 280
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/cross_fold1_lr3e-05/epoch_3/METRICS.json": {
+      "sha256": "9d2ac809b21a844117129c7052f5fbd73a0cbbef9f6f853deac3498f98316e49",
+      "bytes": 439
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/cross_fold1_lr3e-05/epoch_3/VALIDATION_PREDICTIONS.json": {
+      "sha256": "000351a8587cb15dac6c30406bb0574f8ef8040d5c86d4d2a1edafc128ac7326",
+      "bytes": 222982
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/cross_fold2_lr1e-05/FIT_COMPLETE.json": {
+      "sha256": "0519598a487e2d303af61cee0f0a033cfd3d28696d304e72c42a7a46f307b777",
+      "bytes": 93058
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/cross_fold2_lr1e-05/FIT_CONTRACT.json": {
+      "sha256": "5c716967f4261f57317363e9da9284b794a9d251fe30d95f0f2ddea7160d64c2",
+      "bytes": 91199
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/cross_fold2_lr1e-05/FIT_SEAL.json": {
+      "sha256": "46ddc923f7e8f3f04673520878a59fad5f380cb655ded0ec61b7c7fe895350aa",
+      "bytes": 465
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/cross_fold2_lr1e-05/epoch_1/EPOCH_SEAL.json": {
+      "sha256": "0fffac254f9877fb08741beb7523b007b2e356779855eccf43b77f7d174e1210",
+      "bytes": 280
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/cross_fold2_lr1e-05/epoch_1/METRICS.json": {
+      "sha256": "82d03dd639b1040d5ae1af2cf36771aaf4f8e951a9bfb1bc989e3fa54923450e",
+      "bytes": 436
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/cross_fold2_lr1e-05/epoch_1/VALIDATION_PREDICTIONS.json": {
+      "sha256": "841039b1cb8fb528eb6f41f0808939ce760cc2ea77a2fd6061af2115fb338074",
+      "bytes": 242194
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/cross_fold2_lr1e-05/epoch_2/EPOCH_SEAL.json": {
+      "sha256": "f21c8c2f8c6b45af89c4be3937f019a57bbd442b99cbb7d31ee3ee38225dc91c",
+      "bytes": 280
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/cross_fold2_lr1e-05/epoch_2/METRICS.json": {
+      "sha256": "55137949563bab2366d1ab242a2d58ed730a03022856ddb602968cf923eec81d",
+      "bytes": 440
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/cross_fold2_lr1e-05/epoch_2/VALIDATION_PREDICTIONS.json": {
+      "sha256": "52eb57b0dcc636ca681dfb00ae0f5423acf43d8a6f96d10e06401a834dd9ad21",
+      "bytes": 245295
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/cross_fold2_lr1e-05/epoch_3/EPOCH_SEAL.json": {
+      "sha256": "d81acdc4ac16fddd4172e5eb399fc086ac87138ff27a4d6eeed45315ec7432e8",
+      "bytes": 280
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/cross_fold2_lr1e-05/epoch_3/METRICS.json": {
+      "sha256": "13faf5c3cc02037d79b9c506bbd8fdbc1fa406fec5f95ac3f5cc6a793ea2ccf9",
+      "bytes": 438
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/cross_fold2_lr1e-05/epoch_3/VALIDATION_PREDICTIONS.json": {
+      "sha256": "639e5a99fdbe96b5feed5a9b63995160840863447d091a32ce6e40acdab03aa7",
+      "bytes": 243751
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/cross_fold2_lr3e-05/FIT_COMPLETE.json": {
+      "sha256": "b2053cf0a337ef8eca299c122ae3fb5d7a4d731a9d94a205e06bfe8c5360ab0c",
+      "bytes": 93058
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/cross_fold2_lr3e-05/FIT_CONTRACT.json": {
+      "sha256": "e404bf701f05b7d58851d493f48d98b89eff89f73491372be4a50a40dd7abc89",
+      "bytes": 91199
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/cross_fold2_lr3e-05/FIT_SEAL.json": {
+      "sha256": "b4c5b41b5467427a152d8b4614a0dd9ed41f51abb72edf13bee02ba8a71d3b5e",
+      "bytes": 465
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/cross_fold2_lr3e-05/epoch_1/EPOCH_SEAL.json": {
+      "sha256": "e78ff1b61fb66ea8d3a0140f1d61084a1dafcea9583b1fe282daa8cf3fa704f3",
+      "bytes": 280
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/cross_fold2_lr3e-05/epoch_1/METRICS.json": {
+      "sha256": "97b0127df9bb6dc6e8161b82e66c2afcaa23ea2faec0622040d3f165384599db",
+      "bytes": 438
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/cross_fold2_lr3e-05/epoch_1/VALIDATION_PREDICTIONS.json": {
+      "sha256": "84fba3c55d9cc0ca0ef439a62c80faf5be1d3325af30bedd2dc459e0036af1c3",
+      "bytes": 238019
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/cross_fold2_lr3e-05/epoch_2/EPOCH_SEAL.json": {
+      "sha256": "925ef32fabfbb00e38d175a5dac3dc72a4f7134b677bf6e255523acbf1ee4d53",
+      "bytes": 280
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/cross_fold2_lr3e-05/epoch_2/METRICS.json": {
+      "sha256": "1bb65b108550217638ed04e403364db28bbed86679e19456c87cc1c7f7d8fce0",
+      "bytes": 437
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/cross_fold2_lr3e-05/epoch_2/VALIDATION_PREDICTIONS.json": {
+      "sha256": "4e9cad70472b950942630165a53b7d8c1c28e370cfc5e0d9f606a5b32d4d2e27",
+      "bytes": 237243
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/cross_fold2_lr3e-05/epoch_3/EPOCH_SEAL.json": {
+      "sha256": "b7cea0651d9a071102ca73c541b3905eca0df268acd10eba90bbdd590c11f496",
+      "bytes": 280
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/cross_fold2_lr3e-05/epoch_3/METRICS.json": {
+      "sha256": "7b9cbb96f22790f127e7568e0050ef19681e245a01fc88848a43caadcb8caef0",
+      "bytes": 439
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/cross_fold2_lr3e-05/epoch_3/VALIDATION_PREDICTIONS.json": {
+      "sha256": "01e8536bf35a727b303c300e658af9458138b6999a276ac08a18631e156f4ad8",
+      "bytes": 237615
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/cross_fold3_lr1e-05/FIT_COMPLETE.json": {
+      "sha256": "f0916c1ee3736d0be74bd4b709c94d204cbffbca12200bc0f1b076cbd6d0cbf5",
+      "bytes": 93054
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/cross_fold3_lr1e-05/FIT_CONTRACT.json": {
+      "sha256": "1519b011803fab7eac5939c6f91666afbb0b93bd5d05ed499a0b43ce30cd59cc",
+      "bytes": 91199
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/cross_fold3_lr1e-05/FIT_SEAL.json": {
+      "sha256": "34d429ad0c1a49666b1eeea02e375ffbd86855b2bcf6afce7e1a8fcde24cf19d",
+      "bytes": 465
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/cross_fold3_lr1e-05/epoch_1/EPOCH_SEAL.json": {
+      "sha256": "106b7aa5cf426f3d151110cbf587138badd7fe875fb463f380bb433464c96432",
+      "bytes": 280
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/cross_fold3_lr1e-05/epoch_1/METRICS.json": {
+      "sha256": "ae69aa4ead2017bc9934c75f6b0e1cc679a0d2be04e818aa844fe163daa805ef",
+      "bytes": 438
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/cross_fold3_lr1e-05/epoch_1/VALIDATION_PREDICTIONS.json": {
+      "sha256": "d588808b8bef524e1cb114ec3ae2e30265d5b23f15300c2234f1b0600132d27f",
+      "bytes": 226651
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/cross_fold3_lr1e-05/epoch_2/EPOCH_SEAL.json": {
+      "sha256": "b7f34e93b458e51a1e612d830ea844eb8374cb83ef8115d6dc2ded8b02e6d104",
+      "bytes": 280
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/cross_fold3_lr1e-05/epoch_2/METRICS.json": {
+      "sha256": "437d4daeb835293cf1dd5362c76b4df1a466e82b7113e8692ddd198a1e991373",
+      "bytes": 436
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/cross_fold3_lr1e-05/epoch_2/VALIDATION_PREDICTIONS.json": {
+      "sha256": "0f997fea868f57d0f5fb88095540cac5ce394bfd632403241b3f365270e282af",
+      "bytes": 228753
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/cross_fold3_lr1e-05/epoch_3/EPOCH_SEAL.json": {
+      "sha256": "4fbb8b4a43e546419a5af7fdc4701fe0876ac4661ff6a856ae3f87862b86ded1",
+      "bytes": 280
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/cross_fold3_lr1e-05/epoch_3/METRICS.json": {
+      "sha256": "3c6cce8a4de7667a1eac5e68324c9c07e93022608fe4cef2f6fd5d6febd67223",
+      "bytes": 436
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/cross_fold3_lr1e-05/epoch_3/VALIDATION_PREDICTIONS.json": {
+      "sha256": "dfce071f73366791f31d48071cbaae3765ccc76f080b01e7ac257d70f2464c99",
+      "bytes": 226570
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/cross_fold3_lr3e-05/FIT_COMPLETE.json": {
+      "sha256": "714c2c7d5e9ae93077a769a25ba7822443077e47d4e10b7e9f268eed49e000cb",
+      "bytes": 93053
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/cross_fold3_lr3e-05/FIT_CONTRACT.json": {
+      "sha256": "d55cad58a10043a85a1d39f97156c7e95f214e911e51d4b5ef632a882e01d653",
+      "bytes": 91199
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/cross_fold3_lr3e-05/FIT_SEAL.json": {
+      "sha256": "06c7c7a6f670669f4cce82aeb66095c41cbba7bac950d13210a17cc1791ba642",
+      "bytes": 465
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/cross_fold3_lr3e-05/epoch_1/EPOCH_SEAL.json": {
+      "sha256": "7dabb3de3c78edfbcdc3944a1829c76e3c1502ac114f4411abfc727a0b205f6c",
+      "bytes": 280
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/cross_fold3_lr3e-05/epoch_1/METRICS.json": {
+      "sha256": "72f47a47f64a3ce8a3f2e316d483348ebfafdf781b5946578385c76e119c8465",
+      "bytes": 436
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/cross_fold3_lr3e-05/epoch_1/VALIDATION_PREDICTIONS.json": {
+      "sha256": "4d6d3dedb1228473732ede5d7943cefd9fca8cce0fb854638b1e688485229875",
+      "bytes": 228054
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/cross_fold3_lr3e-05/epoch_2/EPOCH_SEAL.json": {
+      "sha256": "23179dce2f9fb2316514d4989daf69521b4103fb1f557b98861bbc2bc4bdc287",
+      "bytes": 280
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/cross_fold3_lr3e-05/epoch_2/METRICS.json": {
+      "sha256": "48d77e2a13dcc431b66bbe04fcc21aaf0d094fee6abd18377400f979c7c832dd",
+      "bytes": 436
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/cross_fold3_lr3e-05/epoch_2/VALIDATION_PREDICTIONS.json": {
+      "sha256": "3382d1944364ac57424319ceec220063be62c804c4dff925b015aa96293290b3",
+      "bytes": 230001
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/cross_fold3_lr3e-05/epoch_3/EPOCH_SEAL.json": {
+      "sha256": "06321f3b9b6e271cfb4b263025926574da7fff3ed6839d6b74a92773d45684b7",
+      "bytes": 280
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/cross_fold3_lr3e-05/epoch_3/METRICS.json": {
+      "sha256": "611d2ae4742d66f516806efe478a2dbcfe19426fe23d267f29db4e4bd31f8713",
+      "bytes": 437
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/cross_fold3_lr3e-05/epoch_3/VALIDATION_PREDICTIONS.json": {
+      "sha256": "890bad3b76d3d8324d4339f4d22d98496ebb9f437e7b1fce296ad0cf995a4a11",
+      "bytes": 225567
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/cross_fold4_lr1e-05/FIT_COMPLETE.json": {
+      "sha256": "5bfab7f9de6424f63f46ced7b888bfa91c300a097fee3a15144ba7d36c715bc0",
+      "bytes": 93056
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/cross_fold4_lr1e-05/FIT_CONTRACT.json": {
+      "sha256": "33be5440811a76d5ba58d34712480527996820939fac955d39af5f573666d5d7",
+      "bytes": 91199
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/cross_fold4_lr1e-05/FIT_SEAL.json": {
+      "sha256": "c1e085d27b24d229615cd11de89e3c5eb49640a669e7c9198d3db8f9d151d188",
+      "bytes": 465
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/cross_fold4_lr1e-05/epoch_1/EPOCH_SEAL.json": {
+      "sha256": "4ef114122761f3dc30df3dc7bee63eed0c0d5a3cf372cb2ba92e450019431347",
+      "bytes": 280
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/cross_fold4_lr1e-05/epoch_1/METRICS.json": {
+      "sha256": "5cd99413dd022d310eb2d78b3167f9b56ccefc8c785f0e526a821c8d89370f5d",
+      "bytes": 439
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/cross_fold4_lr1e-05/epoch_1/VALIDATION_PREDICTIONS.json": {
+      "sha256": "0e82a6167b5fc5e65f6d6febae55624f67dfb0ddc28566cbf04f8337740a6a73",
+      "bytes": 230157
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/cross_fold4_lr1e-05/epoch_2/EPOCH_SEAL.json": {
+      "sha256": "9a758ea7d6443214f60d5625501ebdce4e75112208788a723786dbf8776a10fa",
+      "bytes": 280
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/cross_fold4_lr1e-05/epoch_2/METRICS.json": {
+      "sha256": "92b4dec3be417bf25e4cf5a5247a2ad370f27c038f84b9aa10ceb636505afe19",
+      "bytes": 438
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/cross_fold4_lr1e-05/epoch_2/VALIDATION_PREDICTIONS.json": {
+      "sha256": "994a7f536735498ff69adcd32de7b7be3258b8571451fc987abf95d293862841",
+      "bytes": 234319
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/cross_fold4_lr1e-05/epoch_3/EPOCH_SEAL.json": {
+      "sha256": "566702ea882486abfa103e38fd9ee5c4e224da68484275d29962cb2bd62467b2",
+      "bytes": 280
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/cross_fold4_lr1e-05/epoch_3/METRICS.json": {
+      "sha256": "a02a407a70750828dc2522a0b70b83f85a4bd0ad72cf39aa513907ee1d6821a5",
+      "bytes": 435
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/cross_fold4_lr1e-05/epoch_3/VALIDATION_PREDICTIONS.json": {
+      "sha256": "e1d771fa221ca3cbce69d0e5fafe8e960a1e4c5d266b9568351b3c067b403fc2",
+      "bytes": 231524
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/cross_fold4_lr3e-05/FIT_COMPLETE.json": {
+      "sha256": "85a2c3ae6f2d149f1855eff7a6522e3c65a7929060d3f737e2d3a08dc48371bd",
+      "bytes": 93056
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/cross_fold4_lr3e-05/FIT_CONTRACT.json": {
+      "sha256": "e865fe506fb6689621e625188d2bf1c7038811264e252f9905d321a8c599f019",
+      "bytes": 91199
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/cross_fold4_lr3e-05/FIT_SEAL.json": {
+      "sha256": "16fb0714a7f2098aba633f5aea5e397541bf2f9b558d260df970ee3bf9afd94b",
+      "bytes": 465
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/cross_fold4_lr3e-05/epoch_1/EPOCH_SEAL.json": {
+      "sha256": "678d876dd8103f9360204977dd310c1ed20d52cbcf0f8d576f9e2dcea20d3961",
+      "bytes": 280
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/cross_fold4_lr3e-05/epoch_1/METRICS.json": {
+      "sha256": "5f03f003d85ae4f5ebd10fabf1228245b39ee056c3469baf77a8b73618525805",
+      "bytes": 439
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/cross_fold4_lr3e-05/epoch_1/VALIDATION_PREDICTIONS.json": {
+      "sha256": "bf1ba09e1de5122ce725115a72b907fd519ab3117ceaab30d31d4b5c46b6daac",
+      "bytes": 229966
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/cross_fold4_lr3e-05/epoch_2/EPOCH_SEAL.json": {
+      "sha256": "aaea6800aa1e17d7b4d18891ee9217501f41b3d81360bfb52107f1f28a786860",
+      "bytes": 280
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/cross_fold4_lr3e-05/epoch_2/METRICS.json": {
+      "sha256": "24fa35b4aad4f8006875da59b2d30f656afd1c7a7e8562a30cff3fe2d63fa3d7",
+      "bytes": 436
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/cross_fold4_lr3e-05/epoch_2/VALIDATION_PREDICTIONS.json": {
+      "sha256": "92a3021ca1ab379bad51c8fa069d95f2f106dd1bc256a2f70adf1bf22b8132ba",
+      "bytes": 230807
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/cross_fold4_lr3e-05/epoch_3/EPOCH_SEAL.json": {
+      "sha256": "ac4408cd858b6defe0218aea5e7d54e28ec296910ef013a4af26afb98e64bc82",
+      "bytes": 280
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/cross_fold4_lr3e-05/epoch_3/METRICS.json": {
+      "sha256": "49dfe2881c8452535b8324136632290eb96e44c4449ecfa89e34644993d0f5ff",
+      "bytes": 437
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/cross_fold4_lr3e-05/epoch_3/VALIDATION_PREDICTIONS.json": {
+      "sha256": "8b35b3f6c32b0cef251edeb6dc2648499f6a71c8db5fddff670b8047ecb8e406",
+      "bytes": 229787
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/fold_metrics.csv": {
+      "sha256": "88e607e5924d99c7e5f8a377da72a89f353af890ab953f32aa6aa16544b86c40",
+      "bytes": 11265
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/independent_fold0_lr1e-05/FIT_COMPLETE.json": {
+      "sha256": "55266f8f5c4ef853c23394b7e9e64bb8e7007edf4873e327203342d2fe151b32",
+      "bytes": 93066
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/independent_fold0_lr1e-05/FIT_CONTRACT.json": {
+      "sha256": "eea7d4ef6489d5f2573f0d4cbafd80e347736af972f2d2e3835cd47f557450d8",
+      "bytes": 91205
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/independent_fold0_lr1e-05/FIT_SEAL.json": {
+      "sha256": "d404b1b7c41d877c8a606442962fef722f5bb36fababaf3701bc8e1c75ae890b",
+      "bytes": 465
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/independent_fold0_lr1e-05/epoch_1/EPOCH_SEAL.json": {
+      "sha256": "87839fcb88b204f18091473471ea282728e5ffc07998f672c384c7677a5ada95",
+      "bytes": 280
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/independent_fold0_lr1e-05/epoch_1/METRICS.json": {
+      "sha256": "aa0ba694a1e575a8c88a6c189a65d802f19ca410e33954a9231809cf844a042b",
+      "bytes": 438
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/independent_fold0_lr1e-05/epoch_1/VALIDATION_PREDICTIONS.json": {
+      "sha256": "007fda3b2ff8e8e35ecef0855ea6ab6ca0cc3513433ed096631aa43c43e29d7f",
+      "bytes": 376761
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/independent_fold0_lr1e-05/epoch_2/EPOCH_SEAL.json": {
+      "sha256": "660ead33ac167f893094b7db318bf9c706cdb259ff319c911c9fdd6a300a1167",
+      "bytes": 280
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/independent_fold0_lr1e-05/epoch_2/METRICS.json": {
+      "sha256": "e96e5dd2117c04d3592aa9c96fd7211e13eb8f20bc3a3b90ddfb4de9eac72cc0",
+      "bytes": 440
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/independent_fold0_lr1e-05/epoch_2/VALIDATION_PREDICTIONS.json": {
+      "sha256": "888e88cfc9eb22428fee062de9492875e3c9a39b405de2621387d81df13fb89e",
+      "bytes": 376355
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/independent_fold0_lr1e-05/epoch_3/EPOCH_SEAL.json": {
+      "sha256": "d590e159a566614ffea7332a26f110cf0d02342943521e3b7949eed5e2616512",
+      "bytes": 280
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/independent_fold0_lr1e-05/epoch_3/METRICS.json": {
+      "sha256": "6fa6370b6b86df678ac751120e1206216722851aa2f0baa9cec2fa72c98b1286",
+      "bytes": 438
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/independent_fold0_lr1e-05/epoch_3/VALIDATION_PREDICTIONS.json": {
+      "sha256": "e527381167d6634f8c50d336df89d18d2c6c53245021b591da8dce6164d63d74",
+      "bytes": 368940
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/independent_fold0_lr3e-05/FIT_COMPLETE.json": {
+      "sha256": "7791b33d598bc289afee338696ee94d9fe93b8ee7c2e4e8b9adc6ce8b648cb5d",
+      "bytes": 93063
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/independent_fold0_lr3e-05/FIT_CONTRACT.json": {
+      "sha256": "984ef80e8bbb4018b77444a64f99afe169e8a6a62563d8c60486b078ff67fa58",
+      "bytes": 91205
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/independent_fold0_lr3e-05/FIT_SEAL.json": {
+      "sha256": "1ae54f8502d2423f084c18264eeb3012180b86ff1fa6f30878ab8e45d4fad6ff",
+      "bytes": 465
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/independent_fold0_lr3e-05/epoch_1/EPOCH_SEAL.json": {
+      "sha256": "77aa5386fec8a9615362e8086ffbd56f814392921f6af109bcc153fa52a918c8",
+      "bytes": 280
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/independent_fold0_lr3e-05/epoch_1/METRICS.json": {
+      "sha256": "04b23acd4967fbeb65643c6c2e88cc8098dc185753b0a82f9c8c0caa91fc2f80",
+      "bytes": 440
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/independent_fold0_lr3e-05/epoch_1/VALIDATION_PREDICTIONS.json": {
+      "sha256": "e7f9b12f6d1241fdb33247ef15eabd8e2b677aea4ccedd677c4a3bce5ca2b6d7",
+      "bytes": 362966
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/independent_fold0_lr3e-05/epoch_2/EPOCH_SEAL.json": {
+      "sha256": "98b9372cbba8575ceb2131bb602f9ba5ad71c0459728c852ced948d0aa7954a3",
+      "bytes": 280
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/independent_fold0_lr3e-05/epoch_2/METRICS.json": {
+      "sha256": "c2f1b5a25fbaa4032f4ab61371bdd0a915c4332527968e35581c90d479be79c6",
+      "bytes": 439
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/independent_fold0_lr3e-05/epoch_2/VALIDATION_PREDICTIONS.json": {
+      "sha256": "c71e794e7d8eb48cf23dfe244b0ee15b2e6ee951dff36b6b725ea08693cb186f",
+      "bytes": 366962
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/independent_fold0_lr3e-05/epoch_3/EPOCH_SEAL.json": {
+      "sha256": "ffc604471da793f5b394839844cf014c3bda968ddc65074c10792049589e19da",
+      "bytes": 280
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/independent_fold0_lr3e-05/epoch_3/METRICS.json": {
+      "sha256": "8f960e3a4d27ef1ce3464d78e794d42e4dae247908896c7dd1daa55338a01d73",
+      "bytes": 434
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/independent_fold0_lr3e-05/epoch_3/VALIDATION_PREDICTIONS.json": {
+      "sha256": "ec515da903a320d2b90c732994d327e9cbbaac1824bf6a5fc7847c7edc83888c",
+      "bytes": 368689
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/independent_fold1_lr1e-05/FIT_COMPLETE.json": {
+      "sha256": "39f34e61899b96c96013c240e5e5141f6e6e252927ec956962cd40f29cf61886",
+      "bytes": 93061
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/independent_fold1_lr1e-05/FIT_CONTRACT.json": {
+      "sha256": "8e2eeb70ac9a6391a8e77fb30f4694d533fee206e37bfd430846aa94e4ebef32",
+      "bytes": 91205
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/independent_fold1_lr1e-05/FIT_SEAL.json": {
+      "sha256": "833d1b221c374f501d35609677cec5cd50649684d90e49ed774c567616e93c27",
+      "bytes": 465
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/independent_fold1_lr1e-05/epoch_1/EPOCH_SEAL.json": {
+      "sha256": "66cdb396564dbb39d46050f2b032c25af5f4170916e804f332b144526d710c6a",
+      "bytes": 280
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/independent_fold1_lr1e-05/epoch_1/METRICS.json": {
+      "sha256": "c47b2d7885c7e4de327018640eb9fe378e102163ef18c5191de8a2781d4901df",
+      "bytes": 438
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/independent_fold1_lr1e-05/epoch_1/VALIDATION_PREDICTIONS.json": {
+      "sha256": "b162e4250efa6a9b8a9a327b03d30909985cbd8b9a9fa547694d239334de902b",
+      "bytes": 351221
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/independent_fold1_lr1e-05/epoch_2/EPOCH_SEAL.json": {
+      "sha256": "ba40997b94cbd913ac0b76fdaac3ca7666ed94a450098c25565f7c0c5950dc32",
+      "bytes": 280
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/independent_fold1_lr1e-05/epoch_2/METRICS.json": {
+      "sha256": "3cce191e8e6fa6ff1cded909608850e25e78b7e5cc2c2647fddfd5f3df88ff66",
+      "bytes": 438
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/independent_fold1_lr1e-05/epoch_2/VALIDATION_PREDICTIONS.json": {
+      "sha256": "02be3521f70a1cb05c8fd0fef11ab8f76995c33f88b3a82ee23969106b6a6e04",
+      "bytes": 357584
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/independent_fold1_lr1e-05/epoch_3/EPOCH_SEAL.json": {
+      "sha256": "680322991141d5c4e60d19c73c5b97f6e7a6aa44e64806f202bc79f050efb9b6",
+      "bytes": 280
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/independent_fold1_lr1e-05/epoch_3/METRICS.json": {
+      "sha256": "4ab8d5bd9f550b7b9fdfc6ff2c276b695a8de64c5942569f84b52990932ed2b8",
+      "bytes": 435
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/independent_fold1_lr1e-05/epoch_3/VALIDATION_PREDICTIONS.json": {
+      "sha256": "d7e54c39847f81a7d4faf278634a08e1cfd1e555536bc9ad179567a2a273901c",
+      "bytes": 347534
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/independent_fold1_lr3e-05/FIT_COMPLETE.json": {
+      "sha256": "30e53af6fded847055db1cbafae92142be0845aaf3f1c3623c9f640ec0e85422",
+      "bytes": 93063
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/independent_fold1_lr3e-05/FIT_CONTRACT.json": {
+      "sha256": "2479ef903de8c8de5efd11cf24c8fed3eb83fcd9c47867f3a09a92a4221655a8",
+      "bytes": 91205
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/independent_fold1_lr3e-05/FIT_SEAL.json": {
+      "sha256": "1ccbcf1dda1ff828cf8607087a7125961c8dff51a9cb905dfd99b46f43c159ab",
+      "bytes": 465
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/independent_fold1_lr3e-05/epoch_1/EPOCH_SEAL.json": {
+      "sha256": "1aa045b8cdef44bcdfdde463a223af8d3bd879829f28d11cd1cf9f0859d34870",
+      "bytes": 280
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/independent_fold1_lr3e-05/epoch_1/METRICS.json": {
+      "sha256": "ff2a3b5b138dca84791aca15dae2fc8f1d0448dea4b4c1f18aa23cb4fb4b40ce",
+      "bytes": 439
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/independent_fold1_lr3e-05/epoch_1/VALIDATION_PREDICTIONS.json": {
+      "sha256": "ba66c6daf2d54d79fb0b1855d0cc4a3ea7e9cd0b7af5ea8e092b5d0a30bd077f",
+      "bytes": 355394
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/independent_fold1_lr3e-05/epoch_2/EPOCH_SEAL.json": {
+      "sha256": "43df4e63ad62a10b37ee24fb61ce24b8e239e3009ac9e1d509663bce238c1621",
+      "bytes": 280
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/independent_fold1_lr3e-05/epoch_2/METRICS.json": {
+      "sha256": "98c4601ec71f15fc2de0af964b7341e8755e4426b82e3ea09671e770dc2ca87a",
+      "bytes": 436
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/independent_fold1_lr3e-05/epoch_2/VALIDATION_PREDICTIONS.json": {
+      "sha256": "daa7d96714fbb7c9d78b8e2c6d61faaf2d91f4cc7eff70c5f5d0d9913bcdb184",
+      "bytes": 351966
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/independent_fold1_lr3e-05/epoch_3/EPOCH_SEAL.json": {
+      "sha256": "992163e8532d3b521aaa46f7edcf9f5d9d13ca29c34b30faef15bc0f82f90409",
+      "bytes": 280
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/independent_fold1_lr3e-05/epoch_3/METRICS.json": {
+      "sha256": "74bb2cc97f3168691d0c136a6b05f6b137027569dabdfaa357ba933806925ae4",
+      "bytes": 438
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/independent_fold1_lr3e-05/epoch_3/VALIDATION_PREDICTIONS.json": {
+      "sha256": "c30e72e52ba7bbce60623f8eab7e32e72e33cfd627982dd882378ecc79227e17",
+      "bytes": 348306
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/independent_fold2_lr1e-05/FIT_COMPLETE.json": {
+      "sha256": "db798f70389109c0a5219d33aaf10f6e26341d0b9744d20ec006898c5c0db66e",
+      "bytes": 93064
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/independent_fold2_lr1e-05/FIT_CONTRACT.json": {
+      "sha256": "d10d9f70ae0e73b36d44e96817abd18dc6a8f65539ed784bfd3b1bbf0c45ba64",
+      "bytes": 91205
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/independent_fold2_lr1e-05/FIT_SEAL.json": {
+      "sha256": "d268e8e6316fe66fa991cf88b08d1677b3d8b3e64adba680c838f8eed09b6829",
+      "bytes": 465
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/independent_fold2_lr1e-05/epoch_1/EPOCH_SEAL.json": {
+      "sha256": "f2fb9db794e9317a94b10e6bf351c7060b18dc1b06c9a6e3805c80e660411318",
+      "bytes": 280
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/independent_fold2_lr1e-05/epoch_1/METRICS.json": {
+      "sha256": "519a0f8fd36361da168282552d3034602c82dda70a3459bb74d278c679f0dede",
+      "bytes": 438
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/independent_fold2_lr1e-05/epoch_1/VALIDATION_PREDICTIONS.json": {
+      "sha256": "c5b30aa488bd4aa6a8443de14abf8eb9474199ee434d8592db92bc5739f2be46",
+      "bytes": 392145
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/independent_fold2_lr1e-05/epoch_2/EPOCH_SEAL.json": {
+      "sha256": "ecedfece2a5a6b946e96769b9d173629a2556d0bb8f0dadad7e71c9205c97b75",
+      "bytes": 280
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/independent_fold2_lr1e-05/epoch_2/METRICS.json": {
+      "sha256": "80a4d7539fb467ba1e9b84615bf99169736f16a20769a52da84a8e4f374855b5",
+      "bytes": 437
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/independent_fold2_lr1e-05/epoch_2/VALIDATION_PREDICTIONS.json": {
+      "sha256": "8f01085616d0e6f390a719677dadb2b00fb4b63834b74283606b178e1246c4a4",
+      "bytes": 385280
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/independent_fold2_lr1e-05/epoch_3/EPOCH_SEAL.json": {
+      "sha256": "7e26e6d5ea528da7c71e9f48bb1edf3cd1269783fc4195d4a4f5cc814ed019da",
+      "bytes": 280
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/independent_fold2_lr1e-05/epoch_3/METRICS.json": {
+      "sha256": "4958afd1ad8db0a84bef15fbbbb7dae7fe752755bd4c1afffeeaf1899830429c",
+      "bytes": 439
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/independent_fold2_lr1e-05/epoch_3/VALIDATION_PREDICTIONS.json": {
+      "sha256": "b666f88332583d8f089d016e1c065062e1d274dbd18d65bcb817fc5fd0bda6fd",
+      "bytes": 383327
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/independent_fold2_lr3e-05/FIT_COMPLETE.json": {
+      "sha256": "01bab8022269cc9aee3698dfc86805fbf146f1b899d647d993c9c919e4b7d1cf",
+      "bytes": 93063
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/independent_fold2_lr3e-05/FIT_CONTRACT.json": {
+      "sha256": "9b841945a237b0440dd17983259b9b61d213e3d3b276beb68edaf13d261849f9",
+      "bytes": 91205
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/independent_fold2_lr3e-05/FIT_SEAL.json": {
+      "sha256": "8620a31fc81388b06ead456bbab3e96857f0cb1a42dda51a171f192033908273",
+      "bytes": 465
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/independent_fold2_lr3e-05/epoch_1/EPOCH_SEAL.json": {
+      "sha256": "c08a4bc9c33fac47c3200153002c9970f12194305e685a504e4467ab0e43e64e",
+      "bytes": 280
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/independent_fold2_lr3e-05/epoch_1/METRICS.json": {
+      "sha256": "5447e6eba75224d99b62c2f232b018de4dce292c6c399aeaabb19950caf969b3",
+      "bytes": 437
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/independent_fold2_lr3e-05/epoch_1/VALIDATION_PREDICTIONS.json": {
+      "sha256": "34895e10300fced16ddb65e7c76407328e604a26259bb22eda0caacfdd984fc9",
+      "bytes": 393093
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/independent_fold2_lr3e-05/epoch_2/EPOCH_SEAL.json": {
+      "sha256": "550d2803468ddef536b20379504793911cc4d1a8080a99550f817c22314bf09c",
+      "bytes": 280
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/independent_fold2_lr3e-05/epoch_2/METRICS.json": {
+      "sha256": "4c6a12349be3bf478acc30b99c4bb7bf220c57c2e2eba31680998d2905a4da71",
+      "bytes": 437
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/independent_fold2_lr3e-05/epoch_2/VALIDATION_PREDICTIONS.json": {
+      "sha256": "7aad3c04cf5386b8d88af98a9875b9ddc70746390e8f254d7114a85f32e1a312",
+      "bytes": 384254
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/independent_fold2_lr3e-05/epoch_3/EPOCH_SEAL.json": {
+      "sha256": "8526ae3125c366f0a8b33c8266d75f55f1880b195540e9d18cac31cff863ddac",
+      "bytes": 280
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/independent_fold2_lr3e-05/epoch_3/METRICS.json": {
+      "sha256": "0ee79461d75a09c998ad0403f52dc18fd1022215aaebe12945fa74b58bc46e8c",
+      "bytes": 439
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/independent_fold2_lr3e-05/epoch_3/VALIDATION_PREDICTIONS.json": {
+      "sha256": "e1586b264f02fbe7dd7ba977dceec6921b4aca16b9b409eb811098143acd710e",
+      "bytes": 387957
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/independent_fold3_lr1e-05/FIT_COMPLETE.json": {
+      "sha256": "459e8ff13f01b1871e60abf7b4808e05c39b09365b22ca46dd88a2d1181f1716",
+      "bytes": 93058
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/independent_fold3_lr1e-05/FIT_CONTRACT.json": {
+      "sha256": "b013bb8da41233be51ca651640e83b2504b281231b4cf086acf48b105a190cc5",
+      "bytes": 91205
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/independent_fold3_lr1e-05/FIT_SEAL.json": {
+      "sha256": "60a569d048ce49ad279b160333b49ce1562098d0077784eacb3dafac3a6173dd",
+      "bytes": 465
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/independent_fold3_lr1e-05/epoch_1/EPOCH_SEAL.json": {
+      "sha256": "01fc1b2ba9b70430e575020b2ac475f6815da97610489fa62c523f0abc8cc136",
+      "bytes": 280
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/independent_fold3_lr1e-05/epoch_1/METRICS.json": {
+      "sha256": "12eef1b08777eb268375fdb8e7d4248e42f770efd4858ab1550c319d609ce0a3",
+      "bytes": 439
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/independent_fold3_lr1e-05/epoch_1/VALIDATION_PREDICTIONS.json": {
+      "sha256": "0cc635dd87f18793660aa37ce70e10df24514f455a40493d2eabc3f4b2b5ca72",
+      "bytes": 356333
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/independent_fold3_lr1e-05/epoch_2/EPOCH_SEAL.json": {
+      "sha256": "9685c57f954e391292b78a8dad4e8c806db0c5cce6aaab615f26d20ac3edf767",
+      "bytes": 280
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/independent_fold3_lr1e-05/epoch_2/METRICS.json": {
+      "sha256": "4bd9332804d5f7ef11143b80fc89cca3d97317d1deca69e4742df8615f1758f5",
+      "bytes": 435
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/independent_fold3_lr1e-05/epoch_2/VALIDATION_PREDICTIONS.json": {
+      "sha256": "7f805c5dd8585381be2c8b8003b7afc6e5d61e2d21b55f9fd785553db721c70f",
+      "bytes": 365795
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/independent_fold3_lr1e-05/epoch_3/EPOCH_SEAL.json": {
+      "sha256": "f61c6b440a4680b76af3012c395f112d7bd93f8e2554acf2252febf5ae1b40bb",
+      "bytes": 280
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/independent_fold3_lr1e-05/epoch_3/METRICS.json": {
+      "sha256": "3dc050d3cd8380b14123313f72b6f6ebd20fcb9434cdf1dc87f754e8d0479368",
+      "bytes": 434
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/independent_fold3_lr1e-05/epoch_3/VALIDATION_PREDICTIONS.json": {
+      "sha256": "ebcf19a797cbafeadbadf5a13c424265d3c83a648edc5db605a67e981c4c1795",
+      "bytes": 363499
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/independent_fold3_lr3e-05/FIT_COMPLETE.json": {
+      "sha256": "2a1b14994dbe7e33e88a72781c570ae9cc6fa05a5dabb5b03fda270ac1c04e98",
+      "bytes": 93057
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/independent_fold3_lr3e-05/FIT_CONTRACT.json": {
+      "sha256": "408ca1c01231b573748f6cd1d79a55f9828e58ef50bb90891cb1580e8c0f11aa",
+      "bytes": 91205
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/independent_fold3_lr3e-05/FIT_SEAL.json": {
+      "sha256": "c942d04deec31a4ac67a823bfffca24e02f71b6e7dae7064a2e4520810936159",
+      "bytes": 465
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/independent_fold3_lr3e-05/epoch_1/EPOCH_SEAL.json": {
+      "sha256": "4eae1bb31905cd8002921a658f2a679f39cd88ec0a745a22659183a180568f74",
+      "bytes": 280
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/independent_fold3_lr3e-05/epoch_1/METRICS.json": {
+      "sha256": "5ce1f481b71a36dc9e0fc4619b297e14e21579cb8f830c30e130a49b583cef7f",
+      "bytes": 435
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/independent_fold3_lr3e-05/epoch_1/VALIDATION_PREDICTIONS.json": {
+      "sha256": "3939336523b919f094be546133ca39e019acbd3532e86b5a343c95c668b66032",
+      "bytes": 363030
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/independent_fold3_lr3e-05/epoch_2/EPOCH_SEAL.json": {
+      "sha256": "5457228605d7d8943d0de785c20707e8c03f0708e4817f49424dc7064898927a",
+      "bytes": 280
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/independent_fold3_lr3e-05/epoch_2/METRICS.json": {
+      "sha256": "1ea232642722118c4b01d3bca872535be168a10883d25e68ec94a981b4ae7040",
+      "bytes": 436
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/independent_fold3_lr3e-05/epoch_2/VALIDATION_PREDICTIONS.json": {
+      "sha256": "f99cbcb593ad58a8b8d83b0fb153031187a2bb01a3186ea0614da4bcd8c09221",
+      "bytes": 370851
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/independent_fold3_lr3e-05/epoch_3/EPOCH_SEAL.json": {
+      "sha256": "2bf1f2d53f8caefde08d6dfbb24ab4e02907ef680b3f564a3d5454d69a75c059",
+      "bytes": 280
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/independent_fold3_lr3e-05/epoch_3/METRICS.json": {
+      "sha256": "610f9fed87e35d1441333b9acc6a65f6b308ed127d35df9b8ee7b1c1a0f534e2",
+      "bytes": 436
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/independent_fold3_lr3e-05/epoch_3/VALIDATION_PREDICTIONS.json": {
+      "sha256": "44812ad299045d4caf9876da4c967cd071a769283b49b995c086f5365727a1b4",
+      "bytes": 356996
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/independent_fold4_lr1e-05/FIT_COMPLETE.json": {
+      "sha256": "fe593aec8afb2da83164ef0d204ed74a4b58f20a947f211e4ae454a8920a9030",
+      "bytes": 93064
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/independent_fold4_lr1e-05/FIT_CONTRACT.json": {
+      "sha256": "9a16714b443a759887850ee49f422d919165cb0cb96dc5647bf7515f602e0971",
+      "bytes": 91205
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/independent_fold4_lr1e-05/FIT_SEAL.json": {
+      "sha256": "42c5d65af17a54b504f67adb197cf18fe40be694e317c660687e7fe9547fdbc5",
+      "bytes": 465
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/independent_fold4_lr1e-05/epoch_1/EPOCH_SEAL.json": {
+      "sha256": "5a48283de5a82396ba9b2d051ce5868f1aacc2990a465a757eaf5761ff507871",
+      "bytes": 280
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/independent_fold4_lr1e-05/epoch_1/METRICS.json": {
+      "sha256": "4851310ebbe34a29c6405c76e0be963baf7ee6bf32a6ac9997e13e3f2daa35f0",
+      "bytes": 438
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/independent_fold4_lr1e-05/epoch_1/VALIDATION_PREDICTIONS.json": {
+      "sha256": "04f1fb5410b15fc4bdf1f14f15d795f1640a5e194932465591d765505b12d647",
+      "bytes": 364202
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/independent_fold4_lr1e-05/epoch_2/EPOCH_SEAL.json": {
+      "sha256": "06f18945dcd05d79edd6fe1673669e118f67f7e740ff6bced99a943a7dac6ee2",
+      "bytes": 280
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/independent_fold4_lr1e-05/epoch_2/METRICS.json": {
+      "sha256": "b43164984b03342f1eca710c071e98ad83f8649ab25916c23adf2e8b924637f2",
+      "bytes": 439
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/independent_fold4_lr1e-05/epoch_2/VALIDATION_PREDICTIONS.json": {
+      "sha256": "143c14cdc0e2580477c1ebf44e1f5db24355f3d0764515e0505b03a96964bf42",
+      "bytes": 366045
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/independent_fold4_lr1e-05/epoch_3/EPOCH_SEAL.json": {
+      "sha256": "d69acb2c602317be7a926009d7c7fdf66cb5b6d328881a7167f2627da7c89e0a",
+      "bytes": 280
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/independent_fold4_lr1e-05/epoch_3/METRICS.json": {
+      "sha256": "9106e9100c563e3ec5cd66bc3513f58e641f45a9d0bb87a8a59b09de5a18cd70",
+      "bytes": 437
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/independent_fold4_lr1e-05/epoch_3/VALIDATION_PREDICTIONS.json": {
+      "sha256": "32c5b78a74ff844cc7b74e50213f6d546622fb2e003485edc5f26dcbdbee5354",
+      "bytes": 364279
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/independent_fold4_lr3e-05/FIT_COMPLETE.json": {
+      "sha256": "51422eaeca8c876d93cc3fe64ce189c25041b09a54be2055be8578b3c8783a3d",
+      "bytes": 93066
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/independent_fold4_lr3e-05/FIT_CONTRACT.json": {
+      "sha256": "5d048f9979b94f0b1d3035a038dbb82f9ad6c8897970e29437337abe4a5a5d0c",
+      "bytes": 91205
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/independent_fold4_lr3e-05/FIT_SEAL.json": {
+      "sha256": "5e6055d0c74325f4a4f215fa23f2abb519a3d9540da88982f2b0d9328204f012",
+      "bytes": 465
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/independent_fold4_lr3e-05/epoch_1/EPOCH_SEAL.json": {
+      "sha256": "670373485e09d406052c27ee7f954414bb0cdd3d1c14a8ed235387b0867a9965",
+      "bytes": 280
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/independent_fold4_lr3e-05/epoch_1/METRICS.json": {
+      "sha256": "b916b69af7a92ce7f5e5223a69a5d5ce599e4d78d134a59efb4d64cea3da32f5",
+      "bytes": 439
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/independent_fold4_lr3e-05/epoch_1/VALIDATION_PREDICTIONS.json": {
+      "sha256": "c774b9977db78a2fd82ec4f0f0a8547a96b76f2342f24eb70f0ece7e27ed6b66",
+      "bytes": 383763
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/independent_fold4_lr3e-05/epoch_2/EPOCH_SEAL.json": {
+      "sha256": "3d6565ae3c302aad38d9b3e075d2dcdbae44043e7251f312dc92d3abf268f0e1",
+      "bytes": 280
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/independent_fold4_lr3e-05/epoch_2/METRICS.json": {
+      "sha256": "7db5e320a49b574d2d4be846b9e341748f8c543a85011fa77ce6e6e4613b10f6",
+      "bytes": 438
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/independent_fold4_lr3e-05/epoch_2/VALIDATION_PREDICTIONS.json": {
+      "sha256": "0bc54c2efd15a433e01b12bec351d1395365d48eec700809b0d1b6c2af675238",
+      "bytes": 367486
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/independent_fold4_lr3e-05/epoch_3/EPOCH_SEAL.json": {
+      "sha256": "a66adc2cb411bb90477663095a0d8550c021dcce50ca0dc4e514af819282c050",
+      "bytes": 280
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/independent_fold4_lr3e-05/epoch_3/METRICS.json": {
+      "sha256": "69e4a6d8fc8468f22b86792e1a443baf1f76fe7c771ab28bb7a0fde915497cb8",
+      "bytes": 439
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/independent_fold4_lr3e-05/epoch_3/VALIDATION_PREDICTIONS.json": {
+      "sha256": "1688709f18c4e3a4760d35ae1804eff4f38a100f511403d6ecb99f0a117a8bd3",
+      "bytes": 357673
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/pooled_candidates.csv": {
+      "sha256": "d9aba7b7f52536f80f0c2510cd9875f4b8d47d635698b7d504a6f6b0fedd132e",
+      "bytes": 817
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/selection/source_only_selection.json": {
+      "sha256": "e40b9446944313fb7ae4151fb636de91bf31e7c83b17d7f7820a64e1485aa0be",
+      "bytes": 3042
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/smoke/SMOKE_REPORT.json": {
+      "sha256": "9d638e025727cfa4bda370f04ebaafa660cac956affcac0b4c9a99adc640f8cd",
+      "bytes": 5080
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/smoke/SMOKE_SEAL.json": {
+      "sha256": "5a69f17923b5da43174c3e523abded80ed66c59721b3a2665568c14e787f6332",
+      "bytes": 283
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/smoke/cross/FIT_COMPLETE.json": {
+      "sha256": "2d35ccad4feca78a61da0d0e500ffc9c401247b290d374bd725b3fac0b448cc2",
+      "bytes": 1556
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/smoke/cross/FIT_CONTRACT.json": {
+      "sha256": "7e1e723bcd6707224a29fedefec0c5d4b5cb5ffecac46a16151dfa14729a7a29",
+      "bytes": 578
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/smoke/cross/FIT_SEAL.json": {
+      "sha256": "02072f8d8da681629eb0bb84afb7c24257779a79c2516167a06043c972cd7779",
+      "bytes": 279
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/smoke/cross/epoch_1/EPOCH_SEAL.json": {
+      "sha256": "9c6b98854ac39722f101b5ce9cb1f730cefa7cb07a2fc54b85698aad3dddab3c",
+      "bytes": 280
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/smoke/cross/epoch_1/METRICS.json": {
+      "sha256": "8577c59bbaf592b93864bc0ee989522f2ef28c6960c4f1ee1ae9f9f210743efa",
+      "bytes": 432
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/smoke/cross/epoch_1/VALIDATION_PREDICTIONS.json": {
+      "sha256": "623d9947bdc7cb3821ae24e483de36f4c94c24ab69d6c1aeb1841d3222bc5470",
+      "bytes": 564
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/smoke/independent/FIT_COMPLETE.json": {
+      "sha256": "6fb2c46d52f11e3e651039399792eef28cf63ecc08d1ca0c6f709bda555385eb",
+      "bytes": 1560
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/smoke/independent/FIT_CONTRACT.json": {
+      "sha256": "71c11970859c12f7d3fadc0708b1b1f41f646249a5c37d725a9681ba52790798",
+      "bytes": 584
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/smoke/independent/FIT_SEAL.json": {
+      "sha256": "0f0cbead27a633179b4ffa23ab6b76c74cebfbc14000c7480e079aaf7b7a81e0",
+      "bytes": 279
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/smoke/independent/epoch_1/EPOCH_SEAL.json": {
+      "sha256": "8bf1a8828160457905d9dc7c67b2ab845a365d7c44a0e0ae4bf0b7711e171aac",
+      "bytes": 280
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/smoke/independent/epoch_1/METRICS.json": {
+      "sha256": "206169d271e42bfecafe00986c1af41409791a902eddd715bd6f1e4d280e23b4",
+      "bytes": 430
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/run/smoke/independent/epoch_1/VALIDATION_PREDICTIONS.json": {
+      "sha256": "e85623a46a84d26faa54cf28a759821fbec4b6f8c2371dcb7fd3fe78e74faa06",
+      "bytes": 886
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_preflight_v1/GREEN.log": {
+      "sha256": "1e13e79e654785316b39fd96880c03fe1ee7ee8ce291d2139f3fc04c9a682a42",
+      "bytes": 99
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_preflight_v1/GREEN_capacity_revision.log": {
+      "sha256": "9f6dddbee8b2f65200a99ccfe87b2ae059097d59019c2a12715467dd50493b47",
+      "bytes": 98
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_preflight_v1/REGRESSION_RED.log": {
+      "sha256": "fac30ae0e104a935eba0a0493c15a3edd957c51a9b6e0434568e780ef100c39e",
+      "bytes": 1995
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_preflight_v1/REPORT_GREEN.log": {
+      "sha256": "beed1497d38115e34031edf5f2934703c7464f4381ebb2dda73fe9ce09459f6b",
+      "bytes": 2839
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_preflight_v1/REPORT_RED.log": {
+      "sha256": "746ce44df8dadd58b04f1e0341693453583c5ccac236d5effb319da54951f125",
+      "bytes": 7033
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_preflight_v1/TEST_ATTESTATION_v2.json": {
+      "sha256": "28416e5e7fbd07f7edd7f40581605011749eaaf9a54c3103e86ca44b9818f644",
+      "bytes": 1204
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/retention_v1/CPU_RETENTION_COST.json": {
+      "sha256": "5514db40b91627087a6b61c932a35418b521fdfb776a864dd1e11326bd09bcf1",
+      "bytes": 186
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/retention_v1/CPU_RETENTION_SHUTDOWN.json": {
+      "sha256": "25e1df0a7d1b09e48cd64b37aeba7b5c7f21f91d9950553e4fd182bfa34c0fe3",
+      "bytes": 88
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/retention_v1/FINAL_ACCOUNT_VERIFICATION.json": {
+      "sha256": "30615539824432c4c2fd4cbe94f7705255a8ace54c771cfbe8ed2b0af4099e78",
+      "bytes": 130
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/retention_v1/FINAL_LOCAL_VERIFICATION.json": {
+      "sha256": "28cbd4f6f59f4ae28d18e6fbb493c0619458a55cc2f252cac383f3c5b92c729b",
+      "bytes": 274
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/retention_v1/GLOBAL_PRUNING_RECEIPT.json": {
+      "sha256": "677191a3fbaf8bdcc7159ba9b75a6d34f8eb18e158a49fa1c3e06cf5354d8303",
+      "bytes": 410
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/retention_v1/LOCAL_PRUNING_VERIFICATION.json": {
+      "sha256": "c7939e29d5f395695099e77f2fc50ae7294f2bdd1136147e8a13193f73f24f89",
+      "bytes": 383
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/retention_v1/ORIGINAL_SOURCE_VERIFICATION.json": {
+      "sha256": "4725f968502676067903cfb0de40cb7a6fa532afa33c5d5c332f8e1555f1d11e",
+      "bytes": 170
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/retention_v1/README.md": {
+      "sha256": "c09259025b3ddeb210ee8b9df39c811255ae3257b1c33bf93ada0b4bdcfc8932",
+      "bytes": 1602
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/retention_v1/RETAINED_MODELS.csv": {
+      "sha256": "8c7b678c30e55ecc374881f9fa62a3cb1bea73d7e4c7d94359dadf691b6e835f",
+      "bytes": 5184
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/retention_v1/RETENTION_MANIFEST.json": {
+      "sha256": "1ed91f367ceea64c72af334ed50561c7c07fa646e4f178469fbc98304a6e60e1",
+      "bytes": 111476
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/retention_v1/TESTS.log": {
+      "sha256": "19e95f03931508bcb63d5f1f276741db94fd3f8f0399d2690ed306a73c3ba6c7",
+      "bytes": 98
+    },
+    "artifacts/luna_pairwise_cross_encoder_v1/retention_v1/TOTAL_COST_POST_RETENTION.json": {
+      "sha256": "903088f2b257662472d1d793ba63cb0ea7a93cdd018b5d26c945bfedb8741b19",
+      "bytes": 172
+    },
+    "luna_pairwise_cross_encoder/README.md": {
+      "sha256": "97e54a0ca91e44bc09d6388d1bfe8ff0b18a458bc08034510fdeed637b4d74c0",
+      "bytes": 9451
+    },
+    "runpod_cross_full_ops_v1/README.md": {
+      "sha256": "5db9c307d6a74d3ba2df75726a79ce36b112b3f1213a7682ad01f2f3b1fff8c9",
+      "bytes": 2017
+    },
+    "runpod_cross_full_ops_v1/__init__.py": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "runpod_cross_full_ops_v1/backup.py": {
+      "sha256": "0d0c636b8b184f8a5c0d19c81068b14ec6b989ac091c13d87e2020b0a929a39e",
+      "bytes": 1582
+    },
+    "runpod_cross_full_ops_v1/control.py": {
+      "sha256": "7f0988a3d527cec110b30ad25a52086e1d503d9fd158834f7026e20d93085122",
+      "bytes": 1494
+    },
+    "runpod_cross_full_ops_v1/launch.py": {
+      "sha256": "5c563badee5e53e9bddcd0823ea34dc3b406eb65b0627fc985476bd7d3a6bee2",
+      "bytes": 14930
+    },
+    "runpod_cross_full_ops_v1/test_ops.py": {
+      "sha256": "0561d88e099ceb9af9b4da085b36ef3e24026c8526fe36c50cc7d3b5d00297ed",
+      "bytes": 1549
+    },
+    "runpod_cross_full_ops_v1/worker.py": {
+      "sha256": "7033be4a25e18fa114202207f77c1332b37e18e04dc948072c02e76b995c0414",
+      "bytes": 4585
+    },
+    "runpod_cross_recovery_v1/README.md": {
+      "sha256": "eae56f7902577fec1ab6ee9f89131654e9b0ff74112ddefe3c0a39d8b4017f73",
+      "bytes": 3033
+    },
+    "runpod_cross_recovery_v1/__init__.py": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "runpod_cross_recovery_v1/archive_upload.py": {
+      "sha256": "c4f2b7c06443759dcb1922927ebf2361035d9697caa6aab00125358fe3a7f3af",
+      "bytes": 5750
+    },
+    "runpod_cross_recovery_v1/backup.py": {
+      "sha256": "0d0c636b8b184f8a5c0d19c81068b14ec6b989ac091c13d87e2020b0a929a39e",
+      "bytes": 1582
+    },
+    "runpod_cross_recovery_v1/control.py": {
+      "sha256": "ac81878077596208d52563ebea5e9a70dd0e8003f3769c219c7afe6b6400c4a6",
+      "bytes": 1494
+    },
+    "runpod_cross_recovery_v1/launch.py": {
+      "sha256": "edfb19606740910e5cae8c41fec0266618701fa40b6fdf05f33b4f9768f808b8",
+      "bytes": 15343
+    },
+    "runpod_cross_recovery_v1/report_patch.py": {
+      "sha256": "20ba9dd953e941bb5625c8238252f50167058a6e5c4669823aaa603622048e08",
+      "bytes": 1623
+    },
+    "runpod_cross_recovery_v1/test_recovery.py": {
+      "sha256": "058d1933129364da621df6b766bf13f7aa17b98bd10e96dfbbc3a8cebb0cf0ad",
+      "bytes": 2259
+    },
+    "runpod_cross_recovery_v1/test_report_patch.py": {
+      "sha256": "863836a8e6a559cf6d7e0fb5217ac9f257718dc7e5b2b1ce4afc0d2b95055c18",
+      "bytes": 1188
+    },
+    "runpod_cross_recovery_v1/validation_patch.py": {
+      "sha256": "03547253f007f2f9731ec712d946b5238dcce3b2bcb62b106f94cbecb25db54b",
+      "bytes": 3547
+    },
+    "runpod_cross_recovery_v1/worker.py": {
+      "sha256": "d1fbbb00911a138b44e0521cf0aac4ee987f02f58f50569e660a5f47e7d736aa",
+      "bytes": 5267
+    },
+    "runpod_cross_retention_v1/README.md": {
+      "sha256": "8216cae8f113d132111bf48b55d96c9a065711d1867809f169a79e2865f75078",
+      "bytes": 2132
+    },
+    "runpod_cross_retention_v1/__init__.py": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "runpod_cross_retention_v1/operations.py": {
+      "sha256": "65a922a966c754a406a7ebdf262b79b8eefb1ae8133a6cfb4c07417673a6eb2b",
+      "bytes": 5812
+    },
+    "runpod_cross_retention_v1/remote_worker.py": {
+      "sha256": "3c818511b3aacdfe862e81abd78b4fe3e28e36c7db8d2f2178779e39970fdc83",
+      "bytes": 3644
+    },
+    "runpod_cross_retention_v1/retention.py": {
+      "sha256": "82a694513dcadfc7c09280096727e5c3af46e39fe00cef0a146b746c755d539a",
+      "bytes": 4692
+    },
+    "runpod_cross_retention_v1/test_retention.py": {
+      "sha256": "17963e6cf6d094b7782698198b834f167753d180412e40cdea07c8bf3bcb2a0a",
+      "bytes": 1361
+    }
+  }
+}

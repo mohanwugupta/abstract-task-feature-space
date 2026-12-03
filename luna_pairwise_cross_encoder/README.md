@@ -80,3 +80,13 @@ search or preference collection was performed. A separately sealed formatting
 patch fixes a duplicate architecture keyword in report assembly. Read the
 export clarification: transient optimizer/RNG resume states are not retained,
 while all immutable epoch weights/configurations and inference artifacts are.
+
+Post-study checkpoint retention was explicitly approved: retain the six final
+ensemble members and ten selected fold models. Historical seals and all
+nonweight results stay unchanged, with intentional removals recorded separately
+in `artifacts/luna_pairwise_cross_encoder_v1/retention_v1/RETENTION_MANIFEST.json`.
+The legacy full-weight verifier requires all68 epochs and is intentionally no
+longer applicable after pruning. Use the read-only retention-aware verifier
+from `runpod_cross_retention_v1/README.md` to check the16 retained weights and
+all original nonweight artifacts. Restore these16 weights from permanent
+storage before verifying a new Git checkout; model weights stay outside Git.

@@ -58,3 +58,6 @@ Regression tests: python -m pytest runpod_cross_recovery_v1/test_recovery.py
 No preference responses, outcomes, utility models or research hypotheses were
 added. Both methods used the frozen source-only selection; factorial results
 were never used to choose model settings or to develop the validation repair.
+
+
+Checkpoint retention update: the user approved retaining16 weights (six final ensemble members plus ten selected folds,9.54GB). The original68-checkpoint verification is historical;52 unneeded weights were intentionally pruned locally and in permanent storage. All metrics, predictions and original seals remain unchanged. See [retention records](../retention_v1/README.md) and the retention-aware verifier.

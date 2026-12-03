@@ -12,7 +12,7 @@ def test_exact16_and_no_unselected_epochs():
     with pytest.raises(ValueError):selected_keys(selection,dict(rows=finals['rows'][:-1]),expected)
 
 def test_corrupt_keeper_prevents_any_deletion(tmp_path):
-    run=tmp_path/'run';run.mkdir();keep=run/'keep.safetensors';other=run/'remove.safetensors';keep.write_bytes(b'corrupt');other.write_bytes(b'keep until all guards pass')
+    run=tmp_path/'run';run.mkdir();keep=run/'keep.safetensors';other=run/'remove.safetensors';keep.write_bytes(b'CORRUPT!');other.write_bytes(b'keep until all guards pass')
     plan=dict(local_scope=str(tmp_path),canonical_local_run=str(run),keep_keys=['keep.safetensors'],delivery_manifest=dict(weights={'keep.safetensors':dict(sha256=hashlib.sha256(b'expected').hexdigest(),bytes=8)}),local_remove=[dict(path=str(other))],local_archives=[])
     with pytest.raises(ValueError):prune_local(plan)
     assert other.exists()
