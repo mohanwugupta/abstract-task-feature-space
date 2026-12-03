@@ -52,3 +52,31 @@ Primary: tradeoff conditional log loss, cross minus independent, weighted by act
 Every epoch's weights, validation predictions and metrics are immutable and hash-sealed. Completed fits are verified/reused. Optimizer/scheduler/RNG scratch supports recovery only at verified epoch boundaries. Incomplete epoch directories or uncertain resume boundaries stop with their evidence intact; use a documented new attempt rather than silently overwriting or treating a partial model as complete.
 
 The worst-case schedule retains 60 CV plus 18 final epoch checkpoints, about 47 GB before optimizer scratch. Large files are Git-ignored. Before deleting a Pod, preserve the checkpoints in an approved private HF location or an independent controller backup **in addition to** the Global Volume. `python -m luna_pairwise_cross_encoder.durability manifest --run <run>` creates the complete hash manifest. `verify-copy` independently hashes a controller-side copy; it refuses to run as a disposable-Pod backup. The preflight and handoff give the current unexecuted gates and spending request.
+
+### Validation-only recovery after the full training run
+
+All20 source-selection fits and6 final fits completed in `full_live_v1`.
+Prediction validation stopped because the swap check used only20 reversed pairs,
+which changed the independent scorer's sorted unique-outcome microbatches and
+BF16 padding shapes relative to the full prediction population. Preserve that
+run and its failure receipts. Do not retrain or loosen the1e-5 tolerance.
+
+`runpod_cross_recovery_v1/validation_patch.py` is an explicit, tested external
+validation-only overlay. It retains the exact frozen production `infer()` calls
+and compares the full swapped population. The base package and its historical
+hashes remain unchanged. The overlay's source hash, old-versus-corrected swap
+errors, and prediction/training seals are bound separately by
+`RECOVERY_PROVENANCE_SEAL.json`; the old code hashes alone do not describe the
+effective recovery procedure. See `runpod_cross_recovery_v1/README.md` for the
+RED/GREEN regression, actual ModernBERT checks, budget and durability controls.
+The successful recovery outputs belong in their own versioned run directory.
+
+The full execution is now complete. Final versioned results, three figures,
+independent verification, costs and shutdown receipts are linked from
+`artifacts/luna_pairwise_cross_encoder_v1/recovery_final_v1/COMPLETION.md`.
+The source-only selection and all trained weights remain frozen. The primary
+exploratory contrast provides no clear cross-encoder advantage; no additional
+search or preference collection was performed. A separately sealed formatting
+patch fixes a duplicate architecture keyword in report assembly. Read the
+export clarification: transient optimizer/RNG resume states are not retained,
+while all immutable epoch weights/configurations and inference artifacts are.

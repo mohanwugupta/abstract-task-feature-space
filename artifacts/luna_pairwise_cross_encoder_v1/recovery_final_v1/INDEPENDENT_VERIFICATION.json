@@ -1,0 +1,17 @@
+{
+  "status": "OFFLINE_VERIFIED",
+  "original_files_rechecked": 22,
+  "preflight": "PASS",
+  "data": "PASS",
+  "real_training_status": "COMPLETE",
+  "paid_resources": 0,
+  "complete_forecast_rows": 14800,
+  "phases": {
+    "smoke": "VERIFIED",
+    "selection": "VERIFIED",
+    "final": "VERIFIED",
+    "predictions": "VERIFIED",
+    "evaluation": "VERIFIED",
+    "report": "VERIFIED"
+  }
+}
