@@ -1,0 +1,10 @@
+{
+  "status": "PASS_OFFLINE_NUMERICAL_REPLAY",
+  "pairs": 600,
+  "published_metric_rows_reconstituted": 48,
+  "fingerprint": "da2b753b4c29ec44a9675f5e8f4bbd1c949e3594059ed2efc9b9a68a9b07c40a",
+  "all_inputs_unchanged": true,
+  "all_outputs_verified": true,
+  "no_training": true,
+  "no_network": true
+}
