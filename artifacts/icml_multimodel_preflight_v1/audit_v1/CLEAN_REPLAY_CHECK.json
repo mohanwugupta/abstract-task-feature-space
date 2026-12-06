@@ -1,0 +1,7 @@
+{
+  "status": "PASS",
+  "max_metric_error": 6.661338147750939e-16,
+  "isolated_interpreter": true,
+  "command": "python -I icml_preflight/standalone.py --source-root <explicit> --out <new>",
+  "scope": "fresh isolated process with cached existing dependencies; no fresh installation; no encoder execution"
+}

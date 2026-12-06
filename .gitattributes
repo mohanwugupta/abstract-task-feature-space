@@ -12,3 +12,8 @@ data/feature_space_pilot/tokenizers/*.tiktoken -text -diff
 
 # Preserve exact sealed diagnostic bytes.
 artifacts/luna_factorial_predictor_diagnostics_v1/** -text
+
+# Preserve exact sealed ICML pre-spend audit bytes.
+artifacts/icml_multimodel_preflight_v1/** -text
+icml_preflight/** -text
+luna_pairwise_cross_encoder/infra_snapshot/** -text

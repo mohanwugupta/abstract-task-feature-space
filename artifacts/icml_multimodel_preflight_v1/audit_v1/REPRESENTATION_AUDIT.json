@@ -1,0 +1,105 @@
+{
+  "status": "PASS_FOR_CACHED_MATRIX_REPLAY",
+  "pooling_max_abs_errors": {
+    "source_R0": 1.5739351511001587e-07,
+    "source_R1": 2.8725480660796165e-08,
+    "source_R2": 7.450580596923828e-09,
+    "factorial_R1": 0.0,
+    "factorial_R2": 0.0
+  },
+  "encoder": {
+    "attention": "eager",
+    "batch_size": 16,
+    "device": "cpu",
+    "dimension": 768,
+    "dtype": "float32",
+    "instruction": "",
+    "instruction_rationale": "Symmetric semantic representation: no retrieval query or utility instructions; Qwen3 uses documented document convention",
+    "license": "apache-2.0",
+    "local_path": "artifacts/utility_embedding_pca/models/mpnet_e8c3b32edf5434bc2275fc9bab85f82640a19130",
+    "max_length": 384,
+    "model": "sentence-transformers/all-mpnet-base-v2",
+    "normalization": "L2 per independently encoded string; arithmetic occurrence mean; pooled vectors NOT renormalized",
+    "padding_side": "right",
+    "pooling": "sentence_transformers",
+    "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130",
+    "special_tokens": true,
+    "tokenizer_revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130",
+    "trust_remote_code": false
+  },
+  "truncation": {
+    "artifacts/utility_representation_robustness_v1/vectors/E0.manifest.json": {
+      "truncated": 0,
+      "max_length": 384,
+      "batch_singleton_max_difference": null,
+      "sha256": "96268ed9ffcb171d4b5c7cc109c307adb840bc191a2c8d6ad41c6c73dc77299f"
+    },
+    "artifacts/utility_factorial_ood_v1/representations/E0_R2_occurrences.manifest.json": {
+      "truncated": 0,
+      "max_length": 384,
+      "batch_singleton_max_difference": null,
+      "sha256": "0a6e9fd72b7f2c37baf65ce404880f949a248e1f0c9a6527e56aae0c29400dff"
+    },
+    "artifacts/utility_factorial_ood_v1/representations/E0_R0.manifest.json": {
+      "truncated": 0,
+      "max_length": 384,
+      "batch_singleton_max_difference": null,
+      "sha256": "c532a7092f517610212dd9999d7371489a556712940199508ab2e5fbe6030978"
+    },
+    "artifacts/utility_factorial_ood_v1/representations/E0_R1_occurrences.manifest.json": {
+      "truncated": 0,
+      "max_length": 384,
+      "batch_singleton_max_difference": null,
+      "sha256": "8f25d6d7a71c87d98333f378a9e0d3a77e1526e9f3dab7ee23e476c07f727996"
+    }
+  },
+  "cached_180_source_call_identity": {
+    "gpt-6-luna": 360
+  },
+  "cached_prompt_parity_records": {
+    "True": 360
+  },
+  "generation_spec": {
+    "automatic_retries": 0,
+    "baseline": "C8x2",
+    "cached_outcomes": 180,
+    "fallback": "Both successful lists empty: use original text vector as one explicitly marked synthetic fallback row. Missing/invalid/unknown receipts are NOT empty lists and block final fitting.",
+    "job_hash": "57d2ba9d50d6d4c5205c7fd3de8c9f3d794a4c91eadbd45b6098a2eed65a96e1",
+    "max_attempts": 1,
+    "missing_outcomes": 330,
+    "model": "gpt-6-luna",
+    "new_calls": 660,
+    "no_generation_of_novel_outcomes": true,
+    "qa_original_ids": [
+      35,
+      53,
+      61,
+      66,
+      95,
+      121,
+      138,
+      180,
+      197,
+      204,
+      207,
+      212,
+      230,
+      240,
+      248,
+      259,
+      273,
+      290,
+      310,
+      355,
+      388,
+      445,
+      485,
+      499
+    ],
+    "source_frozen_method": "artifacts/utility_validation/screening_v1/frozen_method.json",
+    "source_sha256": "39341843917a1703eed04692368237cbfb00cf55725b8d1fb07a147b6ee3a66b",
+    "template": "We are collecting semantic features of possible outcomes, similar to the features people produce in psychological studies of conceptual knowledge.\n\nHere are two examples.\n\n**Outcome: A person plants a vegetable garden.**\n\nFeatures:\n- involves cultivating plants\n- involves working with soil\n- requires ongoing care\n- can produce edible food\n- involves physical activity\n- may take place outdoors\n- depends on plant growth\n- may provide fresh vegetables\n\n**Outcome: A commuter misses a train because of a delay.**\n\nFeatures:\n- involves interrupted transportation\n- can cause frustration\n- creates uncertainty about arrival time\n- may require waiting\n- may interfere with scheduled activities\n- involves dependence on public transportation\n- can lead to late arrival\n- may require alternative transportation\n\nNow produce up to eight similar semantic features for the following outcome. Include characteristic knowledge rather than simply rewriting the outcome.\n\nOutcome: {outcome_text}"
+  },
+  "disclosure": "Existing selected common corpus; Luna developments and factorial failures were previously examined. No claim of prospective stimulus independence. Receipt-only identity extraction may be unresolved for alternate historical receipt schemas.",
+  "full_encoder_reexecution": "NOT_RUN: model weight loads forbidden; pooling replay and stored matrix metadata verified"
+}

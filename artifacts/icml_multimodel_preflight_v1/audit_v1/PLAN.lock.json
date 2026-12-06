@@ -1,0 +1,53 @@
+{
+  "status": "AUDIT_ONLY_NO_STUDY_AUTHORIZATION",
+  "source_research_commit": "f81737358cb173eed7fe4a9c3afe671fd1cd2d01",
+  "response_K_per_orientation": [
+    1,
+    2,
+    3,
+    5,
+    10
+  ],
+  "source_edge_budgets_per_outer_fit": [
+    1000,
+    3000,
+    "all_available"
+  ],
+  "refit_seeds": [
+    20261203,
+    20261204
+  ],
+  "category_folds": "reuse existing five shared source-only category folds",
+  "curve_validation": "original9510 observed train edges assigned once to endpoint category owner fold; never reserved or factorial labels",
+  "nested_subsamples": "same edge permutation and raw response-slot permutation across K/methods",
+  "readouts": [
+    "R0",
+    "R1",
+    "R2"
+  ],
+  "audit_curve_penalty": 0.01,
+  "order_penalty": 0.001,
+  "fit_objective": "historical edge-normalized observed binomial logistic loss plus L2; no pseudolabels",
+  "transforms": "dense768; mean/std fitted on actual subset training endpoint identities only; floor std1e-8 ->1",
+  "sampling_selection": "minimum K>=2 at full edges whose paired category-bootstrap upper95% loss delta versus K10 <=0.01 for every representation; then smallest edge budget whose upper delta versus full K10 <=0.02; otherwise retain full10",
+  "bootstrap_seed": 913,
+  "bootstrap_draws": 999,
+  "graph_seed": 20261203,
+  "synthetic_graph_seeds": [
+    17,
+    29,
+    41
+  ],
+  "synthetic_graph_K": 2,
+  "literal_near_duplicate_threshold": 0.8,
+  "no_provider_calls": true,
+  "no_weights_download_or_load": true,
+  "no_shared_storage_mutation": true,
+  "approval_required_for_full_implementation": true,
+  "audit_controls": [
+    "chance",
+    "length",
+    "numeric_preserving_tfidf"
+  ],
+  "hyperparameter_budget_note": "Common fixed0.01, chosen before learning curves; no inherited full-data tuned regularizer and no retuning on evaluation labels"
+}

@@ -1,0 +1,6 @@
+{
+  "directional_pairs": 500,
+  "favorable_later_bank_cell": 500,
+  "physical_order": "balanced independently; this is bank-cell index not physicalA/B",
+  "interpretation": "ID/bank oracle forbidden; old factorial bank cannot isolate semantic comprehension from writing/numeric format shifts"
+}

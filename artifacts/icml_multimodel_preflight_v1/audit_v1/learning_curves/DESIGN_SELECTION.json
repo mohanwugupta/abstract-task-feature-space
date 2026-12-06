@@ -1,0 +1,13 @@
+{
+  "source_only": true,
+  "factorial_labels_used": false,
+  "reserved_labels_used": false,
+  "K_candidate": 3,
+  "edge_budget_candidate": "all_available",
+  "validity_scope": "Luna historical adaptive graph A only; same frozen common representations; not a guarantee for other targets or unobserved graph B",
+  "fits": 750,
+  "optimizer_flags": 0,
+  "seconds": 234.67738862498663,
+  "CI": "999 category endpoint multiplicity resamples on averaged per-refit loss;2 seeds capture combined response/edge-subset variation, not independent model training populations",
+  "fixed_penalty_caveat": "0.01 chosen before curves, no inherited full-data tuning; comparable to proposed fixed protocol, not a retuned historical estimator"
+}

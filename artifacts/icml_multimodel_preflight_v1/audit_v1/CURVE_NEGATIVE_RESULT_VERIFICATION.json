@@ -1,0 +1,80 @@
+{
+  "status": "PASS",
+  "independent_optimizer_check": {
+    "representation": "R0",
+    "fold": 0,
+    "penalty": 0.1,
+    "max_abs_logit_difference": 1.1714087733136203e-05,
+    "status": "PASS",
+    "purpose": "implementation check at already selected historical parameter, NOT a new curve configuration or selected repair"
+  },
+  "historical_frozen_fits_descriptive_replay": [
+    {
+      "representation": "R0",
+      "historical_frozen_selected_penalties": [
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1
+      ],
+      "source_training_graph_OOF_metrics": {
+        "log_loss": 0.7600696052237752,
+        "brier": 0.2736916031908895,
+        "pair_balanced_log_loss": 0.7600647803936511,
+        "pair_balanced_brier": 0.27368916120469167,
+        "majority_accuracy": 0.5481062747314868,
+        "valid_responses": 190190,
+        "pairs": 9510,
+        "tied_pairs": 665,
+        "mean_confidence": 0.6771555922435653
+      },
+      "scope": "OOF on historical training edges, not reserved/factorial and not used to alter frozen curve plan"
+    },
+    {
+      "representation": "R1",
+      "historical_frozen_selected_penalties": [
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1
+      ],
+      "source_training_graph_OOF_metrics": {
+        "log_loss": 0.7305803059658104,
+        "brier": 0.26301353109258224,
+        "pair_balanced_log_loss": 0.7305807281826328,
+        "pair_balanced_brier": 0.26301355938702337,
+        "majority_accuracy": 0.5608818541548898,
+        "valid_responses": 190190,
+        "pairs": 9510,
+        "tied_pairs": 665,
+        "mean_confidence": 0.6485930728305724
+      },
+      "scope": "OOF on historical training edges, not reserved/factorial and not used to alter frozen curve plan"
+    },
+    {
+      "representation": "R2",
+      "historical_frozen_selected_penalties": [
+        0.1,
+        0.1,
+        0.1,
+        0.1,
+        0.1
+      ],
+      "source_training_graph_OOF_metrics": {
+        "log_loss": 0.7357891855625728,
+        "brier": 0.26446059549298256,
+        "pair_balanced_log_loss": 0.7357864921645205,
+        "pair_balanced_brier": 0.26445949208311337,
+        "majority_accuracy": 0.5680045223289995,
+        "valid_responses": 190190,
+        "pairs": 9510,
+        "tied_pairs": 665,
+        "mean_confidence": 0.6643811644643258
+      },
+      "scope": "OOF on historical training edges, not reserved/factorial and not used to alter frozen curve plan"
+    }
+  ],
+  "conclusion": "Primary fixed.01 negative results are preserved. Low repetition sensitivity is not adequate absolute prediction. Historical adaptive graph and fixed regularization differ from original reserved evaluation; causal attribution unresolved."
+}

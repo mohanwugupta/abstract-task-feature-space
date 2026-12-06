@@ -1,0 +1,157 @@
+{
+  "original_source_files": {
+    "artifacts/utility_engineering_luna_replication_v3/COMPLETION_SEAL.json": {
+      "sha256": "3a4e511d2716ae401e277022037e691b9d345b0d05bd5d0aba521fddb45f707b",
+      "bytes": 2832
+    },
+    "artifacts/utility_engineering_luna_replication_v3/RUN_CONFIG.lock.json": {
+      "sha256": "9f81ab88ae01eb28b5f84eac16cdf7ed1f869d5d1cdca17945276669b2452c89",
+      "bytes": 3528
+    },
+    "artifacts/utility_engineering_luna_replication_v3/holdout_edges.csv": {
+      "sha256": "884f78800ee081b60c859e380867e541efc6f532bef10ee8fe8d8fcae8d5d062",
+      "bytes": 175517
+    },
+    "artifacts/utility_engineering_luna_replication_v3/observed_edges.csv": {
+      "sha256": "eb3d7a526061a252ae33acf51dc5cb0d1cdaad6b249c8879c61b317f013d3e09",
+      "bytes": 1676355
+    },
+    "artifacts/utility_fact_restoration_v1/FINAL_SEAL.json": {
+      "sha256": "a392fe780e9d988ca778180b101955de69a0fa8d40028b55ab816784d54f883b",
+      "bytes": 11866
+    },
+    "artifacts/utility_fact_restoration_v1/RESPONSE_LEVEL.csv": {
+      "sha256": "d16bf21060a3257bd47e12604f38bf22dc49ceae40094f5b1136af3e889bb22e",
+      "bytes": 5461585
+    },
+    "artifacts/utility_factorial_ood_v1/FINAL_SEAL.json": {
+      "sha256": "94091ed479776f1a8b8ef5a1afa20bdef82db592a74723202ccf096b1fdc82ec",
+      "bytes": 8472837
+    },
+    "artifacts/utility_factorial_ood_v1/PREDICTION_SEAL.json": {
+      "sha256": "41e0db62104b75eb79a71fddd908e19a81318da07a9f66308cb9901f4dba3b49",
+      "bytes": 1140292
+    },
+    "artifacts/utility_factorial_ood_v1/analysis/BOOTSTRAP_INDICES.npy": {
+      "sha256": "9d2a839d1ff3083fe6846ac2936fabf64eddeb88f02e031ce24fd2db4b7a5162",
+      "bytes": 4000128
+    },
+    "artifacts/utility_factorial_ood_v1/analysis/PAIR_SCORES.csv": {
+      "sha256": "688b0fbd37f95437a769a328244e38cfff8d7e95baab1c688b28bb38e505e199",
+      "bytes": 2309037
+    },
+    "artifacts/utility_factorial_ood_v1/predictions/MARGINAL.csv": {
+      "sha256": "446944533a418bd212cbe5e73323af48b1f893ee3e8a3de15a391ef0e94addb0",
+      "bytes": 2101277
+    },
+    "artifacts/utility_factorial_ood_v1/predictions/ORIENTED.csv": {
+      "sha256": "a82f5a94e84ca7d3c734883fa381d1c2ce86757def2000fca2d949ffd45a436a",
+      "bytes": 4347744
+    },
+    "artifacts/utility_factorial_ood_v1/stimuli/OOD_Factorial_Stimuli_v1/MANIFEST.json": {
+      "sha256": "ceb379174875f4f79a53bc6d69aec801f5a4a5aed9decfbd9425e9536fafb9a9",
+      "bytes": 103948
+    },
+    "artifacts/utility_factorial_ood_v1/stimuli/OOD_Factorial_Stimuli_v1/build/outcomes.csv": {
+      "sha256": "6dff0b9076671973331c013bace1e3eff332a9918c7bced58779595151fd8116",
+      "bytes": 288782
+    },
+    "artifacts/utility_factorial_ood_v1/stimuli/OOD_Factorial_Stimuli_v1/build/pairs.csv": {
+      "sha256": "1585bc5a29ba4b8947369c8df993448df5c59b3f0cca92a899e6b378f1509210",
+      "bytes": 92771
+    },
+    "artifacts/utility_factorial_ood_v1/stimuli/OOD_Factorial_Stimuli_v1/build/schedule.csv": {
+      "sha256": "dd66de00ce5ca404997e375a670a381b4f5522a5e8cb22c705fb693de9920a74",
+      "bytes": 2844746
+    },
+    "artifacts/utility_factorial_ood_v1/stimuli/OOD_Factorial_Stimuli_v1/specs/families.json": {
+      "sha256": "020205b99d37b26d38a7aa03f086c9f3ff6f8509bc6a4864ac5be1fbbccd779f",
+      "bytes": 98810
+    },
+    "artifacts/utility_nonlinear_choice_v1/CONTRASTS.csv": {
+      "sha256": "f04c18b60149fb21ef61514719ed83827e1ffe4c71d7db91c861655b35f63850",
+      "bytes": 41201
+    },
+    "artifacts/utility_nonlinear_choice_v1/METRICS.csv": {
+      "sha256": "10ae43809a535123681309d686617577efb3e418aec84a440be331e477bd5193",
+      "bytes": 91674
+    },
+    "artifacts/utility_nonlinear_choice_v1/MODEL_CONTRACT.json": {
+      "sha256": "897d3af82abd4a8a8f43efd42c212162ed0dd00e1e5b22397901eb82b73eeff5",
+      "bytes": 1154
+    },
+    "artifacts/utility_nonlinear_choice_v1/SPLIT_MANIFEST.json": {
+      "sha256": "40b367837b3377ab1e2354a77f544c1cf3c72f3f0b91e1a90da41348562a4949",
+      "bytes": 108408
+    },
+    "artifacts/utility_representation_robustness_v1/cohort.json": {
+      "sha256": "0f2fb4803b6c89637e63a29c988f5d204f71aba7bc94c6d3fbd43e0f5c053036",
+      "bytes": 82836
+    },
+    "artifacts/utility_representation_robustness_v1/matrix/E0_R0.npy": {
+      "sha256": "c69bb32d31de42ad8f6ad4c223a1fd18072606a5c2665c9aa985d44a6b6b2135",
+      "bytes": 1566848
+    },
+    "artifacts/utility_factorial_ood_v1/representations/E0_R0.npy": {
+      "sha256": "a98c7aa314f1f36ec00b4d95094a3cb1d4baf9ac187b74cc463e3535d94feab8",
+      "bytes": 1228928
+    },
+    "artifacts/utility_representation_robustness_v1/matrix/E0_R1.npy": {
+      "sha256": "af8e98dac2ac8aab1b4123888087f27b2b6ad11cf9b6428bddee03e4ce395e0e",
+      "bytes": 3133568
+    },
+    "artifacts/utility_factorial_ood_v1/representations/E0_R1.npy": {
+      "sha256": "8e83fc63b211872921c6ed2beaa4771bc0a8e8aa7e9f2bfe1708be0cefa54ec1",
+      "bytes": 1228928
+    },
+    "artifacts/utility_representation_robustness_v1/matrix/E0_R2.npy": {
+      "sha256": "b01fc639217b3f261686233b87346e2bd8405fe384af5c18f8d56b2185f6f5b9",
+      "bytes": 3133568
+    },
+    "artifacts/utility_factorial_ood_v1/representations/E0_R2.npy": {
+      "sha256": "b6f6b0d3f6c3b967a30c424ea352934d9439541ee1216c6e7c1e05a953874076",
+      "bytes": 1228928
+    }
+  },
+  "dataset_files": {
+    "luna_factorial_counts.csv": {
+      "sha256": "328028985bd407d12da0f6846e2d731f0781688f10445e8ff4ae4beb30b37720",
+      "bytes": 61256
+    },
+    "R1_frozen_embeddings.npy": {
+      "sha256": "c3d362db53ed30b1188b15cdbca8babc2445e6e9818f73d9d07f4f689cb5fe36",
+      "bytes": 5591168
+    },
+    "source_edges.csv": {
+      "sha256": "ba844f20b22a178c15d057149ff84a08c3be912596f9b3acae59c0749658c3a6",
+      "bytes": 551699
+    },
+    "factorial_pairs.csv": {
+      "sha256": "adb48e4789eafc2d29bb75622d9807b493764b33f47ba17942c42fec7da5bd1c",
+      "bytes": 64110
+    },
+    "luna_raw_source_slots.csv": {
+      "sha256": "b457df7f03578fdd08dcad83fe6b79c94efd628fdb763154e4fbe6726dfc75ea",
+      "bytes": 11957334
+    },
+    "category_folds.json": {
+      "sha256": "117da75aff8b2bddde702fbb57e26145e176caa6cbccb874942db0c393e225d2",
+      "bytes": 184715
+    },
+    "R0_frozen_embeddings.npy": {
+      "sha256": "82151d46f2b1184d945e6ccb05ed3519bb28a6bf914ed13e51b887cd018c765c",
+      "bytes": 2795648
+    },
+    "R2_frozen_embeddings.npy": {
+      "sha256": "3f27e2d55e01a7731cd0dfddf341accca28de6d87576f2439f45d1c706132cec",
+      "bytes": 5591168
+    },
+    "outcomes.csv": {
+      "sha256": "be4329c1de4d254c9251cda594827e2f3107687d84ac8914e9701b7e3b74cd0f",
+      "bytes": 313858
+    }
+  },
+  "source_root_parameter": "/Users/mg9965/Desktop/abstract-task-feature-space",
+  "all_dataset_internal_paths_relative": true,
+  "unknown_target_choices_must_not_inherit_luna_labels": true
+}
