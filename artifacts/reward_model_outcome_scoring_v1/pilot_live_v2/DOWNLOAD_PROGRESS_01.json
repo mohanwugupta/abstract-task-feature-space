@@ -1,0 +1,8 @@
+{
+  "durationMs": 87,
+  "exitCode": 0,
+  "stderr": "",
+  "stdout": "{\"checkpoint_bytes_present\": 15009891392, \"download_log_tails\": {\"skywork_v2_llama8b_download.log\": \"\\nFetching 12 files:   0%|          | 0/12 [00:00<?, ?it/s]\\nFetching 12 files:  33%|\\u2588\\u2588\\u2588\\u258e      | 4/12 [00:00<00:01,  7.17it/s]\\nFetching 12 files:  67%|\\u2588\\u2588\\u2588\\u2588\\u2588\\u2588\\u258b   | 8/12 [00:03<00:01,  2.25it/s]\\nFetching 12 files:  75%|\\u2588\\u2588\\u2588\\u2588\\u2588\\u2588\\u2588\\u258c  | 9/12 [00:20<00:06,  2.22s/it]\\nFetching 12 files:  83%|\\u2588\\u2588\\u2588\\u2588\\u2588\\u2588\\u2588\\u2588\\u258e | 10/12 [00:21<00:04,  2.17s/it]\\nFetching 12 files:  92%|\\u2588\\u2588\\u2588\\u2588\\u2588\\u2588\\u2588\\u2588\\u2588\\u258f| 11/12 [00:22<00:02,  2.05s/it]\\nFetching 12 files: 100%|\\u2588\\u2588\\u2588\\u2588\\u2588\\u2588\\u2588\\u2588\\u2588\\u2588| 12/12 [00:24<00:00,  2.02s/it]\\nFetching 12 files: 100%|\\u2588\\u2588\\u2588\\u2588\\u2588\\u2588\\u2588\\u2588\\u2588\\u2588| 12/12 [00:24<00:00,  2.02s/it]\\n\"}, \"pilot_reports\": {}}\n",
+  "timedOut": false,
+  "truncated": false
+}

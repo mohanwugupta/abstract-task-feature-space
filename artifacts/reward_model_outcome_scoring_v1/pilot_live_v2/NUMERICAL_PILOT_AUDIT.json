@@ -1,0 +1,41 @@
+{
+  "status": "FAILED_DECLARED_BATCH_PARITY_GATE",
+  "models_scored": [
+    "skywork_v2_llama8b"
+  ],
+  "models_not_run": [
+    "skywork_v2_qwen8b"
+  ],
+  "raw_canonical_scores": 40,
+  "pilot_scalar_checks": 120,
+  "checks": [
+    {
+      "framing": "P_neutral",
+      "status": "PASS",
+      "n": 20,
+      "finite": true,
+      "repeat_max_abs": 0.0,
+      "batch_max_abs": 0.25,
+      "batch_disagreements": 0,
+      "largest_tolerance_multiple": 0.8264462809917356,
+      "minimum": 4.75,
+      "maximum": 18.625
+    },
+    {
+      "framing": "P_value",
+      "status": "FAIL",
+      "n": 20,
+      "finite": true,
+      "repeat_max_abs": 0.0,
+      "batch_max_abs": 0.296875,
+      "batch_disagreements": 2,
+      "largest_tolerance_multiple": 2.0042194092827,
+      "minimum": -7.65625,
+      "maximum": 9.375
+    }
+  ],
+  "peak_gpu_bytes": 15055901696,
+  "scoring_seconds": 29.75116884196177,
+  "no_new_preferences": true,
+  "tolerances_unchanged": true
+}

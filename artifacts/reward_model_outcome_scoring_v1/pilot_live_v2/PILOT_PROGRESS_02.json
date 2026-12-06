@@ -1,0 +1,8 @@
+{
+  "durationMs": 162,
+  "exitCode": 0,
+  "stderr": "",
+  "stdout": "{\"shared_shards\": {\"model-00001-of-00004.safetensors\": 4976698672, \"model-00002-of-00004.safetensors\": 4999802720, \"model-00003-of-00004.safetensors\": 964952064}, \"storage_receipts\": [], \"pilot_reports\": {}}\n",
+  "timedOut": false,
+  "truncated": false
+}

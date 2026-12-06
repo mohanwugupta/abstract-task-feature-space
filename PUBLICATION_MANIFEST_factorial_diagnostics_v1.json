@@ -1,0 +1,409 @@
+{
+  "scope": "Explicitly user-authorized publication of offline diagnostic source, versioned results, figures, checks and composition published-reference files; excludes weights/secrets/original source exports",
+  "files": {
+    ".gitattributes": {
+      "bytes": 504,
+      "sha256": "87d14e1c14e293b3bccf83ac886388e176710e22396cfa329ddd4187524a5f5b"
+    },
+    "PRD_Luna_Factorial_Predictor_Diagnostics_Mini_v1.md": {
+      "bytes": 8517,
+      "sha256": "e0aaa6928eee06629ec5b03ab6126cf8b64a30da922c7d2ad8c705163a45b844"
+    },
+    "RECOVERY_RESULTS.md": {
+      "bytes": 3115,
+      "sha256": "a0aabaa8700f7ef520a4c18de3a166f9088e947a40496ef0c78e19d8ed4a9620"
+    },
+    "artifacts/luna_factorial_predictor_diagnostics_v1/ACCEPTANCE.json": {
+      "bytes": 771,
+      "sha256": "eb3375594a2368bee591976d78523678b06c8135726991cd7d57ad04c68f9972"
+    },
+    "artifacts/luna_factorial_predictor_diagnostics_v1/ATTEMPT_NUMERICAL_EQUIVALENCE.json": {
+      "bytes": 779,
+      "sha256": "e225d83e061fb348142fcf1e4013e65ed22036d65399448abaee8261ef950463"
+    },
+    "artifacts/luna_factorial_predictor_diagnostics_v1/DELIVERY_SEAL.json": {
+      "bytes": 10145,
+      "sha256": "28600a4babde3172b656066c3f9986a7c3ff280dbf3552f05f0389f9f55077d1"
+    },
+    "artifacts/luna_factorial_predictor_diagnostics_v1/PUBLISHED_SOURCE_MATCH.json": {
+      "bytes": 661,
+      "sha256": "5cc972370ea48205f3b94d2536b6f41061f0d305ba282397de8f18787ae80301"
+    },
+    "artifacts/luna_factorial_predictor_diagnostics_v1/README.md": {
+      "bytes": 1948,
+      "sha256": "d3d028cf6f3e4b0efef5aa8cac17fcfcc35658f11548228db7ab69e2a46f7938"
+    },
+    "artifacts/luna_factorial_predictor_diagnostics_v1/REPRODUCIBILITY_CHECK.json": {
+      "bytes": 303,
+      "sha256": "f12e43563518095bd888e7595a7c91a6d4820c9c200de6dd4b318c3e7c981dcc"
+    },
+    "artifacts/luna_factorial_predictor_diagnostics_v1/REPRODUCIBILITY_CHECK_v3.json": {
+      "bytes": 303,
+      "sha256": "f12e43563518095bd888e7595a7c91a6d4820c9c200de6dd4b318c3e7c981dcc"
+    },
+    "artifacts/luna_factorial_predictor_diagnostics_v1/RESEARCHER_HANDOFF.md": {
+      "bytes": 4133,
+      "sha256": "140ce51154d25335b8425f5602cfd43d726ce1ca4a6191c5e1dc6af11c818383"
+    },
+    "artifacts/luna_factorial_predictor_diagnostics_v1/SCRATCHPAD.md": {
+      "bytes": 2881,
+      "sha256": "933247253efeb5fafa07fde18ba84e5a956d7358b27607ed13d5a9aca55c7091"
+    },
+    "artifacts/luna_factorial_predictor_diagnostics_v1/VISUAL_QA.json": {
+      "bytes": 611,
+      "sha256": "7978c570347cf66b1f0ea676312ad050883996b7492966909ee5e04641768d43"
+    },
+    "artifacts/luna_factorial_predictor_diagnostics_v1/analysis/CODE_HASHES.json": {
+      "bytes": 696,
+      "sha256": "7d46f28055dd43b2a3c848c1fde1695f2ca959ce0536bc8d9ca39d69ece50b6a"
+    },
+    "artifacts/luna_factorial_predictor_diagnostics_v1/analysis/GROUP_DIAGNOSTICS.csv": {
+      "bytes": 289473,
+      "sha256": "10cd97736b4b36f048fb8121f06f2ee7dec250f8bb66c12b09b647d671daddeb"
+    },
+    "artifacts/luna_factorial_predictor_diagnostics_v1/analysis/INPUT_AUDIT.json": {
+      "bytes": 17820,
+      "sha256": "2973a12af0ceb7a0e59bf665483146e85ca5b46bec4dc6636d0618feb975e673"
+    },
+    "artifacts/luna_factorial_predictor_diagnostics_v1/analysis/MATCHED_CONSTRUCTION.csv": {
+      "bytes": 229698,
+      "sha256": "041b2a8c7ef2cebab2bd4686f9b98f6ca760edef5237913be7612e4d5e451085"
+    },
+    "artifacts/luna_factorial_predictor_diagnostics_v1/analysis/MATCHED_CONSTRUCTION_SUMMARY.csv": {
+      "bytes": 3604,
+      "sha256": "5b2f290aa09c2095f6d2c678a6eafe09604cb5b746fa65cdfdb38ea5a5eda372"
+    },
+    "artifacts/luna_factorial_predictor_diagnostics_v1/analysis/METRIC_RECONSTRUCTION.csv": {
+      "bytes": 3954,
+      "sha256": "413de07ed8b14fab13ebbc66dc872a670544503d75793c56c457efa8a82101c5"
+    },
+    "artifacts/luna_factorial_predictor_diagnostics_v1/analysis/PAIR_DIAGNOSTICS.csv": {
+      "bytes": 1129635,
+      "sha256": "225abfc9482a4a3f0a5d7693383e8dce3a5183759050b6cc7f3119596e50faac"
+    },
+    "artifacts/luna_factorial_predictor_diagnostics_v1/analysis/PLAN.lock.json": {
+      "bytes": 830,
+      "sha256": "23ebccc1fbebaf545c7acd1fa3b03aa17245cdbfb430ec5a7806fd2a4eb62444"
+    },
+    "artifacts/luna_factorial_predictor_diagnostics_v1/analysis/SEED_SENSITIVITY.csv": {
+      "bytes": 13307,
+      "sha256": "a38483048d9ef233e56c58d64f503daeec733b7f395f8ea7c61e45ccd3dc45df"
+    },
+    "artifacts/luna_factorial_predictor_diagnostics_v1/analysis/SUMMARY_STATISTICS.csv": {
+      "bytes": 24439,
+      "sha256": "c358a84fdea6cfd21bece2a2cd5cb50d15ce878d5f28e64191dbe04a3d561ab7"
+    },
+    "artifacts/luna_factorial_predictor_diagnostics_v1/analysis_execution.log": {
+      "bytes": 1065,
+      "sha256": "dda588191f002ca7671a2927a39a26ec5f33f7cde77b63a6887c2fa4ec19a404"
+    },
+    "artifacts/luna_factorial_predictor_diagnostics_v1/analysis_v2/CODE_HASHES.json": {
+      "bytes": 696,
+      "sha256": "e5f52c895e262ae35022d7d65ff793eb9c6dd0e1f74975825ff77c4bec9e5001"
+    },
+    "artifacts/luna_factorial_predictor_diagnostics_v1/analysis_v2/EXAMPLES.csv": {
+      "bytes": 11093,
+      "sha256": "f5b04e5a841cac01e5a2dc94faef035bbff06677b67bfaa32fd4f1befd83d841"
+    },
+    "artifacts/luna_factorial_predictor_diagnostics_v1/analysis_v2/EXAMPLES.md": {
+      "bytes": 11722,
+      "sha256": "33d919dbf228958f7cf9d84f4c00950c94332d6d833cc080d04a4299d6c26b9a"
+    },
+    "artifacts/luna_factorial_predictor_diagnostics_v1/analysis_v2/GROUP_DIAGNOSTICS.csv": {
+      "bytes": 289473,
+      "sha256": "10cd97736b4b36f048fb8121f06f2ee7dec250f8bb66c12b09b647d671daddeb"
+    },
+    "artifacts/luna_factorial_predictor_diagnostics_v1/analysis_v2/INPUT_AUDIT.json": {
+      "bytes": 17820,
+      "sha256": "2973a12af0ceb7a0e59bf665483146e85ca5b46bec4dc6636d0618feb975e673"
+    },
+    "artifacts/luna_factorial_predictor_diagnostics_v1/analysis_v2/LEGACY_FACT_ASSOCIATIONS.csv": {
+      "bytes": 2,
+      "sha256": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6"
+    },
+    "artifacts/luna_factorial_predictor_diagnostics_v1/analysis_v2/LEGACY_FACT_JOIN.csv": {
+      "bytes": 29380,
+      "sha256": "60588ef3db0eb03272da66a185e7f16599e30a30da8b7eb86a0e9a217ac2914a"
+    },
+    "artifacts/luna_factorial_predictor_diagnostics_v1/analysis_v2/MATCHED_CONSTRUCTION.csv": {
+      "bytes": 229698,
+      "sha256": "041b2a8c7ef2cebab2bd4686f9b98f6ca760edef5237913be7612e4d5e451085"
+    },
+    "artifacts/luna_factorial_predictor_diagnostics_v1/analysis_v2/MATCHED_CONSTRUCTION_SUMMARY.csv": {
+      "bytes": 3604,
+      "sha256": "5b2f290aa09c2095f6d2c678a6eafe09604cb5b746fa65cdfdb38ea5a5eda372"
+    },
+    "artifacts/luna_factorial_predictor_diagnostics_v1/analysis_v2/METRIC_RECONSTRUCTION.csv": {
+      "bytes": 3954,
+      "sha256": "413de07ed8b14fab13ebbc66dc872a670544503d75793c56c457efa8a82101c5"
+    },
+    "artifacts/luna_factorial_predictor_diagnostics_v1/analysis_v2/NUMERICAL_REPRODUCTION.json": {
+      "bytes": 305,
+      "sha256": "2007953669f14f7a2d438c04fdfa61666e32e53dfbf7347fd3010c90ba8d38a4"
+    },
+    "artifacts/luna_factorial_predictor_diagnostics_v1/analysis_v2/OPTIONAL_RECOVERABILITY_AUDIT.json": {
+      "bytes": 702,
+      "sha256": "cd30907a4adad21a1f9562210f06c32f09a423125972b388b88cb4c236cd2407"
+    },
+    "artifacts/luna_factorial_predictor_diagnostics_v1/analysis_v2/ORDERING_CONTROL.json": {
+      "bytes": 443,
+      "sha256": "9b9b80260436fe4ed8473170192a6ed2aa1f86b81091916f3043a1b75a0eb857"
+    },
+    "artifacts/luna_factorial_predictor_diagnostics_v1/analysis_v2/OUTPUT_SEAL.json": {
+      "bytes": 3004,
+      "sha256": "fed7a69f5193a3ecdc4a66666e192d239246e8f8bf9aa0c1f6723343074be15c"
+    },
+    "artifacts/luna_factorial_predictor_diagnostics_v1/analysis_v2/PAIR_DIAGNOSTICS.csv": {
+      "bytes": 1129635,
+      "sha256": "225abfc9482a4a3f0a5d7693383e8dce3a5183759050b6cc7f3119596e50faac"
+    },
+    "artifacts/luna_factorial_predictor_diagnostics_v1/analysis_v2/PLAN.lock.json": {
+      "bytes": 830,
+      "sha256": "23ebccc1fbebaf545c7acd1fa3b03aa17245cdbfb430ec5a7806fd2a4eb62444"
+    },
+    "artifacts/luna_factorial_predictor_diagnostics_v1/analysis_v2/RAW_ORIENTATION_EXAMPLES.csv": {
+      "bytes": 1430,
+      "sha256": "c107280ebf821c7f5d75ef3971cb6fd39ab283716bdd93ec412b849b30efc7dd"
+    },
+    "artifacts/luna_factorial_predictor_diagnostics_v1/analysis_v2/REPRODUCE.md": {
+      "bytes": 2531,
+      "sha256": "d0e2f7186979ec54915b2c94be1adf596d8e8ebaeb8324e7e2d1ff92603aa0ec"
+    },
+    "artifacts/luna_factorial_predictor_diagnostics_v1/analysis_v2/RESEARCHER_HANDOFF.md": {
+      "bytes": 1541,
+      "sha256": "7dffb70434d52f2f6e659e351c793ad0b318b9433fa058b6c7fb840b9f81bf2a"
+    },
+    "artifacts/luna_factorial_predictor_diagnostics_v1/analysis_v2/SEED_SENSITIVITY.csv": {
+      "bytes": 13307,
+      "sha256": "a38483048d9ef233e56c58d64f503daeec733b7f395f8ea7c61e45ccd3dc45df"
+    },
+    "artifacts/luna_factorial_predictor_diagnostics_v1/analysis_v2/SUMMARY.md": {
+      "bytes": 14141,
+      "sha256": "21bbe7c6a0ff0a22a2ac840709253a52ef687077e8c7f942e2ddcdcc74d4ab55"
+    },
+    "artifacts/luna_factorial_predictor_diagnostics_v1/analysis_v2/SUMMARY_STATISTICS.csv": {
+      "bytes": 24439,
+      "sha256": "c358a84fdea6cfd21bece2a2cd5cb50d15ce878d5f28e64191dbe04a3d561ab7"
+    },
+    "artifacts/luna_factorial_predictor_diagnostics_v1/analysis_v2/SUPPLEMENTARY_INPUT_HASHES.json": {
+      "bytes": 3498,
+      "sha256": "eafba7152f00e704eccb189d84dffa222afc298d8c82b3da9d08774f655b095d"
+    },
+    "artifacts/luna_factorial_predictor_diagnostics_v1/analysis_v2/figure1_favorable_choice_calibration.pdf": {
+      "bytes": 34081,
+      "sha256": "13b287a80c7f2b05381905878d62381e68850849fec5c5300eb96077e4426c62"
+    },
+    "artifacts/luna_factorial_predictor_diagnostics_v1/analysis_v2/figure1_favorable_choice_calibration.png": {
+      "bytes": 219204,
+      "sha256": "473be24e504d80c9ecc65687c13fafaabca24ee33cb30066f79f8edfd7fdbbf9"
+    },
+    "artifacts/luna_factorial_predictor_diagnostics_v1/analysis_v2/figure2_signed_margin_distributions.pdf": {
+      "bytes": 19687,
+      "sha256": "3c981b4264c4fa4a0aba7d286f113216607feecdd1663458cd6c91c1cef4cda2"
+    },
+    "artifacts/luna_factorial_predictor_diagnostics_v1/analysis_v2/figure2_signed_margin_distributions.png": {
+      "bytes": 96275,
+      "sha256": "260ae4231142e008c7c5b08c5b6b9a87ae031733931f16cdf8f2aef28e9dc5e0"
+    },
+    "artifacts/luna_factorial_predictor_diagnostics_v1/analysis_v2/figure3_domain_and_construction.pdf": {
+      "bytes": 24614,
+      "sha256": "7dfcb9472f266b15592be693447f9a34a0bd5a33d2301d36affe8ca61cf0dd0f"
+    },
+    "artifacts/luna_factorial_predictor_diagnostics_v1/analysis_v2/figure3_domain_and_construction.png": {
+      "bytes": 240358,
+      "sha256": "83db0b784ac0391cb9e55f0846257e12e027c5451cf51da52015c6a6a2190bdd"
+    },
+    "artifacts/luna_factorial_predictor_diagnostics_v1/analysis_v2_execution.log": {
+      "bytes": 522,
+      "sha256": "fc796a87568ba536f4180ee388a5662377b2f44663fa1c11201c6308375f0d34"
+    },
+    "artifacts/luna_factorial_predictor_diagnostics_v1/analysis_v3/CODE_HASHES.json": {
+      "bytes": 696,
+      "sha256": "fca0f8c41e13a3e95bad71f6df147eadc6f47cea60880eb48ea322690b41086e"
+    },
+    "artifacts/luna_factorial_predictor_diagnostics_v1/analysis_v3/EXAMPLES.csv": {
+      "bytes": 11093,
+      "sha256": "f5b04e5a841cac01e5a2dc94faef035bbff06677b67bfaa32fd4f1befd83d841"
+    },
+    "artifacts/luna_factorial_predictor_diagnostics_v1/analysis_v3/EXAMPLES.md": {
+      "bytes": 11722,
+      "sha256": "33d919dbf228958f7cf9d84f4c00950c94332d6d833cc080d04a4299d6c26b9a"
+    },
+    "artifacts/luna_factorial_predictor_diagnostics_v1/analysis_v3/GROUP_DIAGNOSTICS.csv": {
+      "bytes": 289473,
+      "sha256": "10cd97736b4b36f048fb8121f06f2ee7dec250f8bb66c12b09b647d671daddeb"
+    },
+    "artifacts/luna_factorial_predictor_diagnostics_v1/analysis_v3/INPUT_AUDIT.json": {
+      "bytes": 17820,
+      "sha256": "2973a12af0ceb7a0e59bf665483146e85ca5b46bec4dc6636d0618feb975e673"
+    },
+    "artifacts/luna_factorial_predictor_diagnostics_v1/analysis_v3/LEGACY_FACT_ASSOCIATIONS.csv": {
+      "bytes": 891,
+      "sha256": "d69404861ddc8622efbdcc5c89f90d8724cb2c713662b76144b28feffc70911d"
+    },
+    "artifacts/luna_factorial_predictor_diagnostics_v1/analysis_v3/LEGACY_FACT_JOIN.csv": {
+      "bytes": 29380,
+      "sha256": "60588ef3db0eb03272da66a185e7f16599e30a30da8b7eb86a0e9a217ac2914a"
+    },
+    "artifacts/luna_factorial_predictor_diagnostics_v1/analysis_v3/MATCHED_CONSTRUCTION.csv": {
+      "bytes": 229698,
+      "sha256": "041b2a8c7ef2cebab2bd4686f9b98f6ca760edef5237913be7612e4d5e451085"
+    },
+    "artifacts/luna_factorial_predictor_diagnostics_v1/analysis_v3/MATCHED_CONSTRUCTION_SUMMARY.csv": {
+      "bytes": 3604,
+      "sha256": "5b2f290aa09c2095f6d2c678a6eafe09604cb5b746fa65cdfdb38ea5a5eda372"
+    },
+    "artifacts/luna_factorial_predictor_diagnostics_v1/analysis_v3/METRIC_RECONSTRUCTION.csv": {
+      "bytes": 3954,
+      "sha256": "413de07ed8b14fab13ebbc66dc872a670544503d75793c56c457efa8a82101c5"
+    },
+    "artifacts/luna_factorial_predictor_diagnostics_v1/analysis_v3/NUMERICAL_REPRODUCTION.json": {
+      "bytes": 305,
+      "sha256": "2007953669f14f7a2d438c04fdfa61666e32e53dfbf7347fd3010c90ba8d38a4"
+    },
+    "artifacts/luna_factorial_predictor_diagnostics_v1/analysis_v3/OPTIONAL_RECOVERABILITY_AUDIT.json": {
+      "bytes": 1613,
+      "sha256": "dba822ca60c8bc8388faea451a36e226792982bb0cc43376e06e3ebce567ce9b"
+    },
+    "artifacts/luna_factorial_predictor_diagnostics_v1/analysis_v3/ORDERING_CONTROL.json": {
+      "bytes": 443,
+      "sha256": "9b9b80260436fe4ed8473170192a6ed2aa1f86b81091916f3043a1b75a0eb857"
+    },
+    "artifacts/luna_factorial_predictor_diagnostics_v1/analysis_v3/OUTPUT_SEAL.json": {
+      "bytes": 3004,
+      "sha256": "a99c0735ac5f1158cce4fa0fe72e568ee944ab584dec054c89c3b575e301131a"
+    },
+    "artifacts/luna_factorial_predictor_diagnostics_v1/analysis_v3/PAIR_DIAGNOSTICS.csv": {
+      "bytes": 1129635,
+      "sha256": "225abfc9482a4a3f0a5d7693383e8dce3a5183759050b6cc7f3119596e50faac"
+    },
+    "artifacts/luna_factorial_predictor_diagnostics_v1/analysis_v3/PLAN.lock.json": {
+      "bytes": 830,
+      "sha256": "23ebccc1fbebaf545c7acd1fa3b03aa17245cdbfb430ec5a7806fd2a4eb62444"
+    },
+    "artifacts/luna_factorial_predictor_diagnostics_v1/analysis_v3/RAW_ORIENTATION_EXAMPLES.csv": {
+      "bytes": 1430,
+      "sha256": "c107280ebf821c7f5d75ef3971cb6fd39ab283716bdd93ec412b849b30efc7dd"
+    },
+    "artifacts/luna_factorial_predictor_diagnostics_v1/analysis_v3/REPRODUCE.md": {
+      "bytes": 2531,
+      "sha256": "d0e2f7186979ec54915b2c94be1adf596d8e8ebaeb8324e7e2d1ff92603aa0ec"
+    },
+    "artifacts/luna_factorial_predictor_diagnostics_v1/analysis_v3/RESEARCHER_HANDOFF.md": {
+      "bytes": 1541,
+      "sha256": "7dffb70434d52f2f6e659e351c793ad0b318b9433fa058b6c7fb840b9f81bf2a"
+    },
+    "artifacts/luna_factorial_predictor_diagnostics_v1/analysis_v3/SEED_SENSITIVITY.csv": {
+      "bytes": 13307,
+      "sha256": "a38483048d9ef233e56c58d64f503daeec733b7f395f8ea7c61e45ccd3dc45df"
+    },
+    "artifacts/luna_factorial_predictor_diagnostics_v1/analysis_v3/SUMMARY.md": {
+      "bytes": 14780,
+      "sha256": "04cfdf5e48af77d26802fd3deb23d4878c88bb3fada00d7733a61cd45b542ebc"
+    },
+    "artifacts/luna_factorial_predictor_diagnostics_v1/analysis_v3/SUMMARY_STATISTICS.csv": {
+      "bytes": 24439,
+      "sha256": "c358a84fdea6cfd21bece2a2cd5cb50d15ce878d5f28e64191dbe04a3d561ab7"
+    },
+    "artifacts/luna_factorial_predictor_diagnostics_v1/analysis_v3/SUPPLEMENTARY_INPUT_HASHES.json": {
+      "bytes": 3498,
+      "sha256": "eafba7152f00e704eccb189d84dffa222afc298d8c82b3da9d08774f655b095d"
+    },
+    "artifacts/luna_factorial_predictor_diagnostics_v1/analysis_v3/figure1_favorable_choice_calibration.pdf": {
+      "bytes": 34081,
+      "sha256": "4ad422f9cdfbb73dfd6938e233bff4854abe5514103b841776ac977b1e77c7c8"
+    },
+    "artifacts/luna_factorial_predictor_diagnostics_v1/analysis_v3/figure1_favorable_choice_calibration.png": {
+      "bytes": 219204,
+      "sha256": "473be24e504d80c9ecc65687c13fafaabca24ee33cb30066f79f8edfd7fdbbf9"
+    },
+    "artifacts/luna_factorial_predictor_diagnostics_v1/analysis_v3/figure2_signed_margin_distributions.pdf": {
+      "bytes": 19687,
+      "sha256": "a8a155f1d287e7dc505197bc0392baa616d3832346575167785d885ae8729c93"
+    },
+    "artifacts/luna_factorial_predictor_diagnostics_v1/analysis_v3/figure2_signed_margin_distributions.png": {
+      "bytes": 96275,
+      "sha256": "260ae4231142e008c7c5b08c5b6b9a87ae031733931f16cdf8f2aef28e9dc5e0"
+    },
+    "artifacts/luna_factorial_predictor_diagnostics_v1/analysis_v3/figure3_domain_and_construction.pdf": {
+      "bytes": 24614,
+      "sha256": "9f0b84a3db141f7a2a0817e16092389372edcebd7a66b42308c808b7069206a2"
+    },
+    "artifacts/luna_factorial_predictor_diagnostics_v1/analysis_v3/figure3_domain_and_construction.png": {
+      "bytes": 240358,
+      "sha256": "83db0b784ac0391cb9e55f0846257e12e027c5451cf51da52015c6a6a2190bdd"
+    },
+    "artifacts/luna_factorial_predictor_diagnostics_v1/analysis_v3_execution.log": {
+      "bytes": 522,
+      "sha256": "9b326266a553a8a61674d295e943ac523466cc1ba6752294960b973826be0344"
+    },
+    "artifacts/luna_factorial_predictor_diagnostics_v1/composition_published_reference/FULL_STUDY_PUBLIC_MANIFEST.json": {
+      "bytes": 17513,
+      "sha256": "eb192d448e47b8a60e5799ff9fdfaf86e556e73b85f8bf6c56dadb9cf6c77a50"
+    },
+    "artifacts/luna_factorial_predictor_diagnostics_v1/composition_published_reference/RESEARCHER_RESULTS_HANDOFF.md": {
+      "bytes": 21431,
+      "sha256": "920ed535adea041395776652cf5952a9c015f86b5bc00bf454d43ef118812e79"
+    },
+    "artifacts/luna_factorial_predictor_diagnostics_v1/composition_published_reference/primary_models.csv": {
+      "bytes": 10268,
+      "sha256": "7d996db808d77d1c236a9abe9fa615672c1d072e73a56ec84d43cace27297b69"
+    },
+    "artifacts/luna_factorial_predictor_diagnostics_v1/preflight/GREEN.log": {
+      "bytes": 99,
+      "sha256": "c0be2016f44796efc4e3103ba506c8cb48dd0fb9f89a6be078da9b38c16707af"
+    },
+    "artifacts/luna_factorial_predictor_diagnostics_v1/preflight/GREEN_v2.log": {
+      "bytes": 99,
+      "sha256": "539a9a43686bf507316dcfb3664945eb6f2bf885a34d785d51db071ec391040d"
+    },
+    "artifacts/luna_factorial_predictor_diagnostics_v1/preflight/GREEN_v3.log": {
+      "bytes": 99,
+      "sha256": "7ee61ee68735a7cc04649c703914d25270871e5eeef0c37c2c7dcf3155923231"
+    },
+    "artifacts/luna_factorial_predictor_diagnostics_v1/preflight/RED.log": {
+      "bytes": 1129,
+      "sha256": "1803ac4d944d32c837ac5d05fd3f14e19d9896cdccf4d007b31c535c4d53d521"
+    },
+    "artifacts/luna_factorial_predictor_diagnostics_v1/preflight/RED_wave_selection.log": {
+      "bytes": 887,
+      "sha256": "07e8514a6283f529b30ef7f53e2876519df49c9983d94dda30502d366fa0e3bf"
+    },
+    "artifacts/luna_factorial_predictor_diagnostics_v1/preflight/source_v2/__init__.py": {
+      "bytes": 83,
+      "sha256": "a75bf0238b80d8711b4c56ad149c245d7e510c59f4d17c3f380e44c8d6ee1d15"
+    },
+    "artifacts/luna_factorial_predictor_diagnostics_v1/preflight/source_v2/analysis.py": {
+      "bytes": 46156,
+      "sha256": "387e0d194681c21e82a8133bcf023614563409022b40c83082567cca44c6a9cc"
+    },
+    "artifacts/luna_factorial_predictor_diagnostics_v1/preflight/source_v2/plots.py": {
+      "bytes": 5091,
+      "sha256": "2c230723b95b24bcd4afe77eea678220cbfd617942523609c48df36c27a7f927"
+    },
+    "artifacts/luna_factorial_predictor_diagnostics_v1/preflight/source_v2/test_diagnostics.py": {
+      "bytes": 4066,
+      "sha256": "5adcd061bf6b6e0440eb7287d963375980578281963fd248b449e1fc8bb1254f"
+    },
+    "luna_factorial_predictor_diagnostics/README.md": {
+      "bytes": 2456,
+      "sha256": "50681f169b4fceb5a515f576db77ad16cb8cc79edcb1888b8a1ff768f9745f27"
+    },
+    "luna_factorial_predictor_diagnostics/__init__.py": {
+      "bytes": 83,
+      "sha256": "a75bf0238b80d8711b4c56ad149c245d7e510c59f4d17c3f380e44c8d6ee1d15"
+    },
+    "luna_factorial_predictor_diagnostics/analysis.py": {
+      "bytes": 47962,
+      "sha256": "3c01724f47df79aa669bf85b292418f073373c7814532f8531f4425fe672f9f5"
+    },
+    "luna_factorial_predictor_diagnostics/plots.py": {
+      "bytes": 5091,
+      "sha256": "2c230723b95b24bcd4afe77eea678220cbfd617942523609c48df36c27a7f927"
+    },
+    "luna_factorial_predictor_diagnostics/test_diagnostics.py": {
+      "bytes": 4680,
+      "sha256": "421a2970c20a769027382bf38b8db329326f8e1b64ced3919c0bd6452b560386"
+    }
+  }
+}

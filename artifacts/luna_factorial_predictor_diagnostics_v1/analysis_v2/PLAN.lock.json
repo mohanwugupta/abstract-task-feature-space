@@ -1,0 +1,13 @@
+{
+  "version": "LUNA_FACTORIAL_PREDICTOR_DIAGNOSTICS_MINI_V1",
+  "weak_upper_probability": 0.55,
+  "near_unanimous_empirical_threshold": 0.95,
+  "tie_convention": "Exact floating probability0.5; kept separate, never counted as correct sign",
+  "primary": "equal-order balanced probabilities; pair-equal margins; valid-judgment-weighted physical-order loss/Brier",
+  "uncertainty": "original10000 domain-stratified complete-family bootstrap draws, fixed forecasts",
+  "examples": "independent mean; directional empirical balanced favorable rate>=.95; five smallest signed margins<0, then five smallest absolute margins excluding first selection; pair_id tie break",
+  "new_model_training": false,
+  "new_preferences": 0,
+  "network_calls": 0,
+  "tradeoffs": "No favorable outcome; canonical probability and absolute margin only"
+}

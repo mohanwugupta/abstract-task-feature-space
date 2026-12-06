@@ -1,0 +1,34 @@
+FFF                                                                      [100%]
+=================================== FAILURES ===================================
+____ test_fp32_activations_match_full_cast_without_changing_weights[llama] _____
+
+family = 'llama'
+
+    @pytest.mark.parametrize('family',['llama','qwen3'])
+    def test_fp32_activations_match_full_cast_without_changing_weights(family):
+>       from .numerical_precision import fp32_activations
+E       ModuleNotFoundError: No module named 'reward_model_baselines.operations.numerical_precision'
+
+reward_model_baselines/operations/test_numerical_precision.py:8: ModuleNotFoundError
+____ test_fp32_activations_match_full_cast_without_changing_weights[qwen3] _____
+
+family = 'qwen3'
+
+    @pytest.mark.parametrize('family',['llama','qwen3'])
+    def test_fp32_activations_match_full_cast_without_changing_weights(family):
+>       from .numerical_precision import fp32_activations
+E       ModuleNotFoundError: No module named 'reward_model_baselines.operations.numerical_precision'
+
+reward_model_baselines/operations/test_numerical_precision.py:8: ModuleNotFoundError
+___________ test_precision_context_restores_methods_after_exception ____________
+
+    def test_precision_context_restores_methods_after_exception():
+>       from .numerical_precision import fp32_activations
+E       ModuleNotFoundError: No module named 'reward_model_baselines.operations.numerical_precision'
+
+reward_model_baselines/operations/test_numerical_precision.py:27: ModuleNotFoundError
+=========================== short test summary info ============================
+FAILED reward_model_baselines/operations/test_numerical_precision.py::test_fp32_activations_match_full_cast_without_changing_weights[llama]
+FAILED reward_model_baselines/operations/test_numerical_precision.py::test_fp32_activations_match_full_cast_without_changing_weights[qwen3]
+FAILED reward_model_baselines/operations/test_numerical_precision.py::test_precision_context_restores_methods_after_exception
+3 failed in 2.94s

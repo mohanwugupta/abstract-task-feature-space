@@ -1,0 +1,11 @@
+variant,condition,max_abs,outside_original_numpy_tolerance,hidden_max_abs,manual_fp32_head_batch_difference
+original,paired_left_default,0.296875,2,0.25,0.30019402503967285
+original,duplicate_no_padding,0.296875,3,0.25,0.30019402503967285
+strict_bf16_accumulation,paired_left_default,0.375,2,0.25,0.37335777282714844
+strict_bf16_accumulation,duplicate_no_padding,0.375,4,0.25,0.35399532318115234
+fp32_linear,paired_left_default,0.25,3,0.25,0.2395625114440918
+fp32_linear,duplicate_no_padding,0.21875,3,0.25,0.20534229278564453
+fp32_attention,paired_left_default,0.203125,3,0.25,0.2021012306213379
+fp32_attention,duplicate_no_padding,0.25,10,0.25,0.25228190422058105
+fp32_linear_and_attention,paired_left_default,0.171875,2,0.1875,0.17115461826324463
+fp32_linear_and_attention,duplicate_no_padding,0.1875,2,0.1875,0.18091422319412231

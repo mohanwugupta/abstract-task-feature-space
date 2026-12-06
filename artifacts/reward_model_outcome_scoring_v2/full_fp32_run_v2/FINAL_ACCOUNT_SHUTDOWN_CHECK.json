@@ -1,0 +1,12 @@
+{
+  "status": "PASS_ALL_FIVE_OWNED_PODS_TERMINATED_OR_ABSENT",
+  "owned_status": {
+    "y95yve43rtmde3": "ABSENT",
+    "s6s12ohdeq9dp8": "ABSENT",
+    "dls9yq17wjmi3j": "ABSENT",
+    "oh30i8tm1hw4zg": "ABSENT",
+    "y6izq36n4259ng": "ABSENT"
+  },
+  "other_pods_untouched": true,
+  "time": 1796174915.4058912
+}

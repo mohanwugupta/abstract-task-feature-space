@@ -1,0 +1,46 @@
+[workspace]
+name = "luna-external-reward-baselines"
+version = "1.0.0"
+channels = ["conda-forge"]
+platforms = ["linux-64", "osx-arm64"]
+
+[system-requirements]
+cuda = "12.8"
+libc = { family = "glibc", version = "2.28" }
+
+[dependencies]
+python = "==3.11.8"
+pip = "==25.0"
+
+[pypi-dependencies]
+torch = "==2.8.0"
+transformers = "==4.56.1"
+accelerate = "==1.11.0"
+huggingface-hub = "==0.35.3"
+numpy = "==2.2.6"
+scipy = "==1.16.1"
+pandas = "==2.3.2"
+scikit-learn = "==1.7.1"
+matplotlib = "==3.10.5"
+pytest = "==8.4.1"
+pyyaml = "==6.0.2"
+safetensors = "==0.6.2"
+tokenizers = "==0.22.0"
+jinja2 = "==3.1.6"
+
+[activation.env]
+PYTHONPATH = ".."
+TOKENIZERS_PARALLELISM = "false"
+HF_HUB_OFFLINE = "1"
+TRANSFORMERS_OFFLINE = "1"
+CUBLAS_WORKSPACE_CONFIG = ":4096:8"
+
+[tasks]
+test = "python -m pytest tests -q"
+prepare = "python -m reward_model_baselines prepare"
+preflight = "python -m reward_model_baselines preflight"
+verify = "python -m reward_model_baselines verify"
+pilot = "python -m reward_model_baselines score --scope pilot"
+score = "python -m reward_model_baselines score --scope full"
+fit = "python -m reward_model_baselines fit"
+evaluate = "python -m reward_model_baselines evaluate"

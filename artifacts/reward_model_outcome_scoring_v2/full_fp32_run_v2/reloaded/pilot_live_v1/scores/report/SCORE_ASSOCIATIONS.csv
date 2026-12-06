@@ -1,0 +1,9 @@
+first,second,partition,n,spearman,mean_score_difference,median_absolute_difference,max_absolute_difference,within_model_template_effect,note
+skywork_v2_llama8b:P_neutral,skywork_v2_llama8b:P_value,source,510,0.5128132885148031,-12.276589034936007,11.169681340456009,29.363872528076172,True,Raw scales across models are not commensurate; ranks are compared descriptively
+skywork_v2_llama8b:P_neutral,skywork_v2_llama8b:P_value,factorial,400,0.8410763899028937,-3.5164558713138105,3.4620304107666016,12.1089648604393,True,Raw scales across models are not commensurate; ranks are compared descriptively
+skywork_v2_llama8b:P_neutral,skywork_v2_qwen8b:P_neutral,source,510,0.624780066775479,-12.433284217586705,12.605434775352478,19.975343704223633,False,Raw scales across models are not commensurate; ranks are compared descriptively
+skywork_v2_llama8b:P_neutral,skywork_v2_qwen8b:P_neutral,factorial,400,0.6662696016663987,-10.362790253683924,10.670263171195984,20.194005012512207,False,Raw scales across models are not commensurate; ranks are compared descriptively
+skywork_v2_llama8b:P_value,skywork_v2_qwen8b:P_value,source,510,0.7831106390937569,-3.403750477000779,4.327394783496857,15.016633749008179,False,Raw scales across models are not commensurate; ranks are compared descriptively
+skywork_v2_llama8b:P_value,skywork_v2_qwen8b:P_value,factorial,400,0.7326501415633846,-7.3695372364670035,7.840525507926941,15.77867579460144,False,Raw scales across models are not commensurate; ranks are compared descriptively
+skywork_v2_qwen8b:P_neutral,skywork_v2_qwen8b:P_value,source,510,0.5287717369155591,-3.2470552943500817,2.6993608474731445,12.463657855987549,True,Raw scales across models are not commensurate; ranks are compared descriptively
+skywork_v2_qwen8b:P_neutral,skywork_v2_qwen8b:P_value,factorial,400,0.7091031818948867,-0.5232028540968895,0.801810085773468,3.87065327167511,True,Raw scales across models are not commensurate; ranks are compared descriptively

@@ -1,0 +1,50 @@
+ WARN Encountered 1 warning while parsing the manifest:
+  ⚠ the `[system-requirements]` table is deprecated in favor of virtual
+  │ packages on `platforms`
+    ╭─[/root/projects/abstract-task-feature-space/reward_model_baselines/pixi.toml:7:1]
+  6 │     
+  7 │ ╭─▶ [system-requirements]
+  8 │ │   cuda = "12.8"
+  9 │ ├─▶ libc = { family = "glibc", version = "2.28" }
+    · ╰──── declare these on the `platforms` entries instead
+ 10 │     
+    ╰────
+  help: e.g. platforms = [{ name = "my-linux-64", subdir = "linux-64", cuda =
+        "12.8", glibc = "2.28" }, "osx-arm64"]
+
+The default environment has been installed.
+{
+  "status": "PASS",
+  "original_inputs": "NOT_RECHECKED_ON_THIS_HOST",
+  "original_files_checked": 0,
+  "logical_outcomes": 910,
+  "source": 510,
+  "factorial": 400,
+  "seals_verified": [
+    "DATA_SEAL.json",
+    "TOKENIZATION_SEAL.json",
+    "SOURCE_REFERENCE_SEAL.json",
+    "PREFLIGHT_SEAL_v2.json"
+  ],
+  "paid_calls": 0,
+  "reward_scores": "NOT_CHECKED_BY_PREFLIGHT_VERIFIER",
+  "new_preferences": 0
+}
+.........                                                                [100%]
+9 passed in 12.28s
+NVIDIA RTX PRO 4000 Blackwell (12, 0)
+Traceback (most recent call last):
+  File "/root/scratch/remote_pilot.py", line 69, in <module>
+    try:main()
+        ^^^^^^
+  File "/root/scratch/remote_pilot.py", line 63, in main
+    subprocess.run([str(python),'-m','reward_model_baselines','score','--scope','pilot','--run',str(LOCAL/'scores'),'--model',mid,'--checkpoint',str(dest),'--authorization',str(LOCAL/'AUTHORIZATION.json')],stdout=f,stderr=subprocess.STDOUT,check=True)
+  File "/root/projects/abstract-task-feature-space/reward_model_baselines/.pixi/envs/default/lib/python3.11/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['/root/projects/abstract-task-feature-space/reward_model_baselines/.pixi/envs/default/bin/python', '-m', 'reward_model_baselines', 'score', '--scope', 'pilot', '--run', '/root/scratch/rm_pilot/scores', '--model', 'skywork_v2_llama8b', '--checkpoint', '/root/scratch/models/Skywork--Skywork-Reward-V2-Llama-3.1-8B--cba2f842f3f1af2f1b2f0d35e794d789976390c5', '--authorization', '/root/scratch/rm_pilot/AUTHORIZATION.json']' returned non-zero exit status 1.
+Traceback (most recent call last):
+  File "/root/scratch/rm_pilot/bootstrap.py", line 22, in <module>
+    subprocess.run([python,'/root/scratch/remote_pilot.py'],check=True,cwd=project)
+  File "/usr/lib/python3.12/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['/root/projects/abstract-task-feature-space/reward_model_baselines/.pixi/envs/default/bin/python', '/root/scratch/remote_pilot.py']' returned non-zero exit status 1.

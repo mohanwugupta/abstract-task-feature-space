@@ -1,0 +1,31 @@
+{
+  "runtime": {
+    "python": "3.11.8",
+    "platform": "Linux-6.8.0-149-generic-x86_64-with-glibc2.39",
+    "packages": {
+      "torch": "2.8.0",
+      "transformers": "4.56.1",
+      "accelerate": "1.11.0",
+      "huggingface-hub": "0.35.3",
+      "numpy": "2.2.6",
+      "scipy": "1.16.1",
+      "pandas": "2.3.2",
+      "scikit-learn": "1.7.1"
+    },
+    "git_commit": null,
+    "gpu_driver": "NVIDIA RTX PRO 4000 Blackwell, 595.112.07, 24467 MiB",
+    "git_dirty": false,
+    "pod_id": "oh30i8tm1hw4zg",
+    "environment": {
+      "CUDA_VISIBLE_DEVICES": "0",
+      "HF_HOME": "/root/scratch/hf",
+      "SPAR_SCRATCH": "/root/scratch"
+    }
+  },
+  "scope": "NUMERICAL_DIAGNOSTICS_ONLY",
+  "model": "skywork_v2_llama8b",
+  "revision": "cba2f842f3f1af2f1b2f0d35e794d789976390c5",
+  "new_preferences": 0,
+  "new_outcomes": 0,
+  "checkpoint_downloaded": false
+}

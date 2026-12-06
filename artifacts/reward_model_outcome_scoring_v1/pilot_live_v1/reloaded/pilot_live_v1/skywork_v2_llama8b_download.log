@@ -1,0 +1,31 @@
+Traceback (most recent call last):
+  File "/root/projects/abstract-task-feature-space/reward_model_baselines/.pixi/envs/default/lib/python3.11/site-packages/huggingface_hub/file_download.py", line 402, in http_get
+    import hf_transfer  # type: ignore[no-redef]
+    ^^^^^^^^^^^^^^^^^^
+ModuleNotFoundError: No module named 'hf_transfer'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "<string>", line 4, in <module>
+  File "/root/projects/abstract-task-feature-space/reward_model_baselines/.pixi/envs/default/lib/python3.11/site-packages/huggingface_hub/utils/_validators.py", line 114, in _inner_fn
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/root/projects/abstract-task-feature-space/reward_model_baselines/.pixi/envs/default/lib/python3.11/site-packages/huggingface_hub/_snapshot_download.py", line 330, in snapshot_download
+    _inner_hf_hub_download(file)
+  File "/root/projects/abstract-task-feature-space/reward_model_baselines/.pixi/envs/default/lib/python3.11/site-packages/huggingface_hub/_snapshot_download.py", line 306, in _inner_hf_hub_download
+    return hf_hub_download(
+           ^^^^^^^^^^^^^^^^
+  File "/root/projects/abstract-task-feature-space/reward_model_baselines/.pixi/envs/default/lib/python3.11/site-packages/huggingface_hub/utils/_validators.py", line 114, in _inner_fn
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/root/projects/abstract-task-feature-space/reward_model_baselines/.pixi/envs/default/lib/python3.11/site-packages/huggingface_hub/file_download.py", line 990, in hf_hub_download
+    return _hf_hub_download_to_local_dir(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/projects/abstract-task-feature-space/reward_model_baselines/.pixi/envs/default/lib/python3.11/site-packages/huggingface_hub/file_download.py", line 1300, in _hf_hub_download_to_local_dir
+    _download_to_tmp_and_move(
+  File "/root/projects/abstract-task-feature-space/reward_model_baselines/.pixi/envs/default/lib/python3.11/site-packages/huggingface_hub/file_download.py", line 1738, in _download_to_tmp_and_move
+    http_get(
+  File "/root/projects/abstract-task-feature-space/reward_model_baselines/.pixi/envs/default/lib/python3.11/site-packages/huggingface_hub/file_download.py", line 404, in http_get
+    raise ValueError(
+ValueError: Fast download using 'hf_transfer' is enabled (HF_HUB_ENABLE_HF_TRANSFER=1) but 'hf_transfer' package is not available in your environment. Try `pip install hf_transfer`.

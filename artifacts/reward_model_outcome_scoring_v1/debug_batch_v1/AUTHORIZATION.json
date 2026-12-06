@@ -1,0 +1,29 @@
+{
+  "authorized": true,
+  "approval_record": "User requested debugging within original $20, prior attempts preserved; diagnostics only",
+  "scope": [
+    "pilot"
+  ],
+  "model_ids": [
+    "skywork_v2_llama8b",
+    "skywork_v2_qwen8b"
+  ],
+  "compute_budget_usd": 2,
+  "total_budget_usd": 19.6,
+  "non_compute_max_liability_usd": 12,
+  "gpu_rate_usd_hour": 0.57,
+  "max_runtime_seconds": 7200,
+  "checkpoint_download_authorized": false,
+  "maintainer_approved": true,
+  "license_approved": true,
+  "billing_timeout_verified": true,
+  "pod_id": "dls9yq17wjmi3j",
+  "pod_started_at_utc": "2026-12-01T23:44:17.056781+00:00",
+  "billing_deadline_utc": "2026-12-02T01:44:17.056781+00:00",
+  "approved_model_paths": {
+    "skywork_v2_llama8b": "/root/scratch/models/Skywork--Skywork-Reward-V2-Llama-3.1-8B--cba2f842f3f1af2f1b2f0d35e794d789976390c5",
+    "skywork_v2_qwen8b": "/root/scratch/models/Skywork--Skywork-Reward-V2-Qwen3-8B--6f19fdefb933293d4898bdb59a96f7223d998659"
+  },
+  "approved_local_staging": true,
+  "operations_scope": "numerical_diagnostics"
+}

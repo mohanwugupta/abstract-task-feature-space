@@ -1,0 +1,12 @@
+F                                                                        [100%]
+=================================== FAILURES ===================================
+____________ test_v2_declares_precision_and_has_distinct_cache_keys ____________
+
+    def test_v2_declares_precision_and_has_distinct_cache_keys():
+>       from reward_model_baselines_fp32_v2.core import settings
+E       ModuleNotFoundError: No module named 'reward_model_baselines_fp32_v2.core'
+
+reward_model_baselines_fp32_v2/tests/test_precision_contract.py:2: ModuleNotFoundError
+=========================== short test summary info ============================
+FAILED reward_model_baselines_fp32_v2/tests/test_precision_contract.py::test_v2_declares_precision_and_has_distinct_cache_keys
+1 failed in 0.08s

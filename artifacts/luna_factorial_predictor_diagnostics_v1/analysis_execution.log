@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/Users/mg9965/Desktop/abstract-task-feature-space/luna_factorial_predictor_diagnostics/analysis.py", line 380, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/Users/mg9965/Desktop/abstract-task-feature-space/luna_factorial_predictor_diagnostics/analysis.py", line 369, in main
+    inputs=raw_examples(out,results['meta']);inputs.update(optional_recoverability(results['long'],results['pairs'],out,results['draws']));write(out/'SUPPLEMENTARY_INPUT_HASHES.json',inputs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/mg9965/Desktop/abstract-task-feature-space/luna_factorial_predictor_diagnostics/analysis.py", line 225, in raw_examples
+    if len(found)!=6:raise ValueError('Missing mechanical raw orientation examples')
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: Missing mechanical raw orientation examples

@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "path": "/workspace/results/luna_pairwise_cross_encoder_v1/recovery_final_v1/SCIENCE_REPORTS_AND_PROVENANCE.tar.gz",
+  "sha256": "f6ad3cf70fb56d682453a46167beb387c250978d3625fd2ff2c9bf921423c0f1",
+  "bytes": 13098400,
+  "global_readback_verified": true,
+  "cpu_only": true
+}

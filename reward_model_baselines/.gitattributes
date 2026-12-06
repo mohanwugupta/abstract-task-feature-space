@@ -1,0 +1,2 @@
+# Hash-pinned snapshots/configs must retain exact bytes across checkouts.
+* -text

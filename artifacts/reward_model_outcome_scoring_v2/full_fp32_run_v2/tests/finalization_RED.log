@@ -1,0 +1,32 @@
+FFF                                                                      [100%]
+=================================== FAILURES ===================================
+__________ test_finalization_always_shuts_down_even_if_analysis_fails __________
+
+tmp_path = PosixPath('/private/var/folders/zt/vtsl21k13z9bd24ft4trvf140000gq/T/pytest-of-mg9965/pytest-558/test_finalization_always_shuts0')
+
+    def test_finalization_always_shuts_down_even_if_analysis_fails(tmp_path):
+>       from .finalize_v2 import guarded_shutdown
+E       ModuleNotFoundError: No module named 'reward_model_baselines.operations.finalize_v2'
+
+reward_model_baselines/operations/test_finalize_v2.py:6: ModuleNotFoundError
+________________ test_successful_finalization_precedes_shutdown ________________
+
+    def test_successful_finalization_precedes_shutdown():
+>       from .finalize_v2 import guarded_shutdown
+E       ModuleNotFoundError: No module named 'reward_model_baselines.operations.finalize_v2'
+
+reward_model_baselines/operations/test_finalize_v2.py:20: ModuleNotFoundError
+____________ test_bundle_includes_only_explicit_scientific_outputs _____________
+
+tmp_path = PosixPath('/private/var/folders/zt/vtsl21k13z9bd24ft4trvf140000gq/T/pytest-of-mg9965/pytest-558/test_bundle_includes_only_expl0')
+
+    def test_bundle_includes_only_explicit_scientific_outputs(tmp_path):
+>       from .finalize_v2 import analysis_members
+E       ModuleNotFoundError: No module named 'reward_model_baselines.operations.finalize_v2'
+
+reward_model_baselines/operations/test_finalize_v2.py:27: ModuleNotFoundError
+=========================== short test summary info ============================
+FAILED reward_model_baselines/operations/test_finalize_v2.py::test_finalization_always_shuts_down_even_if_analysis_fails
+FAILED reward_model_baselines/operations/test_finalize_v2.py::test_successful_finalization_precedes_shutdown
+FAILED reward_model_baselines/operations/test_finalize_v2.py::test_bundle_includes_only_explicit_scientific_outputs
+3 failed in 0.09s

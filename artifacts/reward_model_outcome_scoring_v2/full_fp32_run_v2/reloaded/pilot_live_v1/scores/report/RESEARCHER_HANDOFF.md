@@ -1,0 +1,7 @@
+# External reward models and Luna outcome preferences
+
+These are **exploratory new baselines on the already-exposed factorial bank**. Prior aggregate results and item-level errors were known; the preflight provenance/parity audit also read historical labels/predictions. Source calibration and framing choices were sealed before new-predictor evaluation, and the fitter could not open those labels. This is training-input isolation, not complete researcher blindness. No claim concerns Luna's internal reward mechanism. Both Skywork models share a training framework.
+
+The implementation and launch commands are in reward_model_baselines_fp32_v2/RUNPOD_GUIDE.md. Reproduction requires the prepared input seals, immutable score receipts, source-fit seal, code hashes and Pixi lock. Coefficients are in COEFFICIENTS.csv. Positive beta raises a predicted preference when the outcome's RM score increases; negative beta reverses that relationship. Gamma increases the canonical first item's preference when it is physically first, and reverses sign when shown second. Equal reward differences are neutral after averaging the two orders. Prompt changes can change reward ranking; source-only CV determines the primary framing and factorial performance never does. These are associations with expressed choices, not internal model mechanisms.
+
+Billing/Pod termination must be reconciled from the RunPod account and durable remote verification; local execution duration is not an invoice. No account invoice or remote termination is inferred from this report.

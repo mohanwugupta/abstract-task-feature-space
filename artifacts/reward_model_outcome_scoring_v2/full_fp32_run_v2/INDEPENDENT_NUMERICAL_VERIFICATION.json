@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "logical_scores": 3640,
+  "calibrations": 96,
+  "independently_replayed": {
+    "source_pairs": 35248,
+    "factorial_pairs": 9600
+  },
+  "maximum_absolute_error": {
+    "source_loss": 2.220446049250313e-16,
+    "source_brier": 2.220446049250313e-16,
+    "factorial_probability": 1.1102230246251565e-16,
+    "factorial_loss": 2.220446049250313e-16,
+    "factorial_brier": 1.1102230246251565e-16,
+    "frozen_R1_loss": 3.3306690738754696e-16
+  },
+  "original_R1_preserved": true,
+  "method": "Replay raw source orientation counts and equal-order factorial counts from sealed frozen item forecasts; no refitting or selection"
+}

@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "local_pr2_head": "81a7e2cb4ee6f12354086a658ae359319dc9fe74",
+  "same_frozen_files": {
+    "predictions/FORECASTS.json": "b276ef8203d1fc9c8d149bc8a4ee48262a6c6cf4a6e62b73a45defef139ffea6",
+    "predictions/PREDICTION_SEAL.json": "444ff3a55cab573d492ac4930aecf80507bd28389b26c81f6f7835c8947aea94",
+    "evaluation/pair_results.csv": "56571d309378ac744cd021bb3ac302b9189f23e6a08430b6a72a526d8171c2ef",
+    "evaluation/metrics.csv": "49788aa7991c715fcedfae8730ee3619e2c3e041cd3fd9f5ba3776f3cf24e45e",
+    "evaluation/EVALUATION_SEAL.json": "6b914a51eb1b2a81ea5f183723f5587075bba6ec457eccaf8447b6b334c7e752"
+  },
+  "no_network_used": true
+}

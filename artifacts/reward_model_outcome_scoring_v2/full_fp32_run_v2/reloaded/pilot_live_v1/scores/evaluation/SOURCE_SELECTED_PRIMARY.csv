@@ -1,0 +1,7 @@
+dataset,panel,model_id,framing,mean,lo,hi,pairs,unit,clusters,draws
+source,edge,skywork_v2_llama8b,source-selected within own outer training fold,0.6816031612703993,0.671650980858348,0.6941168758993776,1000,category,30,1999
+source,category,skywork_v2_llama8b,source-selected within own outer training fold,0.6645608093043416,0.6377392386741904,0.6870954963304983,1000,category,30,1999
+source,both_unseen,skywork_v2_llama8b,source-selected within own outer training fold,0.6679967385390209,0.6253281249457697,0.6963345117610776,203,category,30,1999
+source,edge,skywork_v2_qwen8b,source-selected within own outer training fold,0.6937883258871126,0.6919141265467031,0.6958318925076218,1000,category,30,1999
+source,category,skywork_v2_qwen8b,source-selected within own outer training fold,0.6965478976603381,0.6938943961515169,0.6996994880508041,1000,category,30,1999
+source,both_unseen,skywork_v2_qwen8b,source-selected within own outer training fold,0.6957181820740524,0.6910775203645723,0.7013713515067773,203,category,30,1999
