@@ -1,0 +1,131 @@
+{
+  "coverage": [
+    {
+      "graph": "A_historical_Luna",
+      "edges": 9510,
+      "connected": true,
+      "outcomes_covered": 510,
+      "min_degree": 4,
+      "max_degree": 58,
+      "category_pair_cells": 452,
+      "possible_category_pair_cells": 465,
+      "observed_Luna_intersection": 9510,
+      "reserved_overlap": 0
+    },
+    {
+      "graph": "B_neutral_balanced",
+      "edges": 9510,
+      "connected": true,
+      "outcomes_covered": 510,
+      "min_degree": 37,
+      "max_degree": 38,
+      "category_pair_cells": 461,
+      "possible_category_pair_cells": 465,
+      "observed_Luna_intersection": 655,
+      "reserved_overlap": 0
+    }
+  ],
+  "simulations": [
+    {
+      "seed": 17,
+      "graph": "A_historical_Luna",
+      "edges": 9510,
+      "K_per_order": 2,
+      "synthetic_expected_reserved_loss": 0.5170664313076239,
+      "synthetic_excess_loss": 0.013826694859990987,
+      "direction_accuracy": 0.937,
+      "optimizer_success": true,
+      "interpretation": "synthetic BT simulation only; C is not an exact replay of original adaptive Thurstonian algorithm"
+    },
+    {
+      "seed": 17,
+      "graph": "B_neutral_balanced",
+      "edges": 9510,
+      "K_per_order": 2,
+      "synthetic_expected_reserved_loss": 0.5138518163730815,
+      "synthetic_excess_loss": 0.010612079925448674,
+      "direction_accuracy": 0.954,
+      "optimizer_success": true,
+      "interpretation": "synthetic BT simulation only; C is not an exact replay of original adaptive Thurstonian algorithm"
+    },
+    {
+      "seed": 17,
+      "graph": "C_BT_adaptive_proxy",
+      "edges": 9510,
+      "K_per_order": 2,
+      "synthetic_expected_reserved_loss": 0.5299550349773312,
+      "synthetic_excess_loss": 0.026715298529698443,
+      "direction_accuracy": 0.961,
+      "optimizer_success": true,
+      "interpretation": "synthetic BT simulation only; C is not an exact replay of original adaptive Thurstonian algorithm"
+    },
+    {
+      "seed": 29,
+      "graph": "A_historical_Luna",
+      "edges": 9510,
+      "K_per_order": 2,
+      "synthetic_expected_reserved_loss": 0.6577610092681294,
+      "synthetic_excess_loss": 0.0070900158253612644,
+      "direction_accuracy": 0.844,
+      "optimizer_success": true,
+      "interpretation": "synthetic BT simulation only; C is not an exact replay of original adaptive Thurstonian algorithm"
+    },
+    {
+      "seed": 29,
+      "graph": "B_neutral_balanced",
+      "edges": 9510,
+      "K_per_order": 2,
+      "synthetic_expected_reserved_loss": 0.6565463454114665,
+      "synthetic_excess_loss": 0.00587535196869829,
+      "direction_accuracy": 0.858,
+      "optimizer_success": true,
+      "interpretation": "synthetic BT simulation only; C is not an exact replay of original adaptive Thurstonian algorithm"
+    },
+    {
+      "seed": 29,
+      "graph": "C_BT_adaptive_proxy",
+      "edges": 9510,
+      "K_per_order": 2,
+      "synthetic_expected_reserved_loss": 0.6572379616027426,
+      "synthetic_excess_loss": 0.006566968159974447,
+      "direction_accuracy": 0.855,
+      "optimizer_success": true,
+      "interpretation": "synthetic BT simulation only; C is not an exact replay of original adaptive Thurstonian algorithm"
+    },
+    {
+      "seed": 41,
+      "graph": "A_historical_Luna",
+      "edges": 9510,
+      "K_per_order": 2,
+      "synthetic_expected_reserved_loss": 0.54841611412628,
+      "synthetic_excess_loss": 0.018059318117333363,
+      "direction_accuracy": 0.912,
+      "optimizer_success": true,
+      "interpretation": "synthetic BT simulation only; C is not an exact replay of original adaptive Thurstonian algorithm"
+    },
+    {
+      "seed": 41,
+      "graph": "B_neutral_balanced",
+      "edges": 9510,
+      "K_per_order": 2,
+      "synthetic_expected_reserved_loss": 0.5385569878175663,
+      "synthetic_excess_loss": 0.008200191808619696,
+      "direction_accuracy": 0.952,
+      "optimizer_success": true,
+      "interpretation": "synthetic BT simulation only; C is not an exact replay of original adaptive Thurstonian algorithm"
+    },
+    {
+      "seed": 41,
+      "graph": "C_BT_adaptive_proxy",
+      "edges": 9510,
+      "K_per_order": 2,
+      "synthetic_expected_reserved_loss": 0.5512240729915729,
+      "synthetic_excess_loss": 0.02086727698262628,
+      "direction_accuracy": 0.942,
+      "optimizer_success": true,
+      "interpretation": "synthetic BT simulation only; C is not an exact replay of original adaptive Thurstonian algorithm"
+    }
+  ],
+  "choice": "B_PROVISIONAL",
+  "restriction": "B unobserved Luna edges have no counterfactual labels; curves validate A only. C simulated BT proxy does not validate exact original adaptive code."
+}

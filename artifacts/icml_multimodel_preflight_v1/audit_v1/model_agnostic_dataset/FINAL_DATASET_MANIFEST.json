@@ -1,0 +1,63 @@
+{
+  "files": {
+    "R0_frozen_embeddings.npy": {
+      "sha256": "82151d46f2b1184d945e6ccb05ed3519bb28a6bf914ed13e51b887cd018c765c",
+      "bytes": 2795648
+    },
+    "R1_frozen_embeddings.npy": {
+      "sha256": "c3d362db53ed30b1188b15cdbca8babc2445e6e9818f73d9d07f4f689cb5fe36",
+      "bytes": 5591168
+    },
+    "R2_frozen_embeddings.npy": {
+      "sha256": "3f27e2d55e01a7731cd0dfddf341accca28de6d87576f2439f45d1c706132cec",
+      "bytes": 5591168
+    },
+    "category_folds.json": {
+      "sha256": "117da75aff8b2bddde702fbb57e26145e176caa6cbccb874942db0c393e225d2",
+      "bytes": 184715
+    },
+    "factorial_pairs.csv": {
+      "sha256": "adb48e4789eafc2d29bb75622d9807b493764b33f47ba17942c42fec7da5bd1c",
+      "bytes": 64110
+    },
+    "frozen_representation_strings.csv": {
+      "sha256": "99987bdf6d30017802097205be40b50a32b4a634826bb2ac1abc50a9f9d388b8",
+      "bytes": 3861915
+    },
+    "input_manifest.json": {
+      "sha256": "7d9daafe2565fdc396348374173a4f6e4f981752b2dc1c9eb8baee6f77ed7d9b",
+      "bytes": 6791
+    },
+    "luna_factorial_counts.csv": {
+      "sha256": "328028985bd407d12da0f6846e2d731f0781688f10445e8ff4ae4beb30b37720",
+      "bytes": 61256
+    },
+    "luna_raw_factorial_slots.csv": {
+      "sha256": "f330145b9d1b1cc47760ce1221e09ccd76d587ca19bd2cf14b92791965c68755",
+      "bytes": 2482819
+    },
+    "luna_raw_source_slots.csv": {
+      "sha256": "b457df7f03578fdd08dcad83fe6b79c94efd628fdb763154e4fbe6726dfc75ea",
+      "bytes": 11957334
+    },
+    "outcomes.csv": {
+      "sha256": "be4329c1de4d254c9251cda594827e2f3107687d84ac8914e9701b7e3b74cd0f",
+      "bytes": 313858
+    },
+    "proposed_graph_B.csv": {
+      "sha256": "cdcc54e5502b015868420fbb2dc7d0de5d116a6eac74348663fa463d54c4110b",
+      "bytes": 153483
+    },
+    "representation_text_sources.json": {
+      "sha256": "ba30e2a8a1e247fffa34757e6f4560567fda60bf97b4808b4b13e7010b797093",
+      "bytes": 428
+    },
+    "source_edges.csv": {
+      "sha256": "ba844f20b22a178c15d057149ff84a08c3be912596f9b3acae59c0749658c3a6",
+      "bytes": 551699
+    }
+  },
+  "target_unknown_labels_empty": true,
+  "Luna_labels_separate_files": true,
+  "strings_are_original_unchanged": true
+}

@@ -1,0 +1,16 @@
+{
+  "tokenizer_sha256": "9fd55248d51d33976b324fc11592e28071da7d41e0e9401dfb7082e30574b7b1",
+  "mean": 89.4921692169217,
+  "max": 277,
+  "quantiles": [
+    68.0,
+    82.0,
+    191.0,
+    277.0
+  ],
+  "rendered_orientations": 22220,
+  "scope": "Offline planning proxy only; no target-tokenizer/chat-template fit or throughput verification. Exact candidate traces and untruncated context fit are mandatory pilot gates.",
+  "full_calls_per_model": 222200,
+  "ten_model_calls": 2222000,
+  "source_prompts_are_existing_texts": true
+}

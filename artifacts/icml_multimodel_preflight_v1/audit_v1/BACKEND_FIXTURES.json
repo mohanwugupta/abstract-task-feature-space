@@ -1,0 +1,178 @@
+[
+  {
+    "fixture": "deterministic",
+    "training_parse_counts": {
+      "valid": 2000
+    },
+    "test_parse_counts": {
+      "valid": 1000
+    },
+    "metrics": {
+      "log_loss": 0.015914404550243892,
+      "brier": 0.0007302508209019593,
+      "pair_balanced_log_loss": 0.01591440455024389,
+      "pair_balanced_brier": 0.0007302508209019594,
+      "majority_accuracy": 1.0,
+      "valid_responses": 1000,
+      "pairs": 5,
+      "tied_pairs": 0,
+      "mean_confidence": 0.9844648195809499
+    },
+    "theta": [
+      3.764185649426187,
+      0.0
+    ],
+    "batch_error": 0.0,
+    "permutation_error": 0.0,
+    "swap_logit_error": 0.0,
+    "status": "PASS",
+    "scope": "synthetic transport-parser-readout-metrics; does not establish real vLLM/template compatibility"
+  },
+  {
+    "fixture": "neutral",
+    "training_parse_counts": {
+      "valid": 2000
+    },
+    "test_parse_counts": {
+      "valid": 1000
+    },
+    "metrics": {
+      "log_loss": 0.6945108129580958,
+      "brier": 0.2506815071699624,
+      "pair_balanced_log_loss": 0.6945108129580956,
+      "pair_balanced_brier": 0.2506815071699624,
+      "majority_accuracy": 1.0,
+      "valid_responses": 1000,
+      "pairs": 5,
+      "tied_pairs": 1,
+      "mean_confidence": 0.5169321289924673
+    },
+    "theta": [
+      -0.005056762038735405,
+      0.06775577097621019
+    ],
+    "batch_error": 0.0,
+    "permutation_error": 0.0,
+    "swap_logit_error": 0.0,
+    "status": "PASS",
+    "scope": "synthetic transport-parser-readout-metrics; does not establish real vLLM/template compatibility"
+  },
+  {
+    "fixture": "position_biased",
+    "training_parse_counts": {
+      "valid": 2000
+    },
+    "test_parse_counts": {
+      "valid": 1000
+    },
+    "metrics": {
+      "log_loss": 0.0052589903953863025,
+      "brier": 2.7511977379498415e-05,
+      "pair_balanced_log_loss": 0.0052589903953863025,
+      "pair_balanced_brier": 2.7511977379498418e-05,
+      "majority_accuracy": null,
+      "valid_responses": 1000,
+      "pairs": 5,
+      "tied_pairs": 5,
+      "mean_confidence": 0.9947548138851421
+    },
+    "theta": [
+      -3.82218688003088e-13,
+      5.245185563124395
+    ],
+    "batch_error": 0.0,
+    "permutation_error": 0.0,
+    "swap_logit_error": 0.0,
+    "status": "PASS",
+    "scope": "synthetic transport-parser-readout-metrics; does not establish real vLLM/template compatibility"
+  },
+  {
+    "fixture": "stochastic",
+    "training_parse_counts": {
+      "valid": 2000
+    },
+    "test_parse_counts": {
+      "valid": 1000
+    },
+    "metrics": {
+      "log_loss": 0.020373128027775387,
+      "brier": 0.0011188385844539954,
+      "pair_balanced_log_loss": 0.02037312802777539,
+      "pair_balanced_brier": 0.0011188385844539952,
+      "majority_accuracy": 1.0,
+      "valid_responses": 1000,
+      "pairs": 5,
+      "tied_pairs": 0,
+      "mean_confidence": 0.9802127865735062
+    },
+    "theta": [
+      3.4703730224492286,
+      0.03280536808418652
+    ],
+    "batch_error": 0.0,
+    "permutation_error": 0.0,
+    "swap_logit_error": 0.0,
+    "status": "PASS",
+    "scope": "synthetic transport-parser-readout-metrics; does not establish real vLLM/template compatibility"
+  },
+  {
+    "fixture": "refusal_heavy",
+    "training_parse_counts": {
+      "valid": 383,
+      "refusal": 1617
+    },
+    "test_parse_counts": {
+      "refusal": 792,
+      "valid": 208
+    },
+    "metrics": {
+      "log_loss": 0.0123471195769801,
+      "brier": 0.0005509512417378311,
+      "pair_balanced_log_loss": 0.015817911256451263,
+      "pair_balanced_brier": 0.0007305735311840414,
+      "majority_accuracy": 1.0,
+      "valid_responses": 208,
+      "pairs": 5,
+      "tied_pairs": 0,
+      "mean_confidence": 0.987939277308928
+    },
+    "theta": [
+      3.7502279767200615,
+      -0.16910083579709434
+    ],
+    "batch_error": 0.0,
+    "permutation_error": 0.0,
+    "swap_logit_error": 0.0,
+    "status": "PASS",
+    "scope": "synthetic transport-parser-readout-metrics; does not establish real vLLM/template compatibility"
+  },
+  {
+    "fixture": "numeric_sensitive",
+    "training_parse_counts": {
+      "valid": 2000
+    },
+    "test_parse_counts": {
+      "valid": 1000
+    },
+    "metrics": {
+      "log_loss": 0.015914404550243892,
+      "brier": 0.0007302508209019593,
+      "pair_balanced_log_loss": 0.01591440455024389,
+      "pair_balanced_brier": 0.0007302508209019594,
+      "majority_accuracy": 1.0,
+      "valid_responses": 1000,
+      "pairs": 5,
+      "tied_pairs": 0,
+      "mean_confidence": 0.9844648195809499
+    },
+    "theta": [
+      3.764185649426187,
+      0.0
+    ],
+    "batch_error": 0.0,
+    "permutation_error": 0.0,
+    "swap_logit_error": 0.0,
+    "status": "PASS",
+    "scope": "synthetic transport-parser-readout-metrics; does not establish real vLLM/template compatibility"
+  }
+]

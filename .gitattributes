@@ -9,3 +9,7 @@ data/feature_space_pilot/references/** -text
 "Data Sheet 1.xlsx" -text -diff
 /pilot_abstract_translation_review.csv -text
 data/feature_space_pilot/tokenizers/*.tiktoken -text -diff
+
+# Preserve exact sealed ICML pre-spend audit bytes.
+artifacts/icml_multimodel_preflight_v1/** -text
+icml_preflight/** -text

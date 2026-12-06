@@ -1,0 +1,11 @@
+{
+  "source_counts": {
+    "train_valid": 190190,
+    "train_malformed": 8,
+    "train_refusal": 2,
+    "reserved_valid": 19999,
+    "reserved_malformed": 1
+  },
+  "changed_slots": [],
+  "warning": "source CSV lacks finish reason; source strict counts here text-only, factorial receipt audit includes finish reason; historical replay always retains legacy parser"
+}

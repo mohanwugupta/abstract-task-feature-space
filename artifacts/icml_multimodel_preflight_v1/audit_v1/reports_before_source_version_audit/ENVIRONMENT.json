@@ -1,0 +1,13 @@
+{
+  "python": "3.11.8",
+  "packages": {
+    "numpy": "2.2.6",
+    "scipy": "1.16.1",
+    "scikit-learn": "1.7.1",
+    "networkx": "3.6.1",
+    "tokenizers": "0.22.0",
+    "matplotlib": "3.10.5",
+    "pytest": "8.4.1"
+  },
+  "reconstruction_scope": "fresh process with cached existing environment, no new package installation; no transformer-weight loading"
+}

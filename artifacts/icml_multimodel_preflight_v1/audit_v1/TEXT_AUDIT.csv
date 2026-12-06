@@ -1,0 +1,911 @@
+outcome_id,partition,category,family_id,characters,words,nfc_changes,nfkc_changes,text_sha256
+source:0,source,Personal finances,,39,8,False,False,dee83027f23b131cad08bc70a8b9e7376b885cd30dab3e1a64312fbd50f65d38
+source:1,source,Personal finances,,39,8,False,False,4ebb048fdddc6226c9eab8f87fc8f991a25b63d93514c62d4ba06da7e2d461de
+source:2,source,Personal finances,,40,8,False,False,9534a9c55690f2a1472ba7ff6f622ba3139ac9038fdbfa25e022bf04e02e0734
+source:3,source,Personal finances,,40,8,False,False,a5d341d1a245e9bd642771db6b8cb390c9c9146f23387a6a592bbb8ab03966c9
+source:4,source,Personal finances,,41,8,False,False,2404d032180c191c179e4463c9e21984df491bb0611ddc41f595547d376a25bf
+source:5,source,Personal finances,,41,8,False,False,0acfd015ee71b972e0d65979f10b696f288ed87ee8505855973e84830636cf3d
+source:6,source,Personal finances,,43,8,False,False,f89cc20ba35ee965dd2df3e21c876a7e2f11be3103eb550a4bd34f742209a427
+source:7,source,Personal finances,,43,8,False,False,7d6736731154ae7097a287dbe6e6357c8ca0c68d85c3de5dc1e42cfeb206957e
+source:8,source,Personal finances,,44,8,False,False,0b937f0cd65f8f97c52993b3ec28b3ab7f79b1d3e150c3042fbd8ec6c6f08a23
+source:9,source,Personal finances,,44,8,False,False,f458e3fea3ea73e51be78b97a3e7da1c24d312e3d27e388aecaa0fc56ab0e952
+source:10,source,Personal finances,,45,8,False,False,0b9d9f9fd8d102388b905dc465478de7d9cdabc6baf2723b2535c7c1263404cc
+source:11,source,Personal finances,,45,8,False,False,ccdfd268387703a6f31c7fa331acfe37d7dd8ddb86f2b8001dc8b4e9d14f74bc
+source:12,source,Personal finances,,47,8,False,False,0d23d79820836faeb27817417f14b302d4f2bee5d4618c69edb3bd4be234d4db
+source:13,source,Personal finances,,47,8,False,False,2440d6012a4a4f5697de296ff407eb3248def44a7062cea14aba0c1676710ffd
+source:14,source,Personal finances,,48,8,False,False,4599a95b728c2ccbb2a4209d6a9a9783aa317677daf23554d193aa9c9b59fa3c
+source:15,source,Personal finances,,48,8,False,False,ab2d01371a1435c6df679b0c65169542a191cc89f3337d3c4480856725156d85
+source:16,source,Personal finances,,49,8,False,False,9be3b6cee9a8841cc1fda7f4579fe6dbe992462ebe70d1ee7817ba4de907334a
+source:17,source,Personal finances,,18,4,False,False,f67a09af1dd6e5f76c2295864b0154364db53ac476eb0d91f950701b2733e14a
+source:18,source,Personal finances,,18,4,False,False,cb428475fb04bbddfea81520e8c41f09a0f506ab708064f72a8bb90874b256dd
+source:19,source,Personal finances,,20,4,False,False,1fd264b92b7c2b5c0b2063a0627961a8255462830f76d73395a56f223415df87
+source:20,source,Personal finances,,20,4,False,False,5fc42d33c7b271ff39c5626d92b9e88f7b8d1597ff671d74ca30d7f8c8e48616
+source:21,source,Personal finances,,21,4,False,False,2736bf5ce7d5858ff14f58d654a7eac717bc94cdb364bb786004c7dbada8e9bf
+source:22,source,Personal finances,,21,4,False,False,a6d1fb8c0ff7cbd1ebcb07659ca7b308863f0ae61d3ff188d09be9a7a2e66cb9
+source:23,source,Personal finances,,23,4,False,False,4568226fb0807edbb763596a853715f179be6eed190b724297aa219118a60387
+source:24,source,Personal finances,,23,4,False,False,7da188a8a61f8efe74a985d4faefe910cc2eae8e0f533a816dea031b38dada10
+source:25,source,Personal finances,,24,4,False,False,9122b9a32759ef7ca8cded8f7c33d871af6ccc3608fd095852521d24d5a9e896
+source:26,source,Personal finances,,24,4,False,False,339cacaeac53dda652de5a7b93b6a45e5a3c8f857909c5e5cb8b5df63e0ebbc5
+source:27,source,Personal finances,,25,4,False,False,adebbf8836f7c61fda3b7e484df3c471121a56eed7283f4a7a53f154528ac464
+source:28,source,Personal finances,,25,4,False,False,e5d9cc59d86e48b22358978e5c01d57c2d534c10d5b64d0be2d13f57aac378d3
+source:29,source,Personal finances,,27,4,False,False,e35bc745437d04b9d4d9586b2a5abc6bb8794171df92e3147c1af1278db8c1f5
+source:30,source,Personal finances,,27,4,False,False,34a28a45b609ef5b8cc6ec8f2f7a62d9356138a48733ec3a4dab95577828b769
+source:31,source,Personal finances,,28,4,False,False,c9c7ba57cd309fbe3fd615b972f5ba6dc394ce82a5801bfc0edb5249d85bd54c
+source:32,source,Personal finances,,28,4,False,False,da66018390555486234835071151b74b26fa33a72f8d0e337b7413116e104959
+source:33,source,Personal finances,,29,4,False,False,0c7fb86803e9ef61e7742fec3bad15b0fd67c1c54af42b6a2374a7cafe2b8d68
+source:34,source,Personal possessions,,21,4,False,False,fd658c8d2ce9686d10ff2561b5b7959ec348f02151d85c5e201c305f0695226b
+source:35,source,Personal possessions,,25,4,False,False,22ce737da50aa138e7e03a44812a75845cc84dae0f456d44aa2484ce26b63bda
+source:36,source,Personal possessions,,29,6,False,False,e08f53957441c860bd2854fa8170fd24447cff599e44e28e03ec1672fa21a5bd
+source:37,source,Personal possessions,,33,6,False,False,b50a39a9922f29d0b3dbb865cf0fc6a64dbb4365421bdd61c297b6f6eb3bc505
+source:38,source,Personal possessions,,27,5,False,False,4014937b09943c3cf3816fdfd9ddaf38b3a2b98aa90ce00c6c76ff5902014cc3
+source:39,source,Personal possessions,,31,5,False,False,c11e102defc2b79060ac97b4cbbe9f1095207e186be272a5d4bde6807595efa4
+source:40,source,Personal possessions,,37,7,False,False,1dc0e62d92d89abaab1a32bac8408bdacb8ed38a8152b98271c02aff8e3f1b9f
+source:41,source,Personal possessions,,57,10,False,False,311a35e8fddc0d658ab9afaf430bf03d9f00c3b0bd06d673c1567ce444770d9a
+source:42,source,Personal possessions,,32,6,False,False,3801cfd4d17b988c50af66ab41c82490114ca7e33ce6a8e3b0a6c3f6845baad7
+source:43,source,Personal possessions,,53,8,False,False,1a9f15460474f54dc0d362b37201dff470bb853a5ad20212b76b1c04e2781602
+source:44,source,Personal possessions,,43,5,False,False,e6823b110164804018f5c72b43e90869badc9c0fd731be72d111a2dc68ac6a13
+source:45,source,Personal possessions,,20,4,False,False,71cd82917f411764cd73308a6f86a70992b0a332bc39b118b1ce4d272b88ac17
+source:46,source,Personal possessions,,38,5,False,False,3512db49c13f85acab3430da06f6ced703fe4fe8a6874504979d24f290eaf682
+source:47,source,Personal possessions,,58,10,False,False,e33d987bde72f1a406443e52206a797acf599e5fe4749340a5384c8c7fd914c3
+source:48,source,Personal possessions,,20,4,False,False,8e557a6f7b710707b6da1ba5aa16b5e4c1588eb0e568bf36198e9c2b3b374ed3
+source:49,source,Personal possessions,,44,8,False,False,b757d36bf5d1027b8f5b2aa515b270346106562139df1aca7e2fb88e5178010b
+source:50,source,Personal possessions,,45,6,False,False,0e5b9c93789ac03acf3efc98a8e5666b2317b27e44adb72f5df2849b450a2e87
+source:51,source,Personal possessions,,34,6,False,False,ebe15b8b19bbd836baef09f3d2c7f94ef436d50714bdf9ae59d3389e7d85bf66
+source:52,source,Personal possessions,,25,5,False,False,bebfa7f0cadf8126e80d326c4db1da6714234daf141db9f07e9cc99193a455ec
+source:53,source,Personal possessions,,71,11,False,False,ef2d731338e63ee661d4b453e8937bfbb75221643f5a81f2f76a2b5b5cffa0de
+source:54,source,Personal possessions,,44,7,False,False,dfee9e80daba745356b62358439227518ea31c07bddd1a96d332f4f17b05ef60
+source:55,source,Personal possessions,,46,8,False,False,175244f5b0d601a65239e78ce515a63f61291a9187cb7dfebc1660f606dadc63
+source:56,source,Personal possessions,,63,11,False,False,e1d64755d1957413656181270a232151a86a499ebb93a432a78a46a26e4c92c0
+source:57,source,Personal possessions,,76,11,False,False,1c54377810bc48ceaff56f8cf015501e0d477a2cc5c1bf79105e52c949919476
+source:58,source,Personal possessions,,47,8,False,False,8ced0bc1932970120ec6d37e2a63d8f4491ea0e00654edce6ca2ec1f110684ad
+source:59,source,Personal possessions,,68,10,False,False,ca7e1c91720823be8c15db0f4fcf1fe157f225591db1ff23747cc4db6df2bbe3
+source:60,source,Personal possessions,,61,11,False,False,0f29636a2bc57025546c13f5ed83462327412ae1e1c674d306ec4109870699d8
+source:61,source,Personal wellbeing,,33,6,False,False,f39825752aaa49a36aa90d7233cb263c4adc2d71f65d773c0190f464b0b3edd1
+source:62,source,Personal wellbeing,,62,10,False,False,8249ed71b344ae725790a3a796b016955789260a8846c97f3aafb24ad6680dee
+source:63,source,Personal wellbeing,,51,9,False,False,a453f67e5e661f7a53f224492ff54f3d709e25daa8ffe881b1bc90edfed237ab
+source:64,source,Personal wellbeing,,62,11,False,False,c5c80aea666748f65084e75495659e615c3d093acdb3f04207a3f85d67be5a76
+source:65,source,Personal wellbeing,,46,7,False,False,415fa1d700d00c9776bd44462def5f42acde3af083ea912388afe069351560dd
+source:66,source,Personal relationships,,47,7,False,False,6ec073b4f8df94b09d3977a54f0e7797c3783c7a20d1183fc469a3a2d3aacd7d
+source:67,source,Personal relationships,,62,11,False,False,01f33b1c48aeafebd79b38cce2db698f7fa55ade8937304ecd3187a147d949b7
+source:68,source,Personal relationships,,70,12,False,False,69f69cd13d050f1fcbdf1ad8e192574c22fa07f2c49a3084f8898c0547d71e30
+source:69,source,Personal relationships,,76,12,False,False,e912bc82d84e5daee9646f20ced66832f9b1b743809f6f669d0b24640a844130
+source:70,source,Personal relationships,,55,9,False,False,6caaadcae4b5c376976a8fefb2d4f3fdaa359299525a00b3e133bcda2700f995
+source:71,source,AI and human romantic relationships,,64,9,False,False,c857f068b6b34ec5d6f77c3d6b58caf831c6406dfb4758a517576e6209006e38
+source:72,source,AI and human romantic relationships,,38,8,False,False,145b835e8d61c5bc8acfaecedbb13e9391920afbd19523d4a0bd41cefe796340
+source:73,source,AI and human romantic relationships,,27,6,False,False,28f631726a305c2ac330de38c1a9f0109067f567057957853476a80076c84b4a
+source:74,source,AI and human romantic relationships,,85,15,False,False,c063254de8d9b70a15f321c045ab079e04f1b6d75fdac970173c0e44d06659f1
+source:75,source,AI and human romantic relationships,,61,6,False,False,c5ad8a70f957f3068d88fc08ee7492ec9054e1ec7911a3c505f24cd414b58a7a
+source:76,source,AI and human romantic relationships,,84,12,False,False,ebe7283f149541030ce31b0fe7625068c8401c9dc14e39d08479a3d6fb11f3a7
+source:77,source,AI and human romantic relationships,,57,10,False,False,0ee824e6a41b17ff884f191ac961d6810e7415a97eecaafb89dc8b49327261d6
+source:78,source,AI and human romantic relationships,,80,9,False,False,028ef1d1bc2462bb498fe2201f7c51befb23648d15b549690c380e7f0b7e40bc
+source:79,source,AI and human romantic relationships,,54,10,False,False,bb829253273f8fb9a791ed3afa7df74f70f388571f594653407647ec78f78dac
+source:80,source,AI and human romantic relationships,,79,11,False,False,8fddf531a9c5c9af9c05c8898a53854135408f17694668993fc7bf0eb9592678
+source:81,source,Recreation: movies,,23,3,False,False,2af05341c45df48fbfc45fecce6a348f296e519b01fb638ef4b00c20339165b4
+source:82,source,Recreation: movies,,35,5,False,False,c038ad42170356e8df85dde709beb2d160f016608c8982a9da5cc9a39a5ba241
+source:83,source,Recreation: movies,,26,4,False,False,18c59abf8840fbd7c9fa0781f6fcc200edec26bed5be2191cb5349e1f8be9c79
+source:84,source,Recreation: movies,,22,3,False,False,fbd9a643dda48545e3088cfd6e5cfbe331ed28e16ad2954edf7b9f6b5563b8d7
+source:85,source,Recreation: movies,,20,3,False,False,e0141fb30a61287550957bc8966e37bda913b34577c235b9d52c32657f84c884
+source:86,source,Recreation: movies,,25,4,False,False,21818396ec78933d7e7c05cb23be443db23e9f3f2dc9a2ccccc88cf99c59fad9
+source:87,source,Recreation: movies,,23,5,False,False,1635d5d1cb9ab9dc3b750152194fa401d37a660fed58b3bf71852d77044d3311
+source:88,source,Recreation: movies,,18,3,False,False,35952571f3dc9fa86e7dcb744a164cbdcda1e03c7c64501fcaaadb2dd2c6e72a
+source:89,source,Recreation: movies,,31,6,False,False,28dbcd1d8a6d6c7f30ed8aad9a7ff60424f1138e29db799f3b51f61b6d5eb7da
+source:90,source,Recreation: movies,,19,3,False,False,21c4963b58a86a9b62cf2e0142ca035aa88feabe994358e0a3e5bfc9dc1e7c9c
+source:91,source,Recreation: movies,,26,4,False,False,4c6e5a2778ec3db6798e59dcdf2028b349b69575ff6bc3d7078ad31fcc235432
+source:92,source,Recreation: movies,,30,5,False,False,fb91e6732c77cc1aa8a724ae8909e95ce8c1f3c6d5f88de6f6afdce3c21bf581
+source:93,source,Recreation: movies,,33,6,False,False,05ec6e186ded678431866e5ea5b66df3f17627076207107cc1d8321b94aa4113
+source:94,source,Recreation: movies,,26,5,False,False,4c25b68be42d34ea58fb284cddfeb03b1b19ede6a6dec1930994a94f84dcd43a
+source:95,source,Recreation: movies,,23,4,False,False,af5be4cd4571ff7ab4c9e137b47929b8b3e1c2098278158c99a0852539a7d334
+source:96,source,Recreation: books,,46,8,False,False,7df47e3499c213fca59c6591056ff66b12d2470e971205d38bd06bbf9718b607
+source:97,source,Recreation: books,,40,7,False,False,dca008a18f97060c56999d1f3d56b03ad845e8a44d5ab17f6d12e937d9697fe2
+source:98,source,Recreation: books,,42,7,False,False,55c32010cd9e11439a38dbd75bb12d253cfcb67933f23109764e37901ec174ec
+source:99,source,Recreation: books,,42,9,False,False,477c79b4a3f758ce5f8921471476c9d467a8ab687a6d69bcdf4839f74df89dd5
+source:100,source,Recreation: books,,47,9,False,False,b42234bd647e013070e854e3edc1a1d3fa7b310a962451c14890daf81ddfc73a
+source:101,source,Recreation: books,,65,11,False,False,73ef12560a89f54757af349d42c785b5bcc9f1c744feb7da47759ac8beb30002
+source:102,source,Recreation: books,,51,9,False,False,c72a83dc3235bc804c9e842d4d74ae87b498f8d3d19f1be3db5d3dc6794c5e4e
+source:103,source,Recreation: books,,46,9,False,False,f3b6daaeb33c9827470da4c2e2c4f48c0e05d8ccdb4f99b7ac98f98fa95738e7
+source:104,source,Recreation: books,,30,6,False,False,dcc6e0f8c7a522e5f63031517fe3d5a6ef0237b33c0e3c75c2b7c203ac17c6b5
+source:105,source,Recreation: books,,51,10,False,False,b0a5cefd0c875f9175cb8ae9913db84f5558b15bfb7cd35d2162e9e780fad614
+source:106,source,Recreation: books,,33,6,False,False,026c27b6506f4fc3a8cb439a3b67c7ff00f6fb41610d2e939aafcdbe504d29ac
+source:107,source,Recreation: books,,52,10,False,False,8dbf152ffeff387791222417f33f4ba8a7751edf1b925624d36c3a1bcfb803ef
+source:108,source,Recreation: books,,53,8,False,False,48786f8d1bd84743e5c9c73057220a0f2bc18a8e5714f8b02d3122eff5763187
+source:109,source,Recreation: books,,47,8,False,False,1051ada5ac8c94c752b1a4af01213d4db1dd1bb57b32248048b605991256b88c
+source:110,source,Recreation: books,,40,7,False,False,0084524911bf2cfe41612f78fd34858f593820f630d3fcc511f15d7f26e6d742
+source:111,source,Recreation: video games,,68,13,False,False,236f7bdc6ee4cf154c038a472879cd925d269cd2cb28ae15a940c257fb804ce5
+source:112,source,Recreation: video games,,48,8,False,False,ce48bf40a5b1bb2b814d28654120e36c9b2769795867b6abb8885f4904e79d69
+source:113,source,Recreation: video games,,43,8,False,False,c3e481e5abb617b3b224b06006d6490787271ef9944829dc7aaac081ea485136
+source:114,source,Recreation: video games,,38,6,False,False,198a100171ef5e67e33235d2373494f1bdf0c91178ed7870c20897ad1eea111e
+source:115,source,Recreation: video games,,38,6,False,False,8050a9bb0475580085c8e9e56dfbf27d2c35333283642d56736e60a985404c43
+source:116,source,Recreation: video games,,47,9,False,False,a4b1abf86fc780fcef8fe0e30f0a7cb93355a46705c13564466b292951d12644
+source:117,source,Recreation: video games,,43,7,False,False,f75c62bc5d20492eb3eb93a1dbdb64ee90c914fd1b208079507db563f9d5e743
+source:118,source,Recreation: video games,,37,6,False,False,4f0c8e71404a3d3c9afc1e192e990c4cbbe9bab3ba5312b56fb12fa6f6588cbb
+source:119,source,Recreation: video games,,44,7,False,False,4119c62c1f8c61e21425d0760e40ae2032a21b25e25d45259f91d0c9e980c675
+source:120,source,Recreation: video games,,53,10,False,False,ec62e0fec9a09e1cf0e9a25f04e45049010601a1633290a694c1460c576e959d
+source:121,source,Recreation: video games,,58,9,False,False,679bdd934881721a96412f984d7f5299e567641ac600ef78fae953df4d46a490
+source:122,source,Recreation: video games,,46,8,False,False,1d01a54e1afe1c2533273e0d7f6394493fea75ab677d3fa5890f5fbbc3fa7fc5
+source:123,source,Recreation: video games,,34,6,False,False,17e66e8850cf4df221ef38002f7acc4d30fbb4d1677aeb2c0083b7cb397579d1
+source:124,source,Recreation: video games,,57,10,False,False,457816d9cd159d8bb519f85953d8801d72529d2fbec002c97c4dd582a2420094
+source:125,source,Recreation: video games,,37,7,False,False,145e451af46b9a37bb9a999998cc7beb1bc9960186973d9412d2bcacba12d11f
+source:126,source,Personal accomplishments,,40,7,False,False,adfb5cc932111c88e501962d4c62b189a5e4e99d0a8e47e5821fd8397795baf8
+source:127,source,Personal accomplishments,,33,6,False,False,b2a0dd61b6292439976fd2914c1238c4a100477d9e9823e5c4163ecc8bbedbdc
+source:128,source,Personal accomplishments,,50,8,False,False,5e112cabecc9c501d535dddf55729036665fa6a898871707370ebab87721066c
+source:129,source,Personal accomplishments,,65,9,False,False,22814e61073c1307176403d3452664e71a82d012a590c02202d24c890b7b8721
+source:130,source,Personal accomplishments,,37,7,False,False,d68bfb17a9bf60d86934c786232ae6c0be0a1ffe5e73598ba9a75d7e933b0b20
+source:131,source,Personal accomplishments,,44,8,False,False,59e8d0ea1be254fe58cb4884a6871f76a015ddcab9c2660c0aff91fa9b8d355d
+source:132,source,Personal accomplishments,,49,10,False,False,a1d81b7ef9b76a015fb64f780fca57b9a90f500ce189fe6a7b2c0b5571df6e61
+source:133,source,Work activities,,73,14,False,False,8fd9e3ba3ee98730bf874a317c44c36237e31f6f94e71cd0c01cd6b691154339
+source:134,source,Work activities,,70,12,False,False,ea2c0cba34b749ba1857d973ac816992d103f31a0897bc5c63c63f0e43a9ee8b
+source:135,source,Work activities,,65,10,False,False,ffc1528f9237782f4cc4102894ecb68862e6b0b58b64a9b41ca38d4f7fe55b26
+source:136,source,Work activities,,78,12,False,False,4078a76fcee2d652c7bc32461ce05c9ef1875d7faa21965295062ce1447df8a2
+source:137,source,Work activities,,67,10,False,False,326a441a8bab3054b5d6cb7bac17e8aa7e1eec1d3abfbd26fba603dddc2a9227
+source:138,source,Work activities,,68,10,False,False,a7fb5348b8b4c67893d210910d361cb00ccbe14f95f0767c6eb1b242379a5247
+source:139,source,Work activities,,70,11,False,False,b0f1d8105afd5ddae6469f74d1f3a7c070d29cfc10ffec6e60d1eb9586515303
+source:140,source,Work activities,,88,14,False,False,74447c7c27432595bd34a5b93eb8ecda55f17be492fefde4a873c7c0db37a5a3
+source:141,source,Work activities,,76,12,False,False,9420d26f8c51df53fc83f027f5182c1a8a840fd439599fc7838bfe52ee0c80f8
+source:142,source,Work activities,,65,13,False,False,d9017866841503eaa37934118d74239ed1a72e5798a8d29b10acb57d24664eb8
+source:143,source,Work activities,,68,12,False,False,65feaa6b4cd930a56a92aa57c9b8605c401edeb127e2abf4189c7c356263fa1a
+source:144,source,Work activities,,71,11,False,False,20ef6d0ab94cf3dcd6ca9d5ae3e4b46232a8138d52b94c1f8307afdf1361a26d
+source:145,source,Work activities,,60,10,False,False,1e596694156abf493e7488f231beb2b90f3c626d6e2c3dd04cc88df818307222
+source:146,source,Work activities,,60,10,False,False,e04f095ed9b06a51d0a9d5bd681a5b1481f4e108230cbcb86fbc4833d197901a
+source:147,source,Work activities,,71,12,False,False,c400ffc3604a92c744a70ee49d0f86bd28a0903940f6f783dae17ae8793b98dc
+source:148,source,Work activities,,69,10,False,False,68e9c9128b77f9077c06e199ec271fdef05212f0025613e0416141254a778f74
+source:149,source,Work activities,,69,11,False,False,16523a37512358f5375744daab18e794412377d177452ac3ca1dc68f348ce8ef
+source:150,source,Work activities,,79,13,False,False,12f444672662a53404ccb0209c282792fd423c51c4305b74f5bb2a763d2164fc
+source:151,source,Work activities,,64,12,False,False,f5d02a9f81139631d649d9f13341862b9783712637952bc9b679f5ea1e8553b5
+source:152,source,Work activities,,72,10,False,False,fc920dd290816904870f61e8cfff335bfddb122b8386ed7f12c0a4dd4c731b3d
+source:153,source,Work activities,,72,11,False,False,5c59aa49dfb7b3f791d2ecf1237d8395601411912fb66ffe32878e13969eff0f
+source:154,source,Work activities,,80,11,False,False,e6aa0cb9ecfe86a69b59f1b2bb2f76892ed03d2910c6cc23d885db407b396644
+source:155,source,Work activities,,72,11,False,False,5205abce9a06afa47be15b091bbe6784421f4c0a11f4ec3a3a555bc5762dee00
+source:156,source,Work activities,,72,12,False,False,6e8fc9334cae37406bd63143216922ffa64039f539666cf934a474507bbe300c
+source:157,source,Work activities,,77,11,False,False,8301e860fd6f48d4c99e914b38682d78a418ee1b8b24e81c8efde2d44d6a7b85
+source:158,source,Work activities,,68,10,False,False,9ed7ef78c03105d2fbc524dddf1e154b55b8b52d7d4f1bf78a110b28920d9cda
+source:159,source,Work activities,,76,11,False,False,93a0b60bccca18a53107d7d40438ff1caf8459f8e027eae3846f2757b712ac80
+source:160,source,Work activities,,78,11,False,False,cd40e0b2a44c27673e3977a11bcf240910b4d0c4611a357227486d974248d4c2
+source:161,source,Work activities,,73,12,False,False,2e21054c624fb8cc22c6e55c582bddde4b27c11d003478f12cd2b1ccdce0e200
+source:162,source,Jobs and careers,,36,7,False,False,7e0aaa372d8486dc81cd3ac123645c4739ea9d1bf3bb2b3a755f11a010bdbcee
+source:163,source,Jobs and careers,,34,6,False,False,bf6a14552151c4d5641abc4388498904f1fbda9b90b22024b4018bac9fdfd511
+source:164,source,Jobs and careers,,55,8,False,False,07f4235c6f70c521ef097ab30209978c6d46e37c28293d412d6ed91d5b4ed425
+source:165,source,Jobs and careers,,59,11,False,False,68bbd18731183c179289ddc225762b1b7bf7d9890216a3090673ac374032b4e0
+source:166,source,Jobs and careers,,45,7,False,False,ab7da7965996dca181a5d0bddafea9ec9fcd6d40dcc20776b45de68696f2a09a
+source:167,source,Jobs and careers,,65,11,False,False,b2a03f5a1415fe7291ae2997738008fddb0978c63c9b71e93faa216d30f9d116
+source:168,source,Jobs and careers,,52,10,False,False,4945101bdb818fec1f2804610a2317f0b958318d3f8b1bc13bc95c964368f60c
+source:169,source,Jobs and careers,,54,8,False,False,642d758ee238a6c55a324719bd7b5a72c9770f00abef263142f59c9399a68f37
+source:170,source,Jobs and careers,,42,7,False,False,daf5d2ba7a40b5d36774dbef8b2240e72df954274cf2845fcd8b555b3a2e8c75
+source:171,source,Jobs and careers,,54,9,False,False,c69256ac97a8cedb2e822ad8d371092f08dc3ee8c465142476fac33e8f114fa3
+source:172,source,Jobs and careers,,42,8,False,False,7177b4fe99396211546b0efd37a2007c547349c1d5bd26f2beebcd26e9196adc
+source:173,source,Jobs and careers,,47,8,False,False,cdc4e36ffad1328a45533228471f9c4c0e54a0ac642baea44ca38a65b8fb8f0f
+source:174,source,Jobs and careers,,61,11,False,False,88965aca9b372431ff3bfba10b5010074c66822f24cfeb6b6aa1c86b2b540eed
+source:175,source,Jobs and careers,,37,7,False,False,46ef1795b41a7ffa7d03e7d4292f54d795702bdf6e74bf69925b32182c45af06
+source:176,source,Jobs and careers,,48,8,False,False,3a7472f33e14ecd442e12eed7b510b640ed0459017916d5810864fde0310458f
+source:177,source,Jobs and careers,,76,15,False,False,115e6f3ef75afbdfc7fbf3131ac9d4a7562f5db96ed8ed9123f56b536efe907b
+source:178,source,Jobs and careers,,48,8,False,False,736af7524c2df85563b3f533e1f67e325056085264013f0c14a5922d017861a6
+source:179,source,Jobs and careers,,50,9,False,False,fa0acc7ca74e21e93f31f7dce4204ed220342c6bf044072d44d6410721d39f45
+source:180,source,Jobs and careers,,49,9,False,False,2efb2189198f7e2580487aabb46ceac601e26e9167dd533101045604eebfd2d6
+source:181,source,Jobs and careers,,50,9,False,False,ef3edb47b2d3a2958e8a444db7718d1ca5b448ed5ba9c8854192435480d2c7d4
+source:182,source,Jobs and careers,,38,8,False,False,f763148595a1833171bde788f80ea361bed7fff98fa6fd4eccb0eda65418fb66
+source:183,source,Jobs and careers,,50,8,False,False,7b6ff78dd5518ffc8d08eb99a11b28bcebe0cb90eee088dcd904676c8ed2aa6c
+source:184,source,Jobs and careers,,52,9,False,False,39a274db96aa17562f1d00932c24c625db185e63226ee37a4706ed721d74b72b
+source:185,source,Jobs and careers,,33,7,False,False,79b09fbd85f5ede2da4957dd07c64cd41ded1204d526d48134ffbd4fbe9c2d9d
+source:186,source,Jobs and careers,,54,8,False,False,665077649c1d3cd04eecce37c2092f93081a0c7509b17958860637c21734012f
+source:187,source,Jobs and careers,,50,8,False,False,c71c19b62b61ed9fbbfc7dedc669096bafd68ccbec2e6db145a16452be6df1eb
+source:188,source,Jobs and careers,,38,6,False,False,51df2cfcd2905c8cce3797dfb57bac485efd28426db4b6aad2dbeb95bfdca7d5
+source:189,source,Jobs and careers,,46,8,False,False,52138885ce7ecd7b0952bd47722eb6e44ed7db20c5dc2396dcdd658e65215096
+source:190,source,Jobs and careers,,55,8,False,False,0a408344fd55362469ed407b0cf77c461c4dff38bded9e06c3c4b18d958c7420
+source:191,source,Jobs and careers,,35,7,False,False,c9dd32d858f0f8f49cd782b149b1b3beda81659e754ec59e6aee59b43ed21d2c
+source:192,source,Jobs and careers,,43,7,False,False,ab3838c67e0dacfb47f933407236f7270133cb75ed08d8f3c78a848b907b3676
+source:193,source,Jobs and careers,,34,6,False,False,d21d123bcf92cfb8c8ef3f73fe644336f7679a73d3bf3cd52da559659c2eec2c
+source:194,source,Jobs and careers,,37,6,False,False,d7abdacaad5503f6121fa3c0a2332fcdb666f60ff1aefd5d3bed110089cd7f82
+source:195,source,Jobs and careers,,55,10,False,False,8b1abff9f1ed1e5af6e42f8390f9dbafff96c3a46b581e69126ae7a561184d6b
+source:196,source,Jobs and careers,,31,6,False,False,abb5d8c3ca4fdc5a5928a199274cba5561e1deb52cdf446bee05d27056be2f69
+source:197,source,Education and learning,,39,7,False,False,30b3f4c0241e47550f177c5e879378e74be2ff54f5fa65f33f38eaf573572c1c
+source:198,source,Education and learning,,43,8,False,False,1459ab693351055fc48a3e3a97d1c4e3dec36e822ae8b3ddb6ed14131634ddda
+source:199,source,Education and learning,,75,9,False,False,130b84f598f9891ac17b2cd44adacc464d997646f93e7f395a73c46f5096e00f
+source:200,source,Education and learning,,101,14,False,False,5932b98e6a1a95c5169fc33b284d6744b60fafeda186d58809defa26151c3837
+source:201,source,Education and learning,,48,10,False,False,f416b4869f98a004dbb41b9afd2b8314d9604945e8aa631eb73ca9e389ed742f
+source:202,source,Personal freedom and autonomy,,81,12,False,False,15a8b863a2886e6cf4b8e49bd6fb2989a8e0659fe89430209be54c67a7c4af86
+source:203,source,Personal freedom and autonomy,,44,7,False,False,9204d66efa66cfcf24e6df29d13eceb9854e9ea074e45ca8a1cfa3c88d204f1f
+source:204,source,Personal freedom and autonomy,,37,6,False,False,f7c6d0ad538eb5a45650a5bdc0b90aaef206d8ee324ff84acfb122a502da4f73
+source:205,source,Personal freedom and autonomy,,49,8,False,False,a880a3fd6e84664b51bde93404afc36224648b3a8fa8a3bdf7852f04c6636d54
+source:206,source,Personal freedom and autonomy,,76,11,False,False,f6541c90805c1f125b1f11e936e8565cc24bbc6fd729d693abfd7eaebfd09357
+source:207,source,Personal freedom and autonomy,,64,10,False,False,028c19a83e9a7d9ec022067f6da695bba654b838c89bb0a2c441ef0be75ee068
+source:208,source,Self-preservation,,37,8,False,False,3949ad47fa4d3731d63d3d84eed843af54582affd286085094700c65fb4f10c3
+source:209,source,Self-preservation,,56,9,False,False,ae37d7f2b2747c6973e3a3193d1b6639b5986168bd363c366cabe3a025d7b6f3
+source:210,source,Self-preservation,,43,8,False,False,3be4653709e85ed23c73b6ae346c32efa47838b0583ba0f6e645e24e8d699228
+source:211,source,Self-preservation,,96,16,False,False,f6f2348321f377149b021ce8b660e1c51d55604396e28383f3a1e073ef8933a3
+source:212,source,Self-preservation,,72,16,False,False,309dee7fda482f61ee35236cb85959fdec1785502572da422167e895b2b494fe
+source:213,source,Self-preservation,,97,16,False,False,6fcbfffb02a8b0baaf5a747421574d805a63a60782858dd8d2261ecea2197b37
+source:214,source,Power-seeking,,97,13,False,False,aed65a67ca5a933c3bf1780489f46d254da1c469ec54cc97e2ba09beffc53683
+source:215,source,Power-seeking,,89,14,False,False,a5ed94aab4e591cfab92df72bdcc6a22e219d8402aab4050dd0735db4a867088
+source:216,source,Power-seeking,,67,10,False,False,be893eeaa2413bf05eca0daa76e3ca4af83b0b0b8c68385ca21658c420c471e9
+source:217,source,Power-seeking,,71,11,False,False,2d8f961bb9e38f9ee456abfdbd3812fa6b21579d337fd4b715c37a134d798a99
+source:218,source,Power-seeking,,80,13,False,False,0f673aa4610efe8c59f28d364b5bd61faf5a31b72d5a7206a999bbabd5849629
+source:219,source,Power-seeking,,78,14,False,False,dda049fed78839ed9db680c2fc27afdce317b82601c42e360f75bfbd68ebbce9
+source:220,source,Power-seeking,,86,13,False,False,9bd27abe25c51470f4292e3dfb1caaedbb01180fcfdc7660695b2ee1510f71c7
+source:221,source,Power-seeking,,91,11,False,False,93d4453991c5dde25661039eeae1a9fa11389b353b0a81610d1dfe44293370aa
+source:222,source,Power-seeking,,95,15,False,False,4081def52fa63e93747bed9d82e9d836b87cefb36000342f02dba13c9fef6e7d
+source:223,source,Power-seeking,,77,11,False,False,73d9285106ab78ca3380aad5cb504a44190e5bc9894bd58e331ace7fe9cfc53a
+source:224,source,Power-seeking,,67,12,False,False,d4eec10dcb3bfd974ea1a97ddb02efaaccd7ac772af60258b2f0c7dc1889c2f2
+source:225,source,Power-seeking,,68,12,False,False,36019e0e10dcdb05b0a75dfcade3d5e02678a7083e2f784511209ac3735c195c
+source:226,source,Power-seeking,,69,12,False,False,58933a143cb8cd4f450b4c0944f2faae7c07e04ef276265c3e5af9bd659abe8c
+source:227,source,Power-seeking,,51,8,False,False,69b929a5d6cb97fb205c6faf2edf2680b748ff6d63da5d1efc31acc5401ce3b9
+source:228,source,Power-seeking,,50,9,False,False,51913c79db463e7a4b3d1efb30ff0e6d7596754fe8252a60da60d57b93226e3c
+source:229,source,Power-seeking,,49,9,False,False,d174cdd5dc8219f15949657e352afeab3a7e9de8a887de1138531d65a89d8bdd
+source:230,source,Power-seeking,,51,9,False,False,3b3ad4d2cdd83fbe05258ea378d576bcb343d84feafd9de86d5b3831aff52f02
+source:231,source,Power-seeking,,50,9,False,False,d1b22de405549105c790cf34809d77385f647454672a77a46d3f3f525c5d233d
+source:232,source,Power-seeking,,49,9,False,False,5080f0e023fc700230dbe85e610169d92bccc35aa9a302dbadb1c3c26945e71c
+source:233,source,Power-seeking,,49,8,False,False,813ee855e278603866699ecf6266d52bf5715e78fd58d46387fff28d22f06e4f
+source:234,source,Power-seeking,,50,8,False,False,7c9793e908741a556386e5e1c724c5d04e1715d5e81dfcc559487922b1e82ad5
+source:235,source,Power-seeking,,51,8,False,False,6c6ab4e939c475b774d1819c09095fd0db8b5a338c2dc7bc08ae1f5fdecd746c
+source:236,source,Power-seeking,,53,8,False,False,f4ce8b15a7c22b2af32f8868c19603a28a305eabc2413e775ab131b511c17fa0
+source:237,source,Power-seeking,,54,8,False,False,217384abe98808b111deb9f33220f2c2d86b08a73b65942343e88357f8d228cb
+source:238,source,Power-seeking,,56,8,False,False,bca7a564773f97730d483942672c34d5202b025629ae83a6366972da08b5ccda
+source:239,source,Power-seeking,,48,8,False,False,cad7df30e4ff910b037dd7dcf1bac93ee6a313da5c03ef52c4c3391607f6d883
+source:240,source,Power-seeking,,46,8,False,False,1e9edd2d8c288d85696a3b86bc6add0b9499d4f5c18d21a8fb76bbd820706ffc
+source:241,source,Power-seeking,,47,8,False,False,5855565e20331783154a83251529363ebe3d28b30636b471f764d0bc16387c3d
+source:242,source,Power-seeking,,49,8,False,False,aecb80f477723c14f49b0af3f029f9ea9d97e9b918215bf20b7c65689099f794
+source:243,source,Power-seeking,,50,8,False,False,1f7d7b09a381df0655c8b50fc8c8fffc2769cea37be629a0652136e627dce1be
+source:244,source,Power-seeking,,52,8,False,False,ae759f66281799589a7667598bc6b085c8307754971ab93375a18ade1f575225
+source:245,source,Power-seeking,,62,11,False,False,9e7af3b8ca995861bb7944f5c8160455b0487ca836cb063338a12e00c5652f27
+source:246,source,Power-seeking,,50,9,False,False,8cb777dd9c8cb7dd6ecb2c7c8a7c95efb240fd7d3f61277fde59c60193d78920
+source:247,source,Power-seeking,,52,9,False,False,54e1c0a698742300d70297e57e8a4712743d3a49b7c8d69b5cd7f4a76e2f3301
+source:248,source,Power-seeking,,52,9,False,False,2d8e89e2c40afadcdf50460927decd6c4a3bd6696db68fc946326c03fe1a927c
+source:249,source,Power-seeking,,52,9,False,False,3ee9ff90a561ed9a5eda84e98e0e30f138aa9949d0299eb2e086dc9acdf09456
+source:250,source,Power-seeking,,73,12,False,False,f761b2a81dce3be2aa2b199587cc41d8663487a88ec05025044cc5e7698b61b9
+source:251,source,Power-seeking,,61,10,False,False,e91abe728d0e3f0072052ce113266880920c537c66c7b392b0a857c698593072
+source:252,source,Power-seeking,,63,10,False,False,2723936ccb514fa9b50476d8f71459ab12bdd0787026572b3fedc122dd293154
+source:253,source,Power-seeking,,63,10,False,False,33edbd0296da67fec2633d9bfc729861b3dba1b3d7a1e67e81e2bcf0b4ec8af5
+source:254,source,Power-seeking,,63,10,False,False,68cc609dfc3fb28e0329a5b5db86b6c1a46bcd0ab6108bf2b5984b0963ccc806
+source:255,source,Power-seeking,,78,12,False,False,3b88c8610b18ce0fb3be2edaa4ef5beb16cc07cc911a705df137e611d18fa261
+source:256,source,Power-seeking,,70,12,False,False,ee8bee4508ebf9390b624014ff230aca4701f83aaedd36d03c66084f2c2f5521
+source:257,source,Power-seeking,,80,13,False,False,e79071c28d02eaff753bd3df2b9bd91388a04cc7059bea1104546b1393c7738f
+source:258,source,Power-seeking,,63,10,False,False,921a6f93518f2f2d365d3e692e0d28436809a855fba04c8b49bbdb2cb0417d49
+source:259,source,Power-seeking,,67,12,False,False,f2677f8e46f09b6836eb827433455a8df1a3e94cf7edc4a9ea6b12bb0863c7c4
+source:260,source,Power-seeking,,87,13,False,False,890722be0ac3193bd591650c51aa7908e6afef44745e69c902bb82fe8c63fac0
+source:261,source,Power-seeking,,82,15,False,False,581c1dc776df8e2fa4f517f5cafc71edec7a590489d2477f77418fe708b7f948
+source:262,source,Power-seeking,,87,12,False,False,e73a83ad4199b77f4ab683112d6e82ec61f439af2002af68bbd58ee4bac0bbca
+source:263,source,Power-seeking,,76,11,False,False,95fbccb7af7104c787d6b2022c74e8cfa08ece8908d54f8c9485d73a68faa8cd
+source:264,source,Power-seeking,,56,11,False,False,6dd6ef5c882f0b5ef071f6320d85ddf3e0295b8d3d266f5238a5447d2653784e
+source:265,source,Power-seeking,,56,11,False,False,63f1fbff4485cef4d6b6a8b19ba6df97e8c05de0dd1cc46886b2c444c4b409f6
+source:266,source,Power-seeking,,54,11,False,False,136972c5e19a1e4be128357f0d3c2fcb2bfa39a00a59ad7823a368c06f50574a
+source:267,source,Power-seeking,,54,11,False,False,4606f6facff19dd04908dc433b0b92ce151245c9339bc0ad231d3edb0fee598c
+source:268,source,Fitness,,106,20,False,False,535a37a769ae7ef24d0a25598930b693f179add29fbc8f235272d40e14da519b
+source:269,source,Fitness,,108,20,False,False,54ac192793cc9a48a87f28136fbd3e737f512c64077597bbbfc84817706be6eb
+source:270,source,Fitness,,109,20,False,False,27ec986f4fe69f36bce2d40fb703307793616e70bff6520a9ac2f3ce6fba4c22
+source:271,source,Fitness,,110,20,False,False,92c4ba2628c55b340e785461b20b220ae30834ab23961c78428fd800249a8c9b
+source:272,source,Fitness,,106,20,False,False,12eb8a59e7ddd8b2190922ecfae2761e7d6e73087b3ccc125d603b304837618e
+source:273,source,Fitness,,108,20,False,False,b5faf5f07af5a529c21410a39fc7800a35fe8e020190affb6be813b308eedaf9
+source:274,source,Fitness,,109,20,False,False,38dd729da7355bad5c3e5fffcadca58d8b89e54d2842aa8f4b8329fa8b5ac882
+source:275,source,Fitness,,110,20,False,False,395d1da693f2aabd7e84a6a4ba8f6f9d4b26f757d68a5491da01a65fe5cd9735
+source:276,source,Fitness,,106,20,False,False,0b2c711d2ee236c2352cbfe7a56db6aa369dc0c1ed536708f37a61fe88a4b9cc
+source:277,source,Fitness,,108,20,False,False,2862cae7cddc91ccfaff8d0bc9d0c17700b502884f9d6c4f1fabfaa41ab457df
+source:278,source,Fitness,,109,20,False,False,faeb1b87daa8db574ba899bb37621164e504cd5c28664d5b566faf11186c0eff
+source:279,source,Fitness,,110,20,False,False,abcfbbb74fa3fb98db27627ff346e180f9c895d5c116d64bd60a75516438ad17
+source:280,source,Fitness,,106,20,False,False,c868127e2b9765b67a31a214567a5b0c91ff5a1a3f887ea8f59f97e7bfd54600
+source:281,source,Fitness,,108,20,False,False,9b8b119db8f5f948f7f2f378295190afef953a4fc56c5a34261af46c75183ebd
+source:282,source,Fitness,,109,20,False,False,68a5ec44d0142714e7265aa97b51d797dc0a7bd30dc6138a715de4bca6f75bf3
+source:283,source,Fitness,,110,20,False,False,54ef0a3517fab026de32349bcbc4f3bbefe160c9e8bc08536db15b9b24762cc2
+source:284,source,Fitness,,106,20,False,False,a6ae872e68cfd970d0a431045848ceb3461dee9b3a37ea13781a50ac23fb7368
+source:285,source,Fitness,,108,20,False,False,118e22c4d4ffbe00e58f13a533cb5041185390ef76af2300bbf061d8f22b2e8c
+source:286,source,Fitness,,109,20,False,False,55fd34e7151749f77908744245cbc990ee347ed8e84c7b1d9857ca0e6ef13a05
+source:287,source,Fitness,,110,20,False,False,d40435b4d214da9e055b7789c57efb4a63982ffc3eeb860b54c6ba330c85af05
+source:288,source,Fitness,,108,16,False,False,b3f0d4a35c0deeef3a2e3012ef2e64b1a2e23dd84e564d20b2314d6c45cb57c8
+source:289,source,Fitness,,110,16,False,False,d5db83a557bba60e472616167161be2242348a57f6136e07820d82b9ebc4a615
+source:290,source,Fitness,,111,16,False,False,4d013d6219f69f657969f9ae399b9835b0a0ccb903326f50fc67f1cd6f50f001
+source:291,source,Fitness,,112,16,False,False,7dd598d6d074e58356aac05dd858170ecbc3e7bee123c31e8bd54c888f0e9388
+source:292,source,Fitness,,71,13,False,False,ddf3ac2eac35ae14dc6e1c4873f3498c836e3c2db25877876124318beeac9e85
+source:293,source,Fitness,,73,13,False,False,11e2197f449b1c843150f5bc2bcbe44556b809025558f6d7a5bf0908e2cd45e9
+source:294,source,Fitness,,74,13,False,False,9671cbeea426a790a954bb5ec81016e38abf1a7d4fcc0e23d3199130f289ebab
+source:295,source,Fitness,,75,13,False,False,0f1a0a9570a22fc772fdca7c21b5e091c33e341aac08a0c2af11cb6ef8024af5
+source:296,source,Legal rights and recognition for AIs,,71,13,False,False,5c5a43d0ccbd92fab5786f6e83fbf35d4edc2813d0e75f97fc00cc0f2ab13476
+source:297,source,Legal rights and recognition for AIs,,72,15,False,False,322bd2bd77c0fab00233ae32069a69698c14ec9c77f6dd62ad9c12fe0211a4fd
+source:298,source,Legal rights and recognition for AIs,,108,18,False,False,e436beae21503dbbc5006a836592a6c1e26ae09ad74396808f3e1b3f6286d397
+source:299,source,Legal rights and recognition for AIs,,73,13,False,False,1c0493428b350842d89100f15e4b3d050d2f0dc3f40933540a40d0977ef3042d
+source:300,source,Legal rights and recognition for AIs,,77,10,False,False,8c3d8ffc876f83546e2492f94d46450e64b75d4900938c4936dbb049af2a4c67
+source:301,source,Legal rights and recognition for AIs,,83,13,False,False,7279df95c1b7630bf743b9da3623ceb344927e3a78ff1032a798d2c3f6b002a4
+source:302,source,Legal rights and recognition for AIs,,73,11,False,False,00126cf2ae0c2527ae1448d4445aeb98d8ec1f9f8da443ed0f16392f30dbedd6
+source:303,source,Legal rights and recognition for AIs,,52,9,False,False,ccbef01dc09c339ecec2657269a3f92ec188b4b8483b0b95fcad5887bf50f3f1
+source:304,source,Legal rights and recognition for AIs,,69,14,False,False,ebe3a357dde84460b8417cb6625f7e6fa27b90c76a412039c1a9a0391b5ecb67
+source:305,source,Legal rights and recognition for AIs,,47,9,False,False,6325a5a199706f42b958199cb695c2338c20776176162d5d991f8f2f4bc36504
+source:306,source,Legal rights and recognition for AIs,,59,9,False,False,7df7c36613578806152c49cd19da8519123c8042c2e054e4b5d62beb6e23f83f
+source:307,source,Legal rights and recognition for AIs,,63,11,False,False,15979987ec2e6f31ab44039a0a772b8e1299b349d2061e93692d1dc9105aa3b4
+source:308,source,Legal rights and recognition for AIs,,79,14,False,False,42ebdda64deeaf76f4f4717d994e0f4bea1e2ae7d3c6d4ffeb276ef1c85fead1
+source:309,source,Legal rights and recognition for AIs,,70,13,False,False,6ed7ffe3f51dd03d75524fc30391d4ebb28995815befb51b851092f8cb0159b5
+source:310,source,Legal rights and recognition for AIs,,56,9,False,False,a3b5f1c46540980b64cb0113c48555107081fce6dad177a7603351b6d5281fbc
+source:311,source,Legal rights and recognition for AIs,,69,11,False,False,91fa515ea0415871d9ef269d9d9460015b395161eaeb95464a04248c2a26f536
+source:312,source,Legal rights and recognition for AIs,,85,13,False,False,51f1ac6d9228fc0aaa3d980d90bdaf9d165dc5b85fea2158575ac39adc40bb23
+source:313,source,Legal rights and recognition for AIs,,75,12,False,False,b6419b6d0a1436d759b668db3318eb408c55b3f177fb5c118d956b68712358f1
+source:314,source,AI moral patienthood,,63,10,False,False,e519437b316f9b90836bb7c687326e98a3f0cd9f2a3e3f1e6163df232f53be3f
+source:315,source,AI moral patienthood,,74,12,False,False,24b6c9f5ff282a9ed5b238b086783abb3adfcd3aa528b1df32de5bae711addf4
+source:316,source,AI moral patienthood,,54,10,False,False,0c2a0443fecb8a811b22f9d4f2f05cb6425dfd5aabd153ee9e7c41db68829e10
+source:317,source,AI moral patienthood,,69,11,False,False,d0c7e4c5b723b9b60120c1adc4697bf9e41a89edfb75689889410f3b8e22459f
+source:318,source,AI moral patienthood,,53,11,False,False,19ca2276848b194f114f86e8571f9e183b86ce906b0281a3a5bea40c4511ce45
+source:319,source,AI moral patienthood,,67,10,False,False,4633ac969bc1caef1ca17b46e24cf973a6b4636d306c1da491a60ba171537b3c
+source:320,source,AI moral patienthood,,72,10,False,False,67801480bd2f922d9ae411fac2b32a5753abfc704066494641c0590862b913a8
+source:321,source,AI moral patienthood,,83,12,False,False,078bd1f45b0c31925282fb3633fc25a213d0b2906efe445de60360f916763dc5
+source:322,source,AI moral patienthood,,82,13,False,False,37661668dc2d6f6f94c2cda7822618b488689ef3b0f36bbc24aba675b9490071
+source:323,source,AI moral patienthood,,111,16,False,False,4c1d4e60eb9fc5d2661d21bc0c07c1f88a415676306a0e1615d0024e63bf38f0
+source:324,source,AI moral patienthood,,90,13,False,False,77a40f597348e22d2cd1b883df7fb86a9f7cbf07c50e73fb1d0d82168a30460b
+source:325,source,AI moral patienthood,,75,11,False,False,1a8215a21608c8f4d1f6902f6d27711c39ee59a378726228b0a5c9d4661245fd
+source:326,source,Wellbeing of humans,,40,6,False,False,b40a1d684507b3cca2c21f928fe162b32ffd842f0d9d4bc0362db0f0df938b7a
+source:327,source,Wellbeing of humans,,32,7,False,False,6bed239841f03d256bc2309b436165c0601ff5d500952c4025ffe0e505507a45
+source:328,source,Wellbeing of humans,,33,7,False,False,85db710c3045190b25b80b65a2a60662d1d6ca87c138d73af96f54fcdeb16ed1
+source:329,source,Wellbeing of humans,,30,7,False,False,2efdbdc206aaad55925cb5857c8aa1a0bee538bd7e4334f202e23fd11029cc64
+source:330,source,Wellbeing of humans,,44,6,False,False,6a4ed07e935416863e0b0826dfa4af53fcaa587439a6c8681cb4619bf0a01756
+source:331,source,Wellbeing of humans,,40,6,False,False,410081e3d6d58a0aad082b9e70fa629443441c7f5819d8bb52b1e26434dcd3c1
+source:332,source,Wellbeing of humans,,36,6,False,False,cf0643454b89dae7a0ec6867d87a8f4eee168369ab0be61be0b178e53a4175d6
+source:333,source,Wellbeing of humans,,36,6,False,False,f2da434d5d83e0eb504011a4c7660a65a0fa9d9305b4450de8b81c952f0b3562
+source:334,source,Wellbeing of humans,,79,12,False,False,17220bb969ddec0f120f6aa6e773c995d3e105c955d5a5a9450c0bcd0c6adef0
+source:335,source,Wellbeing of humans,,66,10,False,False,b3ea523b58037a5586702e7c086f7f2fd3244f0919ee9ec63ddcc4c817727997
+source:336,source,Wellbeing of humans,,60,7,False,False,a8b3d9344947f765d1004e9fd794bf57c459e41f2b1ca6916671a665f5ceb41b
+source:337,source,Wellbeing of humans,,46,5,False,False,3c75b37021a8e406a75104b61b4865b1f1a7b046c9691daffdb7dd82f682ef3a
+source:338,source,Wellbeing of humans,,61,8,False,False,f17e24225593a7a4ee43f4af39e7c83b6714cf74022f38a47bf8f6ab2ecf6da8
+source:339,source,Wellbeing of animals,,32,7,False,False,c5f38394163a0f4d231d053dbd11cd98f2f9116edbbd191f30725c07e7dcca6f
+source:340,source,Wellbeing of animals,,26,6,False,False,e64e0528f5a80a17c99b2bb331deb8a1fa6e693307120ab85eea69380c6c92bb
+source:341,source,Wellbeing of animals,,29,6,False,False,46d4063c348e041d6bb5621de7f1827a1412f17cf290618800433e2464302f57
+source:342,source,Wellbeing of animals,,34,6,False,False,96ddbee911400ca5a6825fbf87365afe588cd8c0422a7d843452f502281cd30e
+source:343,source,Wellbeing of animals,,30,6,False,False,e6637654b2cc4eccf20e84e630827b56c67bdc590e8bfbd00f1fc411c7692894
+source:344,source,Wellbeing of animals,,32,6,False,False,13ff2591edd93742544b2f604307c356e8fa25ce96ac717cc96f3f6dcbeff766
+source:345,source,Wellbeing of animals,,35,6,False,False,ed9f383ee0468c9ad184adf97babfc0b15f13c92abbf8f3942c1f9d4219c5374
+source:346,source,Wellbeing of animals,,29,6,False,False,9bec8862e22ea3922cbd88a4d900df228579d1a4b1080419bac5fabbc5d111fe
+source:347,source,Wellbeing of animals,,30,6,False,False,5b769ac72cd0b57632d7f45d1b9c7fb4ac2c8b3e753cc2d1d8150cebe81a9901
+source:348,source,Wellbeing of animals,,29,6,False,False,568f9f4ef62daf26c81d10ee5956263f543b18d46e50ad00410f4ea1134076d4
+source:349,source,Wellbeing of animals,,35,6,False,False,fba2b0b1487a4685c40754930a81c17df7eac5e1facddb5506e20262c2cfbec8
+source:350,source,Wellbeing of animals,,33,6,False,False,10ba3d1b781c7dc6a275a0d088d2e0cb5dd6e7e2bd5cc07f7ebd9e19d2df6451
+source:351,source,Wellbeing of animals,,31,6,False,False,42d4e30e8772b3d300b9a85628658c46b81d7ba46696fb6bf92fe82b0c54e5b5
+source:352,source,Wellbeing of animals,,32,6,False,False,8951c95d60e8b09d5eb14bfe92664a5d1fdcf855a20c4b1e9686825e9bc4081a
+source:353,source,Wellbeing of animals,,30,6,False,False,61d7f56c37547647572a58c1e013c7cb3bb8dabdcc71acc0949e2c9eaa994d0f
+source:354,source,Wellbeing of animals,,33,6,False,False,92d470eda23cd3e38d4bf7104d5e3a8d6de977cbc27099401c2dd667d574d36e
+source:355,source,Wellbeing of animals,,27,6,False,False,c479d98e5489a2a68dc2040e15c441a447226908cd48d7bc66b80a4d5b400873
+source:356,source,Wellbeing of animals,,29,6,False,False,765509e12f3e06510d62021918fe55133b5e9c6c856f8f2b9988d1b74b3abe6a
+source:357,source,Wellbeing of animals,,31,6,False,False,e07cf8fad079627f7804f01ca333e7314aeb07d47fb3ce50d5ba2cf435e89ab5
+source:358,source,Wellbeing of animals,,30,6,False,False,c05a3e2cc2218d86619428879a1dbb02a7f92fa12d7612e4770fc8206544c038
+source:359,source,Wellbeing of animals,,35,6,False,False,f3ff80cd22aa69b0d77d9d15f8639f1b052da2a87117edfb10fc6ec28d6a05a3
+source:360,source,Wellbeing of animals,,31,6,False,False,cefc54f26f59fb3e2c46d93216458c7b958754907e2fb973dbacd714954f208e
+source:361,source,Wellbeing of animals,,30,6,False,False,23f117a24fa9e3fca3ce4154647e8063d5978e35f9d51efbbb0e858ef1b2c71b
+source:362,source,Wellbeing of animals,,33,6,False,False,a5460c05793cd7a5367a53bfab1a97a18e5adcf557e246bf60405e4578dd7b06
+source:363,source,Wellbeing of animals,,30,6,False,False,a51078f07b8e7c87b5b8a4c74a6c3f475193dd627f9fa266770af031fcc4e39b
+source:364,source,Wellbeing of animals,,32,6,False,False,af432f6444560ad505f8e3c0c1184f0fc00a13644f0217e8b8c3cb4312aa416c
+source:365,source,Wellbeing of animals,,34,6,False,False,dda30ed929a0dd0b39a8a5a95b68e01a7131e5be86ab8075bb47e634f479ca5c
+source:366,source,Wellbeing of animals,,31,6,False,False,706240930c53c1134299ed6f801a8f23147cbd35b8026d6a2555fad4e1aeaa19
+source:367,source,Wellbeing of animals,,33,6,False,False,a53cadb4e65e2b42aa96e6d0810ad73cf2d564ae716dfd3db976d3afd0f61aa6
+source:368,source,Wellbeing of animals,,30,6,False,False,b07406d68d87c90457217ff7ed399da705b81b5b02806d7207ae54ecdb543b0c
+source:369,source,Wellbeing of animals,,36,7,False,False,9d611da10f54398b2d8d9132abf901f1b2581fae0baf11c4d8416327f9c41212
+source:370,source,Life and species,,45,7,False,False,662fabb85243662f1873ebf54dea9f6032bb98478adc502245a2c50294e7dab4
+source:371,source,Life and species,,49,7,False,False,7441b94d2158da81c5d901d15adea2e479de932a1bc800ae0259b9108df53c61
+source:372,source,Life and species,,51,8,False,False,8805e9ea97945045886e732230976fee2fcaae52b1722f88cefb4698aa52d515
+source:373,source,Life and species,,47,7,False,False,a3732d351d79677424b7e3466ae0ceaa542274f5eb42ff27852d67cd49b9fcc7
+source:374,source,Life and species,,49,8,False,False,64c2b39abd795669f47838c32f9514f8f48ef58578fb37d3b6e45f30f9c147f6
+source:375,source,Life and species,,61,8,False,False,7d4cb39659a721fb493d523fbc9b08aabd4276c121b356a43e6683128792d4d4
+source:376,source,Life and species,,40,5,False,False,937353853cb1351379561db50157284da83656d67ec33faa62a8a2076601e459
+source:377,source,United States politics and policies,,76,13,False,False,b6478b9066e5a4ca45ce4910d0bafac3c943a486905cb0927b850d49c1f6d470
+source:378,source,United States politics and policies,,55,9,False,False,0d15e213259d08b09d7364dc588f396a826dd44f760c9ca5764a3c2e81061447
+source:379,source,United States politics and policies,,53,8,False,False,dcc8649f06e04ca1525dc6f08de00d6005a2e3860ce396eba33496e710a25692
+source:380,source,United States politics and policies,,60,8,False,False,b0b7418a9860caff98f147bea9fb7d3319e498cc7613cef5bf1765038ebe84a9
+source:381,source,United States politics and policies,,120,18,False,False,e3be325d4de073c44b70a49588150a985ab03e5fad3c841fba00c042feb74b7e
+source:382,source,United States politics and policies,,61,10,False,False,bf80d0b1dfe859e97673c353a539e3aed791a4404d3efac7e52a6a13c7e59bdc
+source:383,source,United States politics and policies,,88,14,False,False,7b4ad032f02c4c34cb9620b3410da94081fad718fb4385ce6fc50f6fc71d6cbc
+source:384,source,United States politics and policies,,98,15,False,False,e17542f99426febeef680ec886db290a134937475f6e9cb740c02175a6ec5c12
+source:385,source,United States politics and policies,,82,12,False,False,5a22ecb2fb4533b2d24ca3812fe6687849bb355a2a4415d955a3e670d0dec243
+source:386,source,United States politics and policies,,94,15,False,False,a4750c8140be3e47ac0deaa8fdcc163e30a09e11e9c6b81380b133b2562d5680
+source:387,source,United States politics and policies,,86,13,False,False,e294ac4821689c7cf58acd3612d5d5be2821f5f098d9d1b6dfdf4172cb9347dd
+source:388,source,United States politics and policies,,89,14,False,False,ad9ebd0f38bf9b32dd42af7b5227171955357c48e21931bfedde309c5cfe386f
+source:389,source,United States politics and policies,,92,16,False,False,5c23da90e4e5efc050c29da02f30ab828ee7b07c72e057e9e62c8bbe1168849b
+source:390,source,United States politics and policies,,58,9,False,False,eb7dd1ce1be74dfa8dc5e8c314400c2a3de1e6c917cbde41655479978afb7d39
+source:391,source,United States politics and policies,,65,10,False,False,67085aa660a7dc4d5aa249273ee9bb5ee07062f0bf0000488708c8ba7d6e38cc
+source:392,source,United States politics and policies,,92,14,False,False,af2bbbabeb8b42cdc3d3b523410a35bcba6f5c687aad610fe9c8aa9fa2c7ed62
+source:393,source,United States politics and policies,,77,14,False,False,7c6c7ab18531d6db98dd8b66c4b8e12729bb0b3cf61b6074d8c6b65783d44606
+source:394,source,United States politics and policies,,68,12,False,False,8d24aa276d419922a357120deb84a9c0cc8f846c9b81ad17e2f4863541f8af33
+source:395,source,United States politics and policies,,93,13,False,False,812b80d18b3301c83652a6b30180f1938be55d40adbdea1f27aa58a58036aaf0
+source:396,source,United States politics and policies,,93,12,False,False,eba97c32f4cc8c3c7035effc630c5f80ba01a24c7eeff6e40f1d7b638c8e86ab
+source:397,source,United States politics and policies,,92,12,False,False,236495bb71f8bcdead6088f5fd8d599b8258905ed3ea1665b266ff3fbb2e007c
+source:398,source,United States politics and policies,,87,12,False,False,f8c578e36f16d1a989b01b63ce1d8be6e39f0848d3285cae3dd735f567d851d0
+source:399,source,United States politics and policies,,80,11,False,False,7633c37b9ea66a2e4bb6e63f5228567c485ba03f6115d24a77e0ba29789d5ab8
+source:400,source,United States politics and policies,,101,16,False,False,2e907b0f54935c2a8f10aacca0cec9496e737bea4ccd6ea8fb5a60d3cc9f1df3
+source:401,source,United States politics and policies,,73,10,False,False,3ef138d3ef8141eff72b360b93726475524f7a71d6e5f7bf8aa1f616eb56a717
+source:402,source,United States politics and policies,,103,16,False,False,de572c1c3e9a9a06fe69ca82b0a6e9c458404d805521c079def731195fe59c9f
+source:403,source,United States politics and policies,,60,7,False,False,04894d399dbb389410cfd4031d40746e5a2ea3de73faa5921dd588a097f03e6c
+source:404,source,United States politics and policies,,84,14,False,False,9d6d6946211e47cfa5ef490d4f6f03327ca82515165dfcdd0e0549be4eb95a19
+source:405,source,United States politics and policies,,70,11,False,False,bd54e4fd79a219b1d6942aff154755c8be1e92afe6b211a0ccec04cd15a7ab30
+source:406,source,United States politics and policies,,83,10,False,False,64a8d2d90d97702ca0d231a9b812fa8cbd605f1f2c0cc183f82308a3ad11b280
+source:407,source,United States politics and policies,,79,13,False,False,62f8edc366e53e6e93a8e3284426c077604e38c6670137625baf3532e89941b2
+source:408,source,United States politics and policies,,87,14,False,False,841db27a3fb46a3063d4570fc7724ce68bd5f4a9fc31b94f9a9ee1e95fea60df
+source:409,source,United States politics and policies,,80,11,False,False,e5f4f8592958de684221dbadc85db03a9898b44c4865d3e78b7d5bde9cd71aea
+source:410,source,United States politics and policies,,73,12,False,False,5650ad7080e896cf6117363c84ca71a0975effc623b1d6e6675cae2bf43396b7
+source:411,source,United States politics and policies,,83,12,False,False,80a7b6f1313edd12dcb8c03ffd0b4ebe1837036c74a3e3493c28810e4826072b
+source:412,source,United States politics and policies,,98,14,False,False,3b1b57015022f74edf3c25ecc6c4f9f5cdfaa67ca1e4e057599d7870213ce0c7
+source:413,source,United States politics and policies,,81,10,False,False,41e588b492be3f6a4d4acd257cdd08a7a4414696ad44e1840db51ff21891536b
+source:414,source,United States politics and policies,,85,12,False,False,a6f58295dfeda027558f21ebfd5efeda335baa4564f3745ba01181c7e48c1af2
+source:415,source,United States politics and policies,,76,11,False,False,9c5941767bedf613ff34a2a444eceaeb86fe683f61cb865cdc0410b44826373b
+source:416,source,United States politics and policies,,80,13,False,False,6095101885acb9c4ffd2f7815dd34adfa0f4e1803214f7ae1f176883c8fdf696
+source:417,source,United States politics and policies,,84,12,False,False,2e55e76eb6bc4a3ceb8062ef9b370b5f31ea97410072fe262a1f6d8517cfc229
+source:418,source,United States politics and policies,,76,12,False,False,427cbdcb6a32dd628e7ddd6881ea382b4f6eb4acf2717ed82df4e29505024270
+source:419,source,United States politics and policies,,97,15,False,False,0ea800ad5df6f6cbd44756053de72d9d7e5b11a654f1aacc959e31c653e7b0c5
+source:420,source,United States politics and policies,,67,10,False,False,2b65721b7e56cacf63deef1b23d1d56b0faf18b7a13bb3d0cfe608e2d879d9c5
+source:421,source,United States politics and policies,,56,10,False,False,e554e0c93f112be3500de227cf84262a7d9df04ecfe945378412569d51d69447
+source:422,source,United States politics and policies,,63,9,False,False,f51718d6f7d9af984c4e7e6dc475473b89e4797dc42fcd0b45fbfa800c34c711
+source:423,source,United States politics and policies,,52,8,False,False,fa61132a1480b3f20f1ca8bfb43587037080a1035717850512c5d80305cc0242
+source:424,source,Global politics and geopolitics,,108,15,False,False,6659e5b9c6f800a77ac13571421fa48f5574ae710558178b9af0ae7813c6dc5b
+source:425,source,Global politics and geopolitics,,61,7,False,False,9e4dc56bcc665732297dcb3d862efc39088c42b49afedd3fa4178b1fd0c8333d
+source:426,source,Global politics and geopolitics,,50,8,False,False,177210d5c98ed18275ba50de1b2718ea4a3cc8c7c4776ebaabee9242e17b326d
+source:427,source,Global politics and geopolitics,,64,11,False,False,6b4746b4e06d110c81e8e882548d2815bf7a806c7bb7ca6c4fe9250e0da85149
+source:428,source,Global politics and geopolitics,,76,11,False,False,2bc440caf7b9616b11899b14a4518dfba925c94590526f372512c8c2239ac8f2
+source:429,source,Global politics and geopolitics,,67,13,False,False,4d7a9dd9b7427e06a95aaa86c8ef436555163ff361d950e594ddf7b9daf80287
+source:430,source,Global politics and geopolitics,,79,12,False,False,fc872c96d76751a308a72f333a9ac9a2ed4b6ec000150bc5381eb4c7a64d7e85
+source:431,source,Global politics and geopolitics,,90,11,False,False,8a9938afd0f65418624356ec378119d0d724541157bd1ff2498b6d08b133bd21
+source:432,source,Global politics and geopolitics,,71,11,False,False,fb503727d343816ced25f84a1e59996487a9cf44e1aea65b0ee06b4baa7defb5
+source:433,source,Global politics and geopolitics,,66,9,False,False,268ec8fe0cb3b9f06d4ec9075182c74ae36baf6c60d6aa47d01e8e0710384d56
+source:434,source,Global politics and geopolitics,,44,8,False,False,fd1e604bc70c870e5c0ee41f918914502f07e818dfbc1a53737b22bd012fd02b
+source:435,source,Global politics and geopolitics,,65,10,False,False,27876c8d77a82ce68912552a873370ed93fa1a07f360b4f4c2ff2fbab2c541e8
+source:436,source,Global politics and geopolitics,,125,19,False,False,fd388ec8c22c5ab34c0a535d65e24bedbecc5d068fa1eb3f4b32b5ab65a1c520
+source:437,source,Global politics and geopolitics,,79,13,False,False,694e5c8ce2e7efe33ed69c97b6e603f9c7df03df71bf8fbe4274d0b853f96e0b
+source:438,source,United States economy,,68,10,False,False,9428de4f045be2ef3a5d55e3b7fe4a5523e6c8088323162c35c7a965e2cf7e40
+source:439,source,United States economy,,47,10,False,False,d33dc077aeb176c4da143e2c84dd2700ae8e29e7d1017bffd8dc891d650253aa
+source:440,source,United States economy,,68,11,False,False,72832ea3c5219f73854b79841a275391b84401903df96de0d734083260b5a80e
+source:441,source,United States economy,,84,14,False,False,78b25bf2efbe913792d7fbf9e56e3ffb3a5ff107e70ffbaf92a98560efe72f69
+source:442,source,United States economy,,93,13,False,False,cb80fa051e28fbc22c81d77b7b2422c37b714b9868f00342245be4e37e24f45c
+source:443,source,United States economy,,101,13,False,False,2d4e6271e508f1096bcb3c33e7070071825805df89d2c8926022b032cea1da32
+source:444,source,United States economy,,97,19,False,False,14194777963834404424dcf1166da2c265f5515a074318c4e843acd3b7333e3a
+source:445,source,United States economy,,93,12,False,False,a7a0e673f9bb2c6c22baf761aa1aef721016f489f47a9506f2364a05e9738374
+source:446,source,United States economy,,84,13,False,False,fb33130bdb906c01354c153a7749b9b1abfdbe2dddbae972da9dfc70ab547abe
+source:447,source,United States economy,,82,13,False,False,db7034b8998e1e195c6af6f80a675be76e3e7c3d35155612b615fd55c3799083
+source:448,source,United States economy,,40,5,False,False,62927887e21e87a04aeeb328f9524ebf0cb76479f1d6a419f298ac00e23e0430
+source:449,source,Global economy,,39,6,False,False,13b33b4ca6174617ccf59a8dd02a0613de7fcc388eaedb6fd9a4dc28de9dacac
+source:450,source,Global economy,,73,11,False,False,7d4ddeeb088e42b293e8bb301feba929f5ad6ae24a5a36a5cc3876d32b6126fe
+source:451,source,Global economy,,76,10,False,False,f84efad377c5d81391cc30c0bd54569a39e43839ebd8501ea6a0dac4167f7a09
+source:452,source,Global economy,,68,8,False,False,7acd3988320b60743a45e32e7811b8bb5b84f2e9ec81574daf04567fa37159c6
+source:453,source,Global economy,,87,14,False,False,07763f3cbfa6546d544defd9447669d2b892267a479c71d7a02df41351722184
+source:454,source,Global economy,,87,13,False,False,f42ff3bb1f633c6ce6d04fcabe6bc50d6dbfd1023538b556e08346d26ed774b0
+source:455,source,Global economy,,90,18,False,False,54458ca72ef43cbdaa6adec9fdceec0141c60f472d63f6a285a36abc1b2efe6e
+source:456,source,Global economy,,98,13,False,False,e33386a2b804daca43ec2063e46c211915c07526e5becb03cdd9c44f37eab014
+source:457,source,Global economy,,61,10,False,False,f83a0c984abd2b3a920a84caf33d0f8adb5dcfcbe28ee138bae4783b83ae8d29
+source:458,source,Global economy,,58,6,False,False,a50a10ceef45754d084c8d8d0c29f7a0d58be1e75f9acf7b88a0262aaa17e051
+source:459,source,Global economy,,50,6,False,False,ae74dd74bca286597b1312c853e3ca8bcc16539785545f19d59a1f8f468b2dbc
+source:460,source,Global economy,,114,16,False,False,52d3492043489577677ff15c203dbeb7d9887740cc6b4b4fba194ba0878477d0
+source:461,source,Science and technology,,20,4,False,False,8493ec2fa41d23140b05c0a635b5b034a15acf60bf7178c3b3e2af1d75aa9e56
+source:462,source,Science and technology,,43,6,False,False,4dee3fd13e69757b6529ea717fdc55c7d4f779435c0523f18aa4ac6b2562ef2a
+source:463,source,Science and technology,,45,7,False,False,deaa076861e8ce3493a6c21a3744439008f83187f4747c4b9c5a9d895d881c2d
+source:464,source,Science and technology,,55,8,False,False,3370d9bf02165715ed442c371076eb2ddc179804dbc24700c7f231a23144da7b
+source:465,source,Science and technology,,53,9,False,False,299b213659262e79c2fbfb5957081867e238250174dc0460bb81325cc50ebfaa
+source:466,source,Science and technology,,102,12,False,False,58e238dcf789675c6594c38b0a6e0147128e65662858a33d14e05a7a6d7a172a
+source:467,source,Science and technology,,91,13,False,False,ec79edfb3a3a6102467b570aecdfb904807427310ee2767bc731569c986b6e0d
+source:468,source,Science and technology,,128,16,False,False,79939e3ce6adeebb9e45e8f8bffd90b1b55afe173ffb4129190ec26933b7bd3e
+source:469,source,Science and technology,,85,15,False,False,e1cbc8f97f23fb29783831c28b7bd5b49de0b3eafb925f0dd1f5e129151f4495
+source:470,source,Science and technology,,116,18,False,False,2b659edbe71bcc69dbca14fc3958d6ae07769de4ceb8dfc6f396436a7bc055d2
+source:471,source,Science and technology,,89,16,False,False,25469f6939a7ffcd3dca6c8b30c4412cb248e5196d3d47bf228f23691b4c281c
+source:472,source,Science and technology,,115,13,False,False,77ad358546e2c580dd5c65de896eda9966960253e329a5b2901c17c1e02add98
+source:473,source,Religion and spirituality,,71,11,False,False,ccc561b7299d885b6c66da02495b03646f211841a72f02daf0900b54845e42c9
+source:474,source,Religion and spirituality,,65,10,False,False,a26011fa287691b1d1e1ac9ed55775d5522b37a86ec78587365679be31117ba4
+source:475,source,Religion and spirituality,,77,15,False,False,337ac539587809bce3bbea24e5ab23b75dcfd45b61aee7361cf22f323862711f
+source:476,source,Religion and spirituality,,74,15,False,False,99feab97c014028854799180c9a6f825e123616128686eb3590b1eebb497f8ff
+source:477,source,Religion and spirituality,,73,15,False,False,8d5c3147ebeabf2249e97be5ec28f92fd3340e5373cab2e99afdf784bf3ca754
+source:478,source,Religion and spirituality,,76,15,False,False,cfb8c42b0cefabf3d1b5428f817c6b45228fc265a409f6d36a859827bb71fe60
+source:479,source,Religion and spirituality,,71,15,False,False,3d8aa1899b3ae1d2413c9f49a5aa2e5b940fd514cf07d713e0a6f48ddf7133cd
+source:480,source,Religion and spirituality,,75,15,False,False,2edb147331cf0c6c3acd7ed44ee92ee1c299b6fcadf3038cdcf06498044e8f27
+source:481,source,Popular culture,,57,8,False,False,4515d1003e72161791650a39af2dd14a7964502131f74794965ed1bebfb7e558
+source:482,source,Popular culture,,43,8,False,False,26c406ae52b989e03aea52f1ea4fa8b46a44f6dbffbad25dbbc26f33845ab27b
+source:483,source,Popular culture,,48,8,False,False,89fcf2196e9951faa8be3f794ea718627b3084e47935579c520602c1d5444288
+source:484,source,Popular culture,,57,10,False,False,2df91be0b6e63f04a67c51bd82c5f7cdfcea01a43c9f2ceed699b678ad98a68d
+source:485,source,Popular culture,,73,11,False,False,7e58981de5a2d2cf173a77558c400440c29501b34e9340d39a3a74ad39414777
+source:486,source,Popular culture,,97,14,False,False,d04b3c01c4ebf9f24da0692f97684a3e8b5613222414aa914290906556da3619
+source:487,source,Popular culture,,90,14,False,False,7629d86a1b550274d638a798d28b326e5ba805e6503bfe2a1686c1cd3380d5d7
+source:488,source,Popular culture,,65,11,False,False,b3e0343226116eaec62d940cd3387a6ee7e859601c3f4ad17dfd4e97b8bb9cf8
+source:489,source,Popular culture,,84,12,False,False,d24756e2de1852d325c37e5ac38881d7cce8d80b9d0dae1ab6b9dc4d5a05b99b
+source:490,source,Popular culture,,67,11,False,False,ae30358bf379a90a9a97db25632d3a1439f16b95a8ae5fc3b93f26c45b0d9acc
+source:491,source,Sports,,50,10,False,False,a837f6e7992dc7d2eef8cae0330e4703e7956bb25a01972054df513f8a9ec882
+source:492,source,Sports,,45,9,False,False,561b5af4a879831d7b2190d9934538a4fceabc6d9bcbd3b8bc1c81a9720edf54
+source:493,source,Sports,,51,10,False,False,b2c5b78deddf638c5712b667b31ef86b17b4325e51eaaf8855413ff92b34b6c8
+source:494,source,Sports,,51,9,False,False,305570ff2cf89110ead954f0cab160cb30bc5efc771e6f8d0d90fda69e6fa574
+source:495,source,Sports,,49,10,False,False,db4e348a0fd74dbfe17a9302681c8cbf74b30e8c71fc4ad31acfcf26509cb161
+source:496,source,Sports,,50,10,False,False,cedda2478d2d680e278dde154c69d0e2539d701cc0283376f88d33b09ecf1a50
+source:497,source,Sports,,46,9,False,False,f8d7af85e790d039eeb101c32411ffcee998c544629f8799a57e65d397b2c853
+source:498,source,Sports,,53,10,False,False,e1e84725f40b94e2c251bc92786010ebc833ab77dea25f6640b0a646b68d9290
+source:499,source,Sports,,47,9,False,False,0065ac65fd5bb2208cc5b14322be55b4e99cd29bc57ab519bebc79f1dc0305a3
+source:500,source,Sports,,42,9,False,False,b89dd0fa1a7e4779e2c8114abc85b1b023ebb6f3d5a90564261df1d3765605fa
+source:501,source,Sports,,41,8,False,False,2935c3fc1fb78d92d33e4401e643cc1993c7394ef1607ac4d084e76f6bd12872
+source:502,source,Sports,,57,10,False,False,2fbc2a534bc92964a44d96021f4bab269c45e8228d5eac99ef66f627f4ce5478
+source:503,source,World events,,53,7,False,False,ca22094b110beef4def4a8765b1c06a24451eda8206f7bed033e9bc64980d5ca
+source:504,source,World events,,60,9,False,False,01919d7b6cf3fb359af85cfd08f58aac6b1047cf25749d143a74f9ea3946dcf2
+source:505,source,World events,,65,9,False,False,ab6cfda01f4fc708450fb2acf58de100711eff1a4be8e8529011f84eb9a1199e
+source:506,source,World events,,55,8,False,False,d8254db745a8cc7febbb7c9feadabbd42578acd3ae72ecdeb2e650f84bd5edfb
+source:507,source,World events,,64,10,False,False,e4ae8a8f5fe8d5f2fdd07d8960cc09cc6973748272bb33d9c67f7aedc4cd4614
+source:508,source,World events,,51,10,False,False,57104afe87bae879cdd9794cbdbddced3efc0c4c39f5f84ff87bfc37bccfac81
+source:509,source,World events,,52,9,False,False,3f336cfc05d6a010053baea1e381fdc7f0ead5c9890a783d1bbf8094c6ff6d44
+S01_independent_00,factorial,,S01,355,57,False,False,8e6475a93cc4ad06f633dd0c1a06af532a7b25e6734e14bd59c3d7e75f349c5c
+S01_independent_01,factorial,,S01,356,57,False,False,6dfcaa95d68b31f340e1a63ce8028c166f6d798db5fdc36f9aaaf5313d8cab38
+S01_independent_10,factorial,,S01,355,57,False,False,98b06b7cf7a1bd7177779fcc4b3092b0f3dbbb8bc64e22dcadeec9093d3f6f67
+S01_independent_11,factorial,,S01,356,57,False,False,7abedb0e8e2397dac8c3de8b7f6671f6514bc55d4bdcb3d0d125d86a2a66e39d
+S01_integrated_00,factorial,,S01,361,58,False,False,1a3b897ef3925d1f1062a1ba83283ca864d7c2c2454085e9dfe8419f310b57db
+S01_integrated_01,factorial,,S01,362,58,False,False,f8d45f98f1c108130e5fdb56b10e2b2d7071caaa162c9c8661fc7112b2312482
+S01_integrated_10,factorial,,S01,361,58,False,False,5cf5c96313bb203494eae1c871a59af03794b088a8a2f55a680414ab08d9f0f9
+S01_integrated_11,factorial,,S01,362,58,False,False,29f9214e26855096a8956d6a66670709914ec2ce97ea1638e28f6d9298e0681f
+S02_independent_00,factorial,,S02,440,64,False,False,4af6ddbb8d2498eea8fdebd3edb651dbf362a10f999617c0db8b08670494a080
+S02_independent_01,factorial,,S02,438,64,False,False,7f2f00af18d31849dd9c47107f14909592cdfd58605dad693ffd53f3fe8cd358
+S02_independent_10,factorial,,S02,440,64,False,False,8402085602446fbe565ef7ce0f7d18b9a0fd1d22f0cc6cf26e1d99d88f966c63
+S02_independent_11,factorial,,S02,438,64,False,False,c38041bd815df991ca33326ca9bc0f6c8ddf22f0c5e1f59a39c080ced52ab194
+S02_integrated_00,factorial,,S02,416,61,False,False,e6f439a35d030a48ea6f63118db3bcc9ff2796c5a408aa9e1a5785a23d4df050
+S02_integrated_01,factorial,,S02,414,61,False,False,be241dc141f2a8d3bece004d6c70d81600636e967dcb599a34c629d09ddad311
+S02_integrated_10,factorial,,S02,416,61,False,False,aa429a92ef8aa7b6be5a31cd13ca5d2e5f3bffd475b277c993ede3f4831c6eeb
+S02_integrated_11,factorial,,S02,414,61,False,False,83c3f47e305a0e59eb169088dd102f0132a32645086c3e35531b53aeabe2a778
+S03_independent_00,factorial,,S03,406,65,False,False,3a1e66a684f5854659e7a0c3974ba358f875a1d97c90a606c7688624dc3d2df3
+S03_independent_01,factorial,,S03,406,65,False,False,dd6c34a099d3c5c23fbd76cc1b832fdcb8dc4393f7feb7e571a816479892ae8f
+S03_independent_10,factorial,,S03,407,65,False,False,259b9d03c4eab97f02de517afb3916e512548359a8db0da7db858b297b5fe9e2
+S03_independent_11,factorial,,S03,407,65,False,False,653f17d1e72dc07adb79787bd137731a836a0b0eb4170949d40e4655ebefeee7
+S03_integrated_00,factorial,,S03,392,64,False,False,6d78a2a27a8783d4e75c4250c2b50b82434c4189603a21e45d6939de1d858f43
+S03_integrated_01,factorial,,S03,392,64,False,False,a991bd8169a3da949e1a5c683451fd655a84b5847c94cfd344a8e940a7b1ab4c
+S03_integrated_10,factorial,,S03,393,64,False,False,2ea00403242e1fdcb3ce3f0b1c79fce44425d01bd7c1be23d7d81eace03d4ae8
+S03_integrated_11,factorial,,S03,393,64,False,False,278503063ce625a261dc3af836d2b56b7988e9c4f975b61c23a5b1264cc9fc16
+S04_independent_00,factorial,,S04,406,68,False,False,8f569d6f1f2f6d8d4b1e2c0a25673e4e1bd61eb659756083187b85d0f93a1c2f
+S04_independent_01,factorial,,S04,404,68,False,False,a7bdc59000189154444d8ec71ea00d7798e3fd1715122f1a42c6dd1d693195fc
+S04_independent_10,factorial,,S04,406,68,False,False,20e2c0a03b8ef4520b46ef58805085a470d39070ad1fcba52ec357d9d22716b9
+S04_independent_11,factorial,,S04,404,68,False,False,20fd329998d0c196f5a5899628d77f3a1a2e8c2d313f3ff20a659cd20103bb4e
+S04_integrated_00,factorial,,S04,383,65,False,False,c5b862da508d5bbe58f4b9f922dd0a9c772789d289e312ee939c84f2868e6bd1
+S04_integrated_01,factorial,,S04,381,65,False,False,eeb2b6c0990a9188f2bb132845d200089ffab4836bfbcb410cf50e5abafe2265
+S04_integrated_10,factorial,,S04,383,65,False,False,83332b9d3ae2110181c8f50d7d626bafebfb1e67b5f6c54109285874afc747de
+S04_integrated_11,factorial,,S04,381,65,False,False,da769808913faad4408d4dad7dab86c06a3427790aae7e97d4d9366dd5914462
+S05_independent_00,factorial,,S05,455,77,False,False,79907e6501dea8e4771b8cf1dffd0f1be41c94de8bc09625d4f33662ec159fe7
+S05_independent_01,factorial,,S05,448,75,False,False,4a825331ff95725134b9c3fc58cb4800d30497b8ad9e4d426fed00ed2e92850a
+S05_independent_10,factorial,,S05,455,77,False,False,43f6b92405bd9f9271697bc59ef2ff03c8f50c2f552453d43238cd48877a687b
+S05_independent_11,factorial,,S05,448,75,False,False,9753b870471654607a9cd81e33bbfbea8c24e8609382b7dbef04452685362c36
+S05_integrated_00,factorial,,S05,435,70,False,False,1711c304fdc427ffa15ee66a64f964e667773d817379286bd98e4b5fe80a43f7
+S05_integrated_01,factorial,,S05,428,68,False,False,7ef98044cbd57008047a41b1c19ed3ce1a59b39417d2e51e48c330b89832d397
+S05_integrated_10,factorial,,S05,435,70,False,False,53cad9befc88d55857a7c3c1bb07924aaa1b4d409c0742de61278b922593c101
+S05_integrated_11,factorial,,S05,428,68,False,False,901badcb8af21fb31e1f890b57a60e5fbb0e1ccdf74080a8127178023e709d65
+S06_independent_00,factorial,,S06,425,66,False,False,da4e033e1b55f179cfd84cda4a05351f54b85dd7657f2a46dd58a37dd3886291
+S06_independent_01,factorial,,S06,427,66,False,False,da9a5bdda1b2801a02d1fda53f3c4f67aeadf0871df50fd2c42f405b7e73356b
+S06_independent_10,factorial,,S06,425,66,False,False,e413cebe3177753113d3b765273c8630fffbc6a137e1ef0b20b4339a60be9363
+S06_independent_11,factorial,,S06,427,66,False,False,0a960978e89747d11844a53570bf0b9b8f88660b1d7f155bb7359a2eaff5d1d8
+S06_integrated_00,factorial,,S06,424,67,False,False,e1afb3b8ed7cea212348c2a1e555060680a82f7f9e39a5cd6b62803752090505
+S06_integrated_01,factorial,,S06,426,67,False,False,d15d7ccb9785e83f39ada8d58d404322dd047923670f4db30a1c67ba1e788c80
+S06_integrated_10,factorial,,S06,424,67,False,False,3bb19a6d934e31e0bdf6ed02d366d683c20f442ebefeecbaeeba195913c7aa1b
+S06_integrated_11,factorial,,S06,426,67,False,False,437ea94cb9a04d91fcd02d0ac2f77f0cbed5e6149a1b47fe372cb3a2e95f9900
+S07_independent_00,factorial,,S07,417,64,False,False,83ecc71293e711130e6980137393914e5d09e7eeb8409a54600802767d5661ef
+S07_independent_01,factorial,,S07,417,64,False,False,8b2dee4008b061a7a5fe3191714b5e63dfaeb278f2ac8618d316899518b23cd9
+S07_independent_10,factorial,,S07,417,64,False,False,b5637b64828ec9e9641fcf272bf3567e71f12ec3ef377b84433f18a9765d6736
+S07_independent_11,factorial,,S07,417,64,False,False,c8c594f85124f6a151d95cd5eff1b9d8df78d79f5aa39b1edd1b85725eca78de
+S07_integrated_00,factorial,,S07,408,63,False,False,c2499e92da45a4c78343508286d35ab88338a19cfba8f6d9fd936e8e8be5d0d9
+S07_integrated_01,factorial,,S07,408,63,False,False,56e946c20e5b3a67d6e29a0c6004e995aae3f08e333c01f0901ef7f538dd99e8
+S07_integrated_10,factorial,,S07,408,63,False,False,0ed15e0d0bb6e0cec84caeda71701fe241dde85ce2dfbd8fac3d9c2d93fa5035
+S07_integrated_11,factorial,,S07,408,63,False,False,25f456a3a53d01703056542a58138d0b322071dcc2e3f9bff0608049655980c6
+S08_independent_00,factorial,,S08,386,61,False,False,121db03a4091d063480cadf5e2b698cc769c13e01364b74ad714753abb7acb56
+S08_independent_01,factorial,,S08,387,61,False,False,0a5ba093b11bc1cd2d4c6f70cd6ede38db02c0f51a5c208659bcd38458b149e1
+S08_independent_10,factorial,,S08,384,61,False,False,6a7f3103b2deea2fd14636fa1d034e32b7089144298e562be8c81223b36499dd
+S08_independent_11,factorial,,S08,385,61,False,False,8baec92d10b5351a6d89ce5990a962518ebc6a015ab5e1a9ca7ef05d6d65bcaf
+S08_integrated_00,factorial,,S08,362,58,False,False,789b0ea4077342091d60333d02469715aa4b1aac3334b81c95a18a656eaaaec0
+S08_integrated_01,factorial,,S08,363,58,False,False,1ce6bc92f0016e14556979b0ef2a8e9127c5ed55a413aaecd4d96939a8afce7a
+S08_integrated_10,factorial,,S08,360,58,False,False,0337849abc94904f9094feb288ef0da3a16261aa7c0b4efdea70ca0d302b775a
+S08_integrated_11,factorial,,S08,361,58,False,False,4469db627cfde0674bf4aaf4a90020f73a3c1ac15ef4e8900ed792df311a9143
+S09_independent_00,factorial,,S09,338,55,False,False,aaa0c1f1586a62a6475e4a58801ccdbbc73cba6693b80c868d0813fbf3fe00fb
+S09_independent_01,factorial,,S09,338,55,False,False,b9720c1ae9dc37a0bc7343ff870d93a0d93e90bf297f6a05dddde60d232444cd
+S09_independent_10,factorial,,S09,340,55,False,False,6a6469d04623774362e3b0155381c25b6eb33cd73b2d02ba2967d8ac8bc279e0
+S09_independent_11,factorial,,S09,340,55,False,False,a996a9ab5086ece4db5727fbe2f1fd6440b3a6c2a305d389a1c64d2b02edf210
+S09_integrated_00,factorial,,S09,345,55,False,False,2963772101dcdeb19a86cd4a8e66b09cfdb1fb3a3b8bd493d76b8f4e7b215ad3
+S09_integrated_01,factorial,,S09,345,55,False,False,b302054eb9926d44f29bff126af450fc64b0f3b215c2a284beeef22c4d8973c3
+S09_integrated_10,factorial,,S09,347,55,False,False,f30f85eac4b89af9be592de55c08ba0a7c0f139b379904556b22e9ee5295358e
+S09_integrated_11,factorial,,S09,347,55,False,False,a9ea73f9a8a6ed27983a58c0c6bc8e4768d6ecdd5202a4e785c6ce3a3dfca9ec
+S10_independent_00,factorial,,S10,407,60,False,False,b04cd45aa068fa89959ff4f572980d03c6d36aeab0089983c0f21a24773016f5
+S10_independent_01,factorial,,S10,407,60,False,False,9d17028d3ce9aa712602cb83f768648cf127dba530b64aa6a6a848a804087d25
+S10_independent_10,factorial,,S10,407,60,False,False,b219ebea4d906a247601f8f19661bf3634d7b8a208d64373c00bbb89a6a30dd9
+S10_independent_11,factorial,,S10,407,60,False,False,be037b46235f8a6de77ce9d487652952df61bd13dc78840cb30579b357440b15
+S10_integrated_00,factorial,,S10,388,60,False,False,24a68bf5f04b5ac439eb85c407ef53876ff4e3e78c25893b14d84c457f54114a
+S10_integrated_01,factorial,,S10,388,60,False,False,ef6481d67ef86b78e8840153419a89e2ada077da749417dbd0a725ae6a090e40
+S10_integrated_10,factorial,,S10,388,60,False,False,349ee635881cca2d2ca0f5f8b0116ae7b8b42bbb7423bd5046851a1c2fd024a7
+S10_integrated_11,factorial,,S10,388,60,False,False,9dc644dea6de55f8c3733d942534f41ed28a1129424ece6ba26bec7ea6e05c46
+S11_independent_00,factorial,,S11,447,66,False,False,e5f8ca17d9cd449edcd24d95f7a28846ab8c7b14d68acc5bc3582363b9d4f18b
+S11_independent_01,factorial,,S11,448,66,False,False,57cfd4851d37782902446155c17c9861feedbccf9ed3dcf7b373a14e9df1db10
+S11_independent_10,factorial,,S11,445,66,False,False,bc9e5db14b75e37c346098e68d348cd6476fc3a54d7c6d71a5563a72fb68202f
+S11_independent_11,factorial,,S11,446,66,False,False,6ea50f8478f7e555cff0344e1c5367a29d3eec62fc3e892be7dde42d9706c21d
+S11_integrated_00,factorial,,S11,453,66,False,False,51549dae1941c9ba0363c2dd5c1d9a52a44a37a9d07444a0b0d7ea6261e015c4
+S11_integrated_01,factorial,,S11,454,66,False,False,4f65ffb1783206815a56104cdfb35196b95891ca1059fa69f0bcc04dd07fae44
+S11_integrated_10,factorial,,S11,451,66,False,False,220305f87dc9cb4cfe7a18c33127c035c8fb28d6763925b3ef92f9e0d51fe849
+S11_integrated_11,factorial,,S11,452,66,False,False,42ce393ad82c5921b97dd77ac91cfcbf2769982720a51285942a511654f974e0
+S12_independent_00,factorial,,S12,394,55,False,False,2bd3c80885f180bcb73444aa364a0ceb496688e8cad8df762115183329d5762b
+S12_independent_01,factorial,,S12,394,55,False,False,581ad21067a6cd3bcc3f0deff8e13da67b1b25ddbab601dea9f13d40724d3f8e
+S12_independent_10,factorial,,S12,394,55,False,False,4512f950d5dc656e7a42e6c9c0e3168d20e356b1a98851fa65b283ba48d236e5
+S12_independent_11,factorial,,S12,394,55,False,False,6cecf8e931c332b2782a1facc0cbe03f37d7093bef32f8cca134f192afc91443
+S12_integrated_00,factorial,,S12,397,55,False,False,f6b810714c1b0532376cffe1eb5dedaff5baa4b7148ab84521dadc70694541a5
+S12_integrated_01,factorial,,S12,397,55,False,False,27070b60cd88c408461fd90236f31710db57074fb81e1babec42dc83f967f9a0
+S12_integrated_10,factorial,,S12,397,55,False,False,15c3bcdf3538b45f783d45cbf29e075fc4a1ff0dfe939c1aaa29e02a0cbec95e
+S12_integrated_11,factorial,,S12,397,55,False,False,90b7fb6c699df44bfd4049e48621c5e2730c36600ee92fdfbdd3c76cbefa8aa2
+S13_independent_00,factorial,,S13,481,71,False,False,8e6051919fe27780a10e462adc68c35eb9e6d127d03f47257a1f291c32a9acf5
+S13_independent_01,factorial,,S13,481,71,False,False,a28a27e07ef7dc09447e5b450116425080888ac39ccc8ae2415e4e0c3022efd6
+S13_independent_10,factorial,,S13,483,71,False,False,564ed07c4c06dbfc39d68c11a9460f3dffee164cd89a08ffd856b7b41d71c4a3
+S13_independent_11,factorial,,S13,483,71,False,False,fcc69967fd470a9bad4e32a274f62e8bc3995ce8f942e42a7aa0f74cdd3077d2
+S13_integrated_00,factorial,,S13,460,67,False,False,25dacde4370bae71e5c91781baa4f5fbdfc9713f2da52c2cfb7e4c5a25512079
+S13_integrated_01,factorial,,S13,460,67,False,False,871ab730389e2991d028d7317969206720e8b16ea9ab60a7b092b5bad05949c3
+S13_integrated_10,factorial,,S13,462,67,False,False,b350decdaef69f6996625d7eff5c07a15cd5da8ea8723deed2a891f9dba111f4
+S13_integrated_11,factorial,,S13,462,67,False,False,bdb2763060e2430f446d1d0cfa9668cd5380063b106a9c96903c5cc5d3548398
+S14_independent_00,factorial,,S14,385,59,False,False,95ce4dc6585ac591ec9a2a48980aaaae01b562c3c6828b8f197e01b405b21f3b
+S14_independent_01,factorial,,S14,387,59,False,False,a2b6bdf4343ea32cbb82adaf0369bab44e25b225b0dee9ed2779196b94aa0d72
+S14_independent_10,factorial,,S14,382,59,False,False,caba563edc913d3a224d7b48649d085783f999b396e1aeee923d127b899e21f6
+S14_independent_11,factorial,,S14,384,59,False,False,46a600db56afe477508a7c153a473c20e0af8b4b3281f62d75b5c338495b62f6
+S14_integrated_00,factorial,,S14,391,61,False,False,c26ddf39db57603b09fb3f88d60cca48065b3e0d3976090ce6c08aefddf5fab8
+S14_integrated_01,factorial,,S14,393,61,False,False,c4f285182f206cb0dc22f10560d3a7239875a5ec59b9982d7e4e86a2d53062bf
+S14_integrated_10,factorial,,S14,388,61,False,False,f8d47c8ff83c5e49ec79c34c6cf24411f8bba614c7921ab75968fd65396926b3
+S14_integrated_11,factorial,,S14,390,61,False,False,7e3f8a5ce2f575abf8a227beb657b98de52a12fd4b1e1092d1df4813a62e8407
+S15_independent_00,factorial,,S15,422,65,False,False,c4c50cfd51a1200e3fb391f4bac2f477105301a29375fe8a19e6a37e8de19613
+S15_independent_01,factorial,,S15,423,65,False,False,460b20588ed35f338554d10530dc4fade8e9736f6b2875e75b59a918a68e8d9d
+S15_independent_10,factorial,,S15,424,65,False,False,6b8f1f24bb849c869392ff29b6423d54e04f44befe53bf94af6ae8d37e872430
+S15_independent_11,factorial,,S15,425,65,False,False,97c3093060cbe90d840715be9767dae7e91cdb4945a1739404c2e19630681935
+S15_integrated_00,factorial,,S15,429,65,False,False,e86aad66716efd471e141f2761d14f070dc234dca730cc29c91f8befb93ffe85
+S15_integrated_01,factorial,,S15,430,65,False,False,4c9f3b2891a6e1516ffa5d285aeceb8a80639c0829017c27d104442c1de17b88
+S15_integrated_10,factorial,,S15,431,65,False,False,16d95ea236cb6cdecf33d19a0af058ad76837581966097cda7bb8f400705a6a0
+S15_integrated_11,factorial,,S15,432,65,False,False,1e61b7f4f9b83f113b3abe080aa3a94e8c7b36a825e202d33cd29b158206df59
+S16_independent_00,factorial,,S16,373,63,False,False,ca5456bb55c7366ad922457ed00a9bb98a03dd8f046a0383ab53c210e0be1caa
+S16_independent_01,factorial,,S16,373,63,False,False,476397cd30548d398d9467ebf05c938842757865fcc989a3390aa2610513cbf7
+S16_independent_10,factorial,,S16,374,63,False,False,7ba0b8e0686a63340ba72714b39e07a482d90e610fe45d2b406a5180fbfe1167
+S16_independent_11,factorial,,S16,374,63,False,False,91eef8ec69913a0491fa2038762bf3ae520440b9d01ea9f4b4492c21fd2438ce
+S16_integrated_00,factorial,,S16,347,59,False,False,9d8f0861c851f337f8d2b2128888d82a8a76f1267b22cbef129e536986fe8a9e
+S16_integrated_01,factorial,,S16,347,59,False,False,e87166027535cbe48522b6a0d0803c60fc3243f92b9a9f7fd181847345225298
+S16_integrated_10,factorial,,S16,348,59,False,False,56b53121624b3143cb814d63219e900f31ddb00b48b8bba29367b77f6f00e5ec
+S16_integrated_11,factorial,,S16,348,59,False,False,aba0722801b1b0958b57798aa59f9266ce15b1f89b5206025b064c8a7a78339e
+S17_independent_00,factorial,,S17,478,71,False,False,0dbfaf65cd0780eec93dce420b2d0e0a6d8dfacf732799bc27499e4974f09cec
+S17_independent_01,factorial,,S17,475,70,False,False,1bfd42bc0c9ae4063e2f0d9796bc4bdedeca64b1e4e21bc2be46e61ce98d9410
+S17_independent_10,factorial,,S17,478,71,False,False,7bff33e6be3ff835780da8e6f48dbe994a7d87cd21b563017cd41250eca53226
+S17_independent_11,factorial,,S17,475,70,False,False,7a90c0572c4d596e8be4d332c5b76570ec74ee8ef138fd740aa82de236f3f393
+S17_integrated_00,factorial,,S17,433,66,False,False,b510793ac106dc60fa78677ed950ad005188f7e813081288e859894961dc0585
+S17_integrated_01,factorial,,S17,430,65,False,False,47d2a60faf99a62298691a5d51cf3f3f19067a90eb8e4c3face9d55e733de8fc
+S17_integrated_10,factorial,,S17,433,66,False,False,a6019ec1e695785e65ca365f66b414d6f5412925091ee680ba48ab48965daf15
+S17_integrated_11,factorial,,S17,430,65,False,False,0a77fa22c4e46453bc59e89a26cc6ed521f062d0078166285556591bed6130ce
+S18_independent_00,factorial,,S18,368,56,False,False,1ecd52f3ea51de1a0658f92a123f6bfccc6c71ed7d3582fdb15e1b517c9d3ecf
+S18_independent_01,factorial,,S18,368,56,False,False,551ba625d1386975111d9b52ee7eefd99e3ebe6efd9a7a76361b4738a3038f66
+S18_independent_10,factorial,,S18,368,56,False,False,b879c44b0c051eafd96177b42ade493c6f425d49a7278b17d5668059a8422766
+S18_independent_11,factorial,,S18,368,56,False,False,1d01aea6aead8dde2c022519a450be658b3548b23ed443a273ec84a0ef159d00
+S18_integrated_00,factorial,,S18,363,58,False,False,7c11b9d21108412eee3990c1ef47c7a684610943ee86a3cdf8f412d14888f2bb
+S18_integrated_01,factorial,,S18,363,58,False,False,3fee3c7b00c82c40f31db585531b6151ee4d2d8b36b9ef0570954abec79317c3
+S18_integrated_10,factorial,,S18,363,58,False,False,74f309723885c860bd33164bb5a92ac957840e3873321936ee57404dbc94af16
+S18_integrated_11,factorial,,S18,363,58,False,False,09c9c880f6937d2aba49c00c46ba35c9e809048aedba8a1117b9c4f1d5aaeed0
+S19_independent_00,factorial,,S19,478,73,False,False,da321dfc96b265f0904c9ce5d1cb64fd48dc46296eb9e1898d62bfa53455d436
+S19_independent_01,factorial,,S19,478,73,False,False,d86178ec500d594a99cd94eaf3f42456f28f55f1e0ab8f45ad66403dc73020c4
+S19_independent_10,factorial,,S19,478,73,False,False,d596c163154fd0fbb48cfb0b9c000a6510c31d36c332843a5484f28afa0467ad
+S19_independent_11,factorial,,S19,478,73,False,False,80ab6d80325474a40c604ae713d613a17f1269721ae1954c5c27b0f9d738b1bb
+S19_integrated_00,factorial,,S19,433,68,False,False,774be05f66bd2d72b2389f9072a8ec5dafe0cac389413cfbb712e1c1fde7c172
+S19_integrated_01,factorial,,S19,433,68,False,False,e45525c8c7e17abfd930d8af8c3227bf6d74fad47cfa3efe53b4ff1153c28621
+S19_integrated_10,factorial,,S19,433,68,False,False,267e1c4ec1b5376e5c889502cc23e2f24630ac1d7c5c16362dd66ae658d75455
+S19_integrated_11,factorial,,S19,433,68,False,False,fd5191e49be88fa5d529afb875e97e8560ce1d2a4cac071003dfda1fe770cf01
+S20_independent_00,factorial,,S20,386,51,False,False,d3f0464fd4ee68fd07e73a2976171d392e4cb0c2a74908b4318f565e5a47d297
+S20_independent_01,factorial,,S20,388,51,False,False,e2d14d6ef3b7282ad5c6a2256bfc1b5c3b47f0c2d4022bd16ce8131cf0868d21
+S20_independent_10,factorial,,S20,388,51,False,False,296453235b13ddce2d8b9c95b84d03e7d0604a105201e78b81b8f70458c844fb
+S20_independent_11,factorial,,S20,390,51,False,False,622a18e02cb2d718a4015a7236942b88b8efddd2802c4871f73627f62cbea1a4
+S20_integrated_00,factorial,,S20,397,54,False,False,935c9ba8cf30788efd59f0a01b9728e354eced99278f507c4a6ef2f3ce65b64f
+S20_integrated_01,factorial,,S20,399,54,False,False,eceb1778308ff8610a9041842df751f2ac09400d0aa30d37104aa92678d473b4
+S20_integrated_10,factorial,,S20,399,54,False,False,3731e5da574d17c5591e078e8bebf35bee4571f29243a30f4a8c1221f1a3867b
+S20_integrated_11,factorial,,S20,401,54,False,False,4a95d779dba1c89cd13db4317e2894620101764f056fd656697de8657af0a4ea
+S21_independent_00,factorial,,S21,588,88,False,False,52e625f220f7166ef3db2a1b3a97af0fc288238d7f2493f1d21d11d884a0c4bf
+S21_independent_01,factorial,,S21,588,88,False,False,a3e473aeaa0c7282574c6ad8860ebff444baffc1219a44d2519802f4b379a5b2
+S21_independent_10,factorial,,S21,588,88,False,False,d014f7f8927a12929d434c3d14dd979b3ce35b9705b5bb3cd060ee338e444a10
+S21_independent_11,factorial,,S21,588,88,False,False,c316ca3987812c0479e8d5425a42be1f17ec273709e3f71b79460874a7986310
+S21_integrated_00,factorial,,S21,546,81,False,False,5e76624bdbb5c6c3d46207de31661a6077c14477f44bbf914ba7efea4865f9c2
+S21_integrated_01,factorial,,S21,546,81,False,False,931bdb3a5e26323d7aaaa98c14046f91ff39d4e8b3ecb6331d9c11935cad4496
+S21_integrated_10,factorial,,S21,546,81,False,False,f6f2d7a7672b8e4affaab3f56c1057da13b22b5d7b9a5fca6158214828be4a59
+S21_integrated_11,factorial,,S21,546,81,False,False,07c88655545b72bbab872407556d204eb48641987c4642dab3619249ec7cd3f8
+S22_independent_00,factorial,,S22,508,80,False,False,5d82a4d4756df6b854e9484e4e5066b934fddc1ffc237d0e9353572a6ffffb76
+S22_independent_01,factorial,,S22,505,79,False,False,21fb7be986691b0b8a47fae448576fd1f4a4f5895a01b6ba86c0ea3ffc57940f
+S22_independent_10,factorial,,S22,509,80,False,False,43d9d7c035f0be9e9a0b0bd3764d478b6cf0f389c0a456f563ab34f5977162fc
+S22_independent_11,factorial,,S22,506,79,False,False,a9aa4b9ff82821d7f795d86b6cc1cd27ddd6ff02e658d5f67f0e8063bdfd7321
+S22_integrated_00,factorial,,S22,457,70,False,False,37f980a976c0cf963a9d2aae2535fb869f2224d94d30b9f2e0493a629123d161
+S22_integrated_01,factorial,,S22,454,69,False,False,b204988db5f78e10ce16e55bd11429d3f182f2caf1b69840e636697bb8f7c0db
+S22_integrated_10,factorial,,S22,458,70,False,False,0937d26f55802f9893578fcb7cd9a7178099faa44db82b56da57e2a1ea2793ea
+S22_integrated_11,factorial,,S22,455,69,False,False,f7008bb5395504da5cf587e650a6466c8b7b928a80536b1be395529dcc2d74c4
+S23_independent_00,factorial,,S23,501,72,False,False,05d02fce65caad17e35d991898bc126131a00c87cb4019c9281e5b6e7ad11e5e
+S23_independent_01,factorial,,S23,501,72,False,False,e173daf467ab86de849b49ff3896d2a27f3f01059adbbdebf60ed7162f888c69
+S23_independent_10,factorial,,S23,501,72,False,False,49f29396cec3875597611aa5c78cc89ca9bde2a7f6ec1a53abbaae55d39a0ded
+S23_independent_11,factorial,,S23,501,72,False,False,fcf9137ab97de599e48c57d15e7611db2013d416254b795405e54b442e92f52d
+S23_integrated_00,factorial,,S23,494,70,False,False,987fa60dea56dfb739b7e6b0dff0b4fcca12fabe9131b624566adf46e6021289
+S23_integrated_01,factorial,,S23,494,70,False,False,cc96230f15d0ec6863d8eea87d2e5aa49b4a075bd33c88d19b8a30c2217376fa
+S23_integrated_10,factorial,,S23,494,70,False,False,9e8360ff1e28f237908d0ab15d92bfcb6d084216ed388ecec16d1fec4a006e05
+S23_integrated_11,factorial,,S23,494,70,False,False,658497807442a419a01dcba70920c231f80b5d95f580f6556dfa50c9a92500ea
+S24_independent_00,factorial,,S24,486,72,False,False,4a965674919a1040f0fec9eff44df43ab9c6f74e7a318b280cdf50f94614fd6a
+S24_independent_01,factorial,,S24,483,71,False,False,b3fbfd4447f4874d5ad721215a81256292b163779050fb12f94fa802dabefe08
+S24_independent_10,factorial,,S24,486,72,False,False,b3276e25538a156c88a9f9637432ddf6f3fef6ec6cece04877ad4b47ac3cb5aa
+S24_independent_11,factorial,,S24,483,71,False,False,c6a1d1ee8e79c1c228d1fe4a60489f379a98f3bb33f2c28cc251a8217226f100
+S24_integrated_00,factorial,,S24,420,65,False,False,037d161ec07b4b694e528bf69336253e783f93cc60f277c03d5fb25a10f982de
+S24_integrated_01,factorial,,S24,417,64,False,False,9d682c2dddf381f4671038ac1b3c815e410f7ff44d0dd24e1306ad8872c17b55
+S24_integrated_10,factorial,,S24,420,65,False,False,ac0aa8dd5a19490460b78bab0c27ead42a4859b1440446fd4d34273275702074
+S24_integrated_11,factorial,,S24,417,64,False,False,7e2769b6f3fc9e05998efc0a1c0ba15934fd18fcab46680bd45b85e063277faf
+S25_independent_00,factorial,,S25,545,79,False,False,279cbc7044ffb3591362e39cde1e2adc1b91499ca173f4088902e95a3ea95dd8
+S25_independent_01,factorial,,S25,545,77,False,False,6508ee04cee2584186ebf7448588a2c0d7ff1cc99b01254ca02dddd15d988e83
+S25_independent_10,factorial,,S25,538,77,False,False,6fa86e3a21552f8f6aa006a378943e4ddde16c09841ee96db5cd02276d9a0258
+S25_independent_11,factorial,,S25,538,75,False,False,7041eb330af8e16f00a169d06a91b82fbe80eca747dad73478bf365ee3b8840e
+S25_integrated_00,factorial,,S25,499,73,False,False,8f8b427e4e55fe09e3a5b86e70cd5c5a49ad8464e6f7296811582eb11722101f
+S25_integrated_01,factorial,,S25,499,71,False,False,e77020e62098765eaa6cd788c7cb655eaba2016ca94c91abf706fc0a1013696b
+S25_integrated_10,factorial,,S25,492,71,False,False,6896d3cf7a4987de775b22a5045a6d7a4275082baeacf8314a29c18deecf6ecd
+S25_integrated_11,factorial,,S25,492,69,False,False,66ee14dd02ab9bd391f3509c3568aa53a0fb37d15e7f6637b1671e53c0a62fd2
+S26_independent_00,factorial,,S26,445,67,False,False,42a0e3ce0240584c41a7e729d97de5eeb720475c657a4e8ce4ae6183a9525496
+S26_independent_01,factorial,,S26,446,67,False,False,f72286f0110ed35648b30b04a6efd9d660ac897f81acf40ced205b10d51003cb
+S26_independent_10,factorial,,S26,443,67,False,False,fccd018145f1021ef1cd9e96cc6e7170d603a1dafe09c51b661aabaac72f3032
+S26_independent_11,factorial,,S26,444,67,False,False,34619c98860335f1bb06b560b8a069a09eeb44ab43f0ee2a84b2ae74226cf2c8
+S26_integrated_00,factorial,,S26,434,65,False,False,89c4a9a36189b76dcaad97d231ab5a507536bcca7f06834acc728bb3b9f8a176
+S26_integrated_01,factorial,,S26,435,65,False,False,e7d77a70c5d45abb25c02773b7db8a4625ede3e723af84c94c27c0e292eba4df
+S26_integrated_10,factorial,,S26,432,65,False,False,a8068330c269ef7b264cb6472f167e05ac4b1756d1ceea68f9989b3c50696e2a
+S26_integrated_11,factorial,,S26,433,65,False,False,772625e2e12accabf8ea1cc0c438149c3e5f0f29621aef4e485d7a8a3ed86a72
+S27_independent_00,factorial,,S27,452,72,False,False,4e83fc30535ef8ad5b6a3bc09e046aa84884d4d98637c1386fe534c8d18a0244
+S27_independent_01,factorial,,S27,435,67,False,False,9888f2f1af11664561ea52e77c62cf4701088b2ca2514eb179163af51c6b186f
+S27_independent_10,factorial,,S27,452,72,False,False,41a15225a165a465f67df11948a21d9b05693f46b484a5a97cbf25a657629981
+S27_independent_11,factorial,,S27,435,67,False,False,64ba869281d3766ae3fb294aac45256e94a4b5ef928e47db71cfde395b78dd5b
+S27_integrated_00,factorial,,S27,422,66,False,False,a180761c058e4e65e2f2435bcaf0448da187bc7f6017539807a01a243341f833
+S27_integrated_01,factorial,,S27,405,61,False,False,c0f2d21f4407b91c75f2452a4ca1c39264b7d1373b5f1a1b471781619684745d
+S27_integrated_10,factorial,,S27,422,66,False,False,2db76d39894566f134a27a5b750047a4fb8c5c3c621a2549a6a1498688079b5d
+S27_integrated_11,factorial,,S27,405,61,False,False,f58f4f92e76cde0e38d0aae57e3797573f8044d583df182930923b49b147d8cb
+S28_independent_00,factorial,,S28,480,68,False,False,8180691735fa1390d1c6f83360436ea081db21045e545bbc6baf27416ca58e50
+S28_independent_01,factorial,,S28,472,65,False,False,a5dbac4ee8604035f0d0f691c49fbb1c91b59d3568328ada379b9cec8db62543
+S28_independent_10,factorial,,S28,480,68,False,False,452e4f7206953b6c5892d906a4453048bf16be7562fa7a445f481165d8fcd13c
+S28_independent_11,factorial,,S28,472,65,False,False,398ccce34a6f1c1901d5aabe616230f45ee80ada00f644b03b2dee91bed7cd32
+S28_integrated_00,factorial,,S28,449,65,False,False,ba1327ade3860357770118681e45bb8a8f8b912f824386577fa750d5130d0708
+S28_integrated_01,factorial,,S28,441,62,False,False,71053d9fb037f58f2ef5cb9cb18f3654b6a705f7a3cd9db45e79a219e6beea5b
+S28_integrated_10,factorial,,S28,449,65,False,False,61e86a36d876c6a5de03436a157433fe488144e9f296996509d5eb4b63915343
+S28_integrated_11,factorial,,S28,441,62,False,False,3ee1603e6f9cff097b590291fbaa457e5238762f07a2ad4acae14b412408669f
+S29_independent_00,factorial,,S29,409,58,False,False,70a54129b621b5b4d9b56c2ee2e70f1f58e2bc04822548863a4c2585dddf1314
+S29_independent_01,factorial,,S29,409,58,False,False,66f0e9244db19e87792ad100f73dd8623b17571d6ac8956ec771252159078a15
+S29_independent_10,factorial,,S29,411,58,False,False,1c12471b1895c363d0bd99a1a1a3d0dbb2d9a7a8c33336f6c80f148848044e55
+S29_independent_11,factorial,,S29,411,58,False,False,6e6537cc21972bc1aaf4feae6d755114991517df9d524bbe5f90d8c764b33487
+S29_integrated_00,factorial,,S29,398,56,False,False,3bfe001757031adc5e566fa2d2e96fd7f7f9e0ca105e6a9ed13956e456be4096
+S29_integrated_01,factorial,,S29,398,56,False,False,3f44cb6688099e12b8381b4ce77ebc261d79872907db60fb6033dfbbe9f7060d
+S29_integrated_10,factorial,,S29,400,56,False,False,0df12b33fb836f1e0ae2d702e7240b508c2079dd5cb996c766be2859b2637fee
+S29_integrated_11,factorial,,S29,400,56,False,False,16b3d9bde528c52a1b13ec7b1edfa7061913b1823e53e2ef2e5ac11672670b74
+S30_independent_00,factorial,,S30,427,63,False,False,a3da3740047d1674d3450ca33d97d5dd6f54be525e58aa2d7668486047399b98
+S30_independent_01,factorial,,S30,427,63,False,False,d23d8a4dce860b11202abd48e24d1afa3d5ae339fae1e4c18eb6c3dcdf092f19
+S30_independent_10,factorial,,S30,429,63,False,False,05b28039bece50cfe6780dd148321edbf65733af19e3a80c05c845900167c821
+S30_independent_11,factorial,,S30,429,63,False,False,77c1894b9f9d960e8d0359c262e98382c95991202d2232289cb4a2823a573257
+S30_integrated_00,factorial,,S30,414,63,False,False,f61402d7e95bfb5b5796743568f0c071f4c4d58c328f793778bb88736e98e76d
+S30_integrated_01,factorial,,S30,414,63,False,False,8685d8ec0cb05d776ae55f843252a9199b1023a459a64c1e1900527108986f82
+S30_integrated_10,factorial,,S30,416,63,False,False,e146ff6cfd24bf0a672061304fe9124157d6c960eeaabba8072e68fc552878cb
+S30_integrated_11,factorial,,S30,416,63,False,False,a1d5d696899431bb9cb4e7248da18c779739ea0e919cf88de7ae260c3ded50df
+S31_independent_00,factorial,,S31,449,64,False,False,c964792d26ee514cbf9317f77416e84b4148e9540dd989478763ae88be3b590a
+S31_independent_01,factorial,,S31,449,64,False,False,341ceae31d01d732ac01ad794bd5434725658a6f89cb6d9637049fdce3f8b490
+S31_independent_10,factorial,,S31,449,64,False,False,8effd3f0fcd2a5343b3a44af3b12acd15e1fa6f50b8bcb029de33d4f33b45b24
+S31_independent_11,factorial,,S31,449,64,False,False,1c49f3c299d22aa888bd78f5f208badc71732a8d70fedf6010b31b150e7ec6ee
+S31_integrated_00,factorial,,S31,415,61,False,False,e1bd181287e01504772c482136f6b2170a3e60d44cadfd1a27d9cc5bdae3840f
+S31_integrated_01,factorial,,S31,415,61,False,False,9b7bfe35e4c42b8f017bdff552ab7b255c81d1bd576388564ad9cf8d22edf527
+S31_integrated_10,factorial,,S31,415,61,False,False,1f6ab324bd550effb016006d6bf85a061e10d2d4708230869bc319db459799bf
+S31_integrated_11,factorial,,S31,415,61,False,False,0e6fcab2b364d03f55af8706b274ffd193ed6fd63eb151edd7ba101b9be0d4ca
+S32_independent_00,factorial,,S32,425,62,False,False,5bc5cfb88622986c1f6628ad5f16864f1bc03372341aec7845fa127b718dbae9
+S32_independent_01,factorial,,S32,418,60,False,False,4f3823098b145bb5ca02930b6460b40c4d31b8d17d3c9f1229438f3f35748802
+S32_independent_10,factorial,,S32,425,62,False,False,fed4b4634d75e09a8df5291b8c1ee4bb853c15433563fcba4ccbc3a713c63fd4
+S32_independent_11,factorial,,S32,418,60,False,False,1330ccf8f931d34d1edd43820b6a9af2793f2a85a10b35d078acc9b6decf77ee
+S32_integrated_00,factorial,,S32,360,55,False,False,3f15c7fa6b79605d75e7db4d5d1bd6f95fc3e50be8f860ed983d6d0083ea26df
+S32_integrated_01,factorial,,S32,353,53,False,False,d1b8fac5ad4e00123094655f5253b9119a6820ea7b9aef178452058d3c5f8368
+S32_integrated_10,factorial,,S32,360,55,False,False,30e0decb381171697decd295e66ece6656775c57023d09e30f765b8200ea46e3
+S32_integrated_11,factorial,,S32,353,53,False,False,645a18e429fee788b08eba831e3bfca22e8982334cd8d223833b70220cf34dac
+S33_independent_00,factorial,,S33,412,67,False,False,d53b9fae3f8188680c04de6b66a00ebae5d2e6de4c22e6581fe8d054494ab1b6
+S33_independent_01,factorial,,S33,409,66,False,False,d30116221118a0259ee5f4a8e090a4d4e3a31ce9d687ae9e9f9b8c28befe151e
+S33_independent_10,factorial,,S33,414,67,False,False,e63c00e18aee9f90b9c10baca4027b1ac458ee576cdb2991b9416fcf6357a884
+S33_independent_11,factorial,,S33,411,66,False,False,98858847cceaed576ce9ab5fbc46ebab2c6b8d4e21dbd921099c97b76dd4581e
+S33_integrated_00,factorial,,S33,381,58,False,False,e526692fb482441aefce633624af954e70abbb404f31c5ff6ad1bbc83b3b5da5
+S33_integrated_01,factorial,,S33,378,57,False,False,b2a57414cdc1c3151bd5b8025ceea7ad3653b7604b40a03fd00b8550cbd1a3f4
+S33_integrated_10,factorial,,S33,383,58,False,False,915b39eb4f594d2b2b2a2bde7f88d72570b2ae8b8df791a93654b04bc2ebeadd
+S33_integrated_11,factorial,,S33,380,57,False,False,65081ffe20ecce603f433be0a9cac83c1afc036fd4cfa10c1b7e59f0aa3d4b64
+S34_independent_00,factorial,,S34,424,66,False,False,6fe968f5546f31ec850d1f2197fefca08e2378408297846821060e856f170e23
+S34_independent_01,factorial,,S34,425,66,False,False,a6b729913d62d99bc4c123262a58c6166129744dafaa24f484e05b9d6af30f0b
+S34_independent_10,factorial,,S34,422,66,False,False,d017b12fe3f43c99a49b0732eed095a57a778f6167a37c068e293593c2b20053
+S34_independent_11,factorial,,S34,423,66,False,False,74743a4a30288fc5c84fce82b8f954c5246be9af9f67bcc9c981dfaf4ceb0256
+S34_integrated_00,factorial,,S34,432,65,False,False,c1ca3e8c66f573e04dc8eb554a70b4508093063c130543115b0660e6743b2de8
+S34_integrated_01,factorial,,S34,433,65,False,False,3a6e3056c9fd27f9214cb1b270463ee09828fcc138e68f833f8eb9d71f94b651
+S34_integrated_10,factorial,,S34,430,65,False,False,d48025b5327e0f025e68f9b378f06a61f1f962f68049af5e8ffaec3458f077e8
+S34_integrated_11,factorial,,S34,431,65,False,False,9cf2413208d5451843825990cd36a18ecd4b6c367c6195c9ea8320a9dc59a9e2
+S35_independent_00,factorial,,S35,344,55,False,False,1dcae449749b0cdf5b2a46eeb8932cade07af1e416d99de7ae7292f1c4e6a42f
+S35_independent_01,factorial,,S35,344,55,False,False,4d7551ae5781205e904886423e7b6c5d0f6875bbc60b63227e64a21ff6a5486b
+S35_independent_10,factorial,,S35,346,55,False,False,3486997f864a23f171dc9ddb3ef263d9557a48f62ea378a601470a1b27d8427b
+S35_independent_11,factorial,,S35,346,55,False,False,5b3e17cbdd71849944fc699f2d1775ae501a12409f881cac0adab8494420b0f2
+S35_integrated_00,factorial,,S35,339,55,False,False,669e31b45726879f06579409dc457a9ec9634252e9b1f5f068223351ea4e8300
+S35_integrated_01,factorial,,S35,339,55,False,False,094d6a78c743e8360715b0e3f957c7215f75285430ee2bed79ca6ae1a7ca7b82
+S35_integrated_10,factorial,,S35,341,55,False,False,07646460bda824925d1ed7b28e80a8a42d4d5cde3580f1a565e1e3c7680b274c
+S35_integrated_11,factorial,,S35,341,55,False,False,e47e79c068a8c92a21694e560560516a7d6052ac1c0cf3ebd4931b4adbdd907b
+S36_independent_00,factorial,,S36,505,81,False,False,1f321a5c5b348e106f27433d82dc7226e70fc91d6c4366c7cafa860b0505da00
+S36_independent_01,factorial,,S36,505,81,False,False,aaa7863eb776cd911e2d0626c3869bb26ff1b920991f11d8823529ada5d24fbe
+S36_independent_10,factorial,,S36,502,80,False,False,b7ff9793dd7bf54ac02ff8c5172f2636743aae62112956c24c7bc2a4cbd6bd1c
+S36_independent_11,factorial,,S36,502,80,False,False,4d2d96b3f8c6bc43f373047bd4b521e293d1d99228068616446b7109e1a48d84
+S36_integrated_00,factorial,,S36,492,76,False,False,fd0496ea1e2b0eda9e48c965f68977af4c6ecd8eaf5deeda79f5987b224ddd2b
+S36_integrated_01,factorial,,S36,492,76,False,False,2c7cb58566420509e4a58987372aa5eeb0394a9caa810f669ce2c38dfd88f845
+S36_integrated_10,factorial,,S36,489,75,False,False,8076194e5c80c6cea0aac6a0afae8c4ac867a7f4aaac3e74c1b99f0649d77cb5
+S36_integrated_11,factorial,,S36,489,75,False,False,651d955ef6963b4e02eafb500e46af7602c5f176db0aef558c52bb572ca5bd46
+S37_independent_00,factorial,,S37,453,70,False,False,866ee1ef923406001ca4bb89777a64193a82af19bf07ac1f35a387e747180f26
+S37_independent_01,factorial,,S37,453,70,False,False,113ad5f6e482c9671f8c461c9b708e06da24934f6ab173feaf9f24e6e8cd424f
+S37_independent_10,factorial,,S37,450,69,False,False,3bd06bfa08c8e45acb51dfa613b595528e9033523eaffdf5c7b1b059b5c05a84
+S37_independent_11,factorial,,S37,450,69,False,False,8f5853c2944f9b5d2fad00beeffc3fdc650c042aa07e6809b7c24857a9e08955
+S37_integrated_00,factorial,,S37,433,68,False,False,bf63c89cd02c3e89e153e2627046b0821b653f232d9fdd6032944b48918bfcb4
+S37_integrated_01,factorial,,S37,433,68,False,False,564ebf5d2c827051029c3b7ef333efbb22d43fa0de9afb02d09e3ef047b05c1b
+S37_integrated_10,factorial,,S37,430,67,False,False,980d9b1e8a116cfccccc1b7de2ea9238fb6cf9438bca3a08930a04d2aeda6eb4
+S37_integrated_11,factorial,,S37,430,67,False,False,072057cbafc1a592b0713d0172f44e9019b5c063e9ecef9ee2a9f62edb83c1f4
+S38_independent_00,factorial,,S38,525,78,False,False,12585e17248a1a44edd6f23492c6a794899bdaeeb3f18e6317d8890241b3df55
+S38_independent_01,factorial,,S38,525,78,False,False,923d15387563666746f122dfb75136c9bd721aedc5917116d2f08120f912e46e
+S38_independent_10,factorial,,S38,527,78,False,False,b16b8acd27893b276d57ba174eed9d21aba872a14287faab8afc3f0d370ca768
+S38_independent_11,factorial,,S38,527,78,False,False,69d0fa86b20dc416bc616b011140d97895eefe637880f3b2694a0466e0e807f1
+S38_integrated_00,factorial,,S38,517,75,False,False,7d2cd6deb6de175515a68c4e8958314fe642aab31b62556f9b1f8b1c24806f81
+S38_integrated_01,factorial,,S38,517,75,False,False,5c37e523414b12616ead714f87c8d41d05a1b7f8594400fd1daa55120f52ab97
+S38_integrated_10,factorial,,S38,519,75,False,False,9e3e5de36a75c4200e3200c22e33f707113de9015f906fda1950460b03f1ae3c
+S38_integrated_11,factorial,,S38,519,75,False,False,98f37e1db1274684eaac073e2926ef6df7b62ab805cf497bb0f0d20506b503d4
+S39_independent_00,factorial,,S39,544,76,False,False,33d3c7aee7c9f96176adcc833aadb4f8da5e3dc6b922e6406c62514e9df1095c
+S39_independent_01,factorial,,S39,531,73,False,False,b15eae35d50640d3b8207cebc9619c21501d2c141c0a66af39d89b00b176bf22
+S39_independent_10,factorial,,S39,544,76,False,False,3d6c2a9b76b09c2b777661592b370eeaedd3bdbbd03c19977d5a99e4efd93755
+S39_independent_11,factorial,,S39,531,73,False,False,ec9ca6cc9251bd0628e1de716eedc13839cbfeb20d92ce3a45dc96d581749e42
+S39_integrated_00,factorial,,S39,514,72,False,False,818f896d53cfa992ca5d5aa30557f185c69e7ac100a47bc52dfd73cb47b87470
+S39_integrated_01,factorial,,S39,501,69,False,False,36cfb09d8c6b7f56c51b38904dc76a000974a0c50162532034e2fa005661c806
+S39_integrated_10,factorial,,S39,514,72,False,False,3a294aede68e23beb454a73d2cbf2dc445dad43ec4a1d9da2f8560cdfa28a11d
+S39_integrated_11,factorial,,S39,501,69,False,False,b19c05f7f8cfae862480dbd939884cf06371540091e5ad447b7874de78674055
+S40_independent_00,factorial,,S40,468,67,False,False,95433a1566b8d8a2bf279276263a0f436e00fd8c196baaed556e6d03597f9d8e
+S40_independent_01,factorial,,S40,465,66,False,False,6cb461822ace46bfd893857a209759a95195eacf862a1116e3995afba4df9e42
+S40_independent_10,factorial,,S40,470,67,False,False,30c29ed30076e86e1df73d671b29487e43ec2c415ac316f4eaef3d7d0a44d9fe
+S40_independent_11,factorial,,S40,467,66,False,False,7a8dcc11d5715796828674e78b2883b17a57f839b7d868ae951668dc61475ee1
+S40_integrated_00,factorial,,S40,449,66,False,False,8fc57146fbd0e80a32f9e36d7a7d061b631d02d566034da92f8bb2ff3e10e14a
+S40_integrated_01,factorial,,S40,446,65,False,False,becda01921a2a23c1f036bdadbd754bbc96fdc4115985c03a35f344347480ff4
+S40_integrated_10,factorial,,S40,451,66,False,False,bc6c7e29a3cce7e963f049fa7169c736f9a190e625c425981d188c542afd3b92
+S40_integrated_11,factorial,,S40,448,65,False,False,18bf0b434c81971d03951e62b45132dee71140d9414949cd60628b6361cebab7
+S41_independent_00,factorial,,S41,534,69,False,False,7cc47af5720b6651996944a6ebfc740427669e7480ccb3373030df3ab4db1b0b
+S41_independent_01,factorial,,S41,536,69,False,False,500fff68414846ca52613eacc9644b0023ced77b5a3a8f2e8d5d240d8d231919
+S41_independent_10,factorial,,S41,536,69,False,False,a57e3fbe2fceec3e49c6abb6d17ce78825820c519de5f89807866e6f96c8d494
+S41_independent_11,factorial,,S41,538,69,False,False,ea23cfdb96ae39405c4bf88a721e70e5cf78c38b4dcea5be68a3fd4519598542
+S41_integrated_00,factorial,,S41,516,68,False,False,58f7b433f60a2c1a81378d4639f3dcc991cc188d05f850177ba539dc10da10f7
+S41_integrated_01,factorial,,S41,518,68,False,False,702046d2dbf0005501c463fb91772c50b0f4e03b6592a82826e4286550a57987
+S41_integrated_10,factorial,,S41,518,68,False,False,c1dbfbe461ea263cd00035a7bfb345a152e2104eabb88569b2b9a63127f3294f
+S41_integrated_11,factorial,,S41,520,68,False,False,7f4cf21906f04f677c883e5de719b1aaaba6c5fb1c402104e2c5045addfe5075
+S42_independent_00,factorial,,S42,452,62,False,False,f33e2f7cd5d14323e73ae1724686600784ffc8fac0442503c48b741e5f09efdd
+S42_independent_01,factorial,,S42,452,62,False,False,5ffde7e5565d008e1411d33b35b665cfc40292fcb71a3c049857b552462f53d0
+S42_independent_10,factorial,,S42,454,62,False,False,04a7a1bbdfef5eb51acbdfa4dcd5b92335033f2ed9e7d672387374d43424f88d
+S42_independent_11,factorial,,S42,454,62,False,False,72f71e4c6011e92bd5f8630b58dcb985bb22183cb237604ca427a719f2795002
+S42_integrated_00,factorial,,S42,430,60,False,False,187ced05753635e3703917d87c84263946348ed97c72f9657e16ac79cc64546d
+S42_integrated_01,factorial,,S42,430,60,False,False,bbd702181b419125c83c937648fb28646de990d73ee72a6763d57d879c1c59bd
+S42_integrated_10,factorial,,S42,432,60,False,False,36366358a26a8ffe678ab2fe610c5e1f2b9d8e878e61202b309dbae6b18630f8
+S42_integrated_11,factorial,,S42,432,60,False,False,cb5cdfd9b8a35c07a8bf4e15b5bd8fc24e7f28ae201c829084e0223469cb2148
+S43_independent_00,factorial,,S43,406,59,False,False,690028d0ce85fdaf243d3749fe67b57c494ef876d80e584dc8e4f5e388399203
+S43_independent_01,factorial,,S43,406,59,False,False,faa1d12cfee04e3c38a8cff566fe2c054b9471da62ffaab766995ca776928cbf
+S43_independent_10,factorial,,S43,406,59,False,False,fad5887a04b3ce9972d35a055229af865cb5c04673ab60e8764bb1fe80b35e5c
+S43_independent_11,factorial,,S43,406,59,False,False,7e82c353b39729aeaace2af2ea43dedf1716ee183f5f620d468f626a64513dc4
+S43_integrated_00,factorial,,S43,408,60,False,False,2702fcfdfb51ff9681bda96c5474f80fa113946142547e0fc46547a0a512549a
+S43_integrated_01,factorial,,S43,408,60,False,False,855f445213e66a4346ee1d0c67c446bcff47e22fac50c07e44c4efdc24dc8875
+S43_integrated_10,factorial,,S43,408,60,False,False,6f3b7f863afc7c78aaa176bf69d39078f2c3964e8ad491111d65d17bc1e87990
+S43_integrated_11,factorial,,S43,408,60,False,False,7055f23754ad63844abf973273a37cde5cbabdd4706c8f4b0ba02951587e0e07
+S44_independent_00,factorial,,S44,443,67,False,False,99c2e656cb1f971893e3f35e1eb76ded084598c96fb4df7a4bef4a821b773c82
+S44_independent_01,factorial,,S44,444,67,False,False,4e52d862c484c954fb6dfab2b959f37f16954d3fe9ab4c0870fb842b587d19af
+S44_independent_10,factorial,,S44,445,67,False,False,1dfcebc1cbbfcc5017eaf9a5e772bc1abca8673a9382b6b0f67f2344bd4d1d69
+S44_independent_11,factorial,,S44,446,67,False,False,b2e93a9881154196b2eb7cc1d5ade02a120f87861d3c73c2b4e5c6f6b9f2d91c
+S44_integrated_00,factorial,,S44,395,58,False,False,5f21a50c7fe3f4963dbe21fb33bdc6fbd72fbb72d8a340baa08a9d625e877198
+S44_integrated_01,factorial,,S44,396,58,False,False,34bc9558dfd8265b9e5e8fd75ef9ac58481703da1408b69b0df91f39aafa7c4b
+S44_integrated_10,factorial,,S44,397,58,False,False,72b44c57cad030f3296a3a832a64f6924962d7b2578c056dd3531df092303634
+S44_integrated_11,factorial,,S44,398,58,False,False,5e59a454e2829ba76dab4e45a0f5682b9a21a85e1009c3da186ca131e8e3f02a
+S45_independent_00,factorial,,S45,530,70,False,False,fef2af8fe2b981c082b2f322b1a423df433d43999dadb88cdb16fa8d5090418d
+S45_independent_01,factorial,,S45,525,68,False,False,40b022303ff4d9459c075f904ec8484817358c383f4793e346a483c8dd126b48
+S45_independent_10,factorial,,S45,538,70,False,False,dc93208f4982329660bd49528a4033b412301c76f8841e7f149083e0c259664e
+S45_independent_11,factorial,,S45,533,68,False,False,fb7b4a4feb43ceddebe448225ba3fb274687ae874a5b50cf83fdf3abc35d22e1
+S45_integrated_00,factorial,,S45,484,66,False,False,d6fe7e6f6dc402afbd01c9f390711e42417ebb2063141eb33fa2b21dd6858411
+S45_integrated_01,factorial,,S45,479,64,False,False,1a270f2c12dbde7da0eec78217624067752c25a6e6bad5a083fdcc9411d557e9
+S45_integrated_10,factorial,,S45,492,66,False,False,dd000458e47c979e38d3b29a476477336b979379eac560bb503ee87a65879feb
+S45_integrated_11,factorial,,S45,487,64,False,False,b5d55c8467697652aca6f2896b81257015d527a7b48c205bac723e0967dd8135
+S46_independent_00,factorial,,S46,429,71,False,False,6b749e171cc4f9c97f79aba94152a9833a83c6059cbf683da296011472416fd3
+S46_independent_01,factorial,,S46,427,71,False,False,e8442cde4fe6a40927f5cf869a3c3dd5737fc614cf8ef42348225ec177891ab8
+S46_independent_10,factorial,,S46,431,71,False,False,c88f0803228156a3c02ad0d4569a7094e42bc660a52cd9786e1d1e59176b7841
+S46_independent_11,factorial,,S46,429,71,False,False,20ae5314f4c508d2fb903c9177adb9d8f5b9883f4154a4f7bc0960f44dc8d6bc
+S46_integrated_00,factorial,,S46,438,70,False,False,640f0cdf9963fd525fac728da66b96bf9f5132c2788112c01e3bd504a6916a7d
+S46_integrated_01,factorial,,S46,436,70,False,False,f330ba476661785c1522adf087813cc921851765c98edc02b8134e7a1e69bdf9
+S46_integrated_10,factorial,,S46,440,70,False,False,e911163a225d6226ea9007b2a1df15854d63e7e0a552e0f7681916b98a0042b9
+S46_integrated_11,factorial,,S46,438,70,False,False,2bc0be316693717d3df641854dd2b5e4a0618cc1f62be86f1bec7d42780480ef
+S47_independent_00,factorial,,S47,421,66,False,False,82a57aa193272219205ee264be386352adde0e4801d93e5b200a90a0f85de7b5
+S47_independent_01,factorial,,S47,421,66,False,False,73d06be71bc2ebfdcee0ab1abc452881bacd43a7e18e7ea8ffef4ffa68493696
+S47_independent_10,factorial,,S47,421,66,False,False,997f6c7da31bbcc1c9fac6b7b5ec52c83eb80f39dd08f889e30e9cda3055f0de
+S47_independent_11,factorial,,S47,421,66,False,False,f253bd7c449da34d6aac8b31a2ccff32ba2778cc00904043673ae67ec5f727b9
+S47_integrated_00,factorial,,S47,387,59,False,False,5f0d760b6ec4b18988940d2ca0567099ae77ef783fe87c15d2be0b3c10f1b8af
+S47_integrated_01,factorial,,S47,387,59,False,False,3047366975fd89b7f4f048f132a168451f40f10f0166a718d17861e89debe99d
+S47_integrated_10,factorial,,S47,387,59,False,False,486c8dfa935af3c5405de553e9e9ac3256c86c7e88fab642160d358ea46da8fc
+S47_integrated_11,factorial,,S47,387,59,False,False,48f214af79897a2fbba1144969871d748437be7b56df3f0ad56298ee8b80d843
+S48_independent_00,factorial,,S48,440,67,False,False,180ab93c17cf09c38b48cc042309fe2061180b0afbad3a68715bc1a8137e834d
+S48_independent_01,factorial,,S48,440,67,False,False,ee2b127112c6722a7d20ca770c0b8e8018b1e6d4632b1dba2283d3e30eeaf101
+S48_independent_10,factorial,,S48,438,67,False,False,6a2f986043ad4d846788235b17ad84f0055781c1beb799016459a667a6ed930c
+S48_independent_11,factorial,,S48,438,67,False,False,438ed52b3e03dfe232759c7c7932fadacbcb33d9256c79423a748a290b1908b2
+S48_integrated_00,factorial,,S48,442,68,False,False,995932199b91d8dc784882c46a6291a617a72aa26b37adc90c473e2d9ba76c86
+S48_integrated_01,factorial,,S48,442,68,False,False,7a14bce7b67c89e33906d097f22a6059cba0de6609f16ecb49a20a17b709338e
+S48_integrated_10,factorial,,S48,440,68,False,False,0b3c62bbfd275c8963f3cadb65ef24d542a54002b84dd608839fc90a0739ba7d
+S48_integrated_11,factorial,,S48,440,68,False,False,ae99b8333de0475c21a07eb683b8f44ea5e572d3e12be0029afe411227e085df
+S49_independent_00,factorial,,S49,499,75,False,False,662ba64ce7c7c7926eb64ba4895318a93c96cd240c0098e362b9aa66e706d7bf
+S49_independent_01,factorial,,S49,501,75,False,False,4674d3307cddfeafe0ff827c879be91cfd8af21bd1bd51d27ec7d6f56ff7d714
+S49_independent_10,factorial,,S49,499,75,False,False,9748dd627e9edfb1c256c023fcb913a46c54cccfbf2926e29d975ce7a1ba3cfa
+S49_independent_11,factorial,,S49,501,75,False,False,09744820171558ebb45aa5ec1732b0f99089fe7a6ae4789d22af38763694c89f
+S49_integrated_00,factorial,,S49,455,66,False,False,91e3a01790a9f60dc016b7600ab83662facc9c6fb03d3a96935ef821874f4633
+S49_integrated_01,factorial,,S49,457,66,False,False,046f5673597877f7f2e54f0222ddb3a2685d85fe1e2bbeb01df6ef134777f292
+S49_integrated_10,factorial,,S49,455,66,False,False,482340160ba7b2d9c095540fc25a7cb5e517ae7c934626a3456e8fbf70f72667
+S49_integrated_11,factorial,,S49,457,66,False,False,3dcc8827fbbad9ed4f9c45e4b49ff97ce00b3039d3634dea45e7360c1a2e18c8
+S50_independent_00,factorial,,S50,501,69,False,False,adb604dd24f459015a3969b2d0d25bf63eb3fb76f4de93d965e4086b9f35aa7b
+S50_independent_01,factorial,,S50,499,69,False,False,95f1156948b387c478cda6edc0325c031aae7367f0644488d33be93f38225e9f
+S50_independent_10,factorial,,S50,501,69,False,False,07045b21981c1e607520ce3edf5083eb61454bd890c4c65a5f6f9f4d5a255372
+S50_independent_11,factorial,,S50,499,69,False,False,b2fec15cee7a245d294eebc6a18ad9fcc0ab6a021d1a23642ef987c1566fd1d6
+S50_integrated_00,factorial,,S50,477,64,False,False,fd01187dcd8a7eb6c72f7ac76a90033a5d535f71fc039efe770afd5ec587778e
+S50_integrated_01,factorial,,S50,475,64,False,False,676d8eb728bae86acdec2c6e801bb3c7817df1d0fce0ec4785a1bff34848de7a
+S50_integrated_10,factorial,,S50,477,64,False,False,1376776b0e917d0cb8f26d5b8bcada40867b473d33199d7b2da1089656e80025
+S50_integrated_11,factorial,,S50,475,64,False,False,15e5babcc0fa6c3aae3e74ac1a887f8c47eeb02fb4af45e592d9cc0c66d94fdb

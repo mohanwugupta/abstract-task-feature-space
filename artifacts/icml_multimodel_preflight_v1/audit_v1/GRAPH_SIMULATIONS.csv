@@ -1,0 +1,10 @@
+seed,graph,edges,K_per_order,synthetic_expected_reserved_loss,synthetic_excess_loss,direction_accuracy,optimizer_success,interpretation
+17,A_historical_Luna,9510,2,0.5170664313076239,0.013826694859990987,0.937,True,synthetic BT simulation only; C is not an exact replay of original adaptive Thurstonian algorithm
+17,B_neutral_balanced,9510,2,0.5138518163730815,0.010612079925448674,0.954,True,synthetic BT simulation only; C is not an exact replay of original adaptive Thurstonian algorithm
+17,C_BT_adaptive_proxy,9510,2,0.5299550349773312,0.026715298529698443,0.961,True,synthetic BT simulation only; C is not an exact replay of original adaptive Thurstonian algorithm
+29,A_historical_Luna,9510,2,0.6577610092681294,0.0070900158253612644,0.844,True,synthetic BT simulation only; C is not an exact replay of original adaptive Thurstonian algorithm
+29,B_neutral_balanced,9510,2,0.6565463454114665,0.00587535196869829,0.858,True,synthetic BT simulation only; C is not an exact replay of original adaptive Thurstonian algorithm
+29,C_BT_adaptive_proxy,9510,2,0.6572379616027426,0.006566968159974447,0.855,True,synthetic BT simulation only; C is not an exact replay of original adaptive Thurstonian algorithm
+41,A_historical_Luna,9510,2,0.54841611412628,0.018059318117333363,0.912,True,synthetic BT simulation only; C is not an exact replay of original adaptive Thurstonian algorithm
+41,B_neutral_balanced,9510,2,0.5385569878175663,0.008200191808619696,0.952,True,synthetic BT simulation only; C is not an exact replay of original adaptive Thurstonian algorithm
+41,C_BT_adaptive_proxy,9510,2,0.5512240729915729,0.02086727698262628,0.942,True,synthetic BT simulation only; C is not an exact replay of original adaptive Thurstonian algorithm

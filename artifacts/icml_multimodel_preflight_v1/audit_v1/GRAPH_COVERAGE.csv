@@ -1,0 +1,3 @@
+graph,edges,connected,outcomes_covered,min_degree,max_degree,category_pair_cells,possible_category_pair_cells,observed_Luna_intersection,reserved_overlap
+A_historical_Luna,9510,True,510,4,58,452,465,9510,0
+B_neutral_balanced,9510,True,510,37,38,461,465,655,0
