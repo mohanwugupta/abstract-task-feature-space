@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "validation_source_sha256": "03547253f007f2f9731ec712d946b5238dcce3b2bcb62b106f94cbecb25db54b",
+  "report_source_sha256": "20ba9dd953e941bb5625c8238252f50167058a6e5c4669823aaa603622048e08",
+  "trained_checkpoint_swap_checks": 22,
+  "maximum_corrected_error": 0,
+  "maximum_original_error": 0.03125,
+  "no_model_changes": true
+}

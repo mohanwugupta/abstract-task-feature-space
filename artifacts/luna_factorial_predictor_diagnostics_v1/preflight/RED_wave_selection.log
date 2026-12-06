@@ -1,0 +1,12 @@
+F                                                                        [100%]
+=================================== FAILURES ===================================
+_________ test_raw_examples_select_first_wave_not_all_replicate1_slots _________
+
+    def test_raw_examples_select_first_wave_not_all_replicate1_slots():
+>       from .analysis import first_raw_slots
+E       ImportError: cannot import name 'first_raw_slots' from 'luna_factorial_predictor_diagnostics.analysis' (/Users/mg9965/Desktop/abstract-task-feature-space/luna_factorial_predictor_diagnostics/analysis.py)
+
+luna_factorial_predictor_diagnostics/test_diagnostics.py:72: ImportError
+=========================== short test summary info ============================
+FAILED luna_factorial_predictor_diagnostics/test_diagnostics.py::test_raw_examples_select_first_wave_not_all_replicate1_slots
+1 failed, 10 deselected in 0.37s

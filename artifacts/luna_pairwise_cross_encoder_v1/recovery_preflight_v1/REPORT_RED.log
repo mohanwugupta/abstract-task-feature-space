@@ -1,0 +1,62 @@
+F                                                                        [100%]
+=================================== FAILURES ===================================
+___________ test_real_selection_schema_and_preserved_partial_report ____________
+
+tmp_path = PosixPath('/private/var/folders/zt/vtsl21k13z9bd24ft4trvf140000gq/T/pytest-of-mg9965/pytest-642/test_real_selection_schema_and0')
+
+    def test_real_selection_schema_and_preserved_partial_report(tmp_path):
+        prepared=tmp_path/'prepared';run=tmp_path/'failed';synthetic_evaluation_inputs(prepared,run)
+        p=run/'selection/source_only_selection.json';data=json.loads(p.read_text())
+        for arch,v in data['chosen'].items():v['architecture']=arch
+        p.write_text(json.dumps(data))
+        evaluate(prepared,run)
+        with pytest.raises(TypeError,match='multiple values'):report(prepared,run)
+        assert len(list((run/'report').glob('*.png')))==3
+        recovered=tmp_path/'recovered';shutil.copytree(run,recovered,ignore=lambda path,names:['report'] if path==str(run) else [])
+>       from .report_patch import corrected_function
+E       ModuleNotFoundError: No module named 'runpod_cross_recovery_v1.report_patch'
+
+runpod_cross_recovery_v1/test_report_patch.py:16: ModuleNotFoundError
+------------------------------ Captured log call -------------------------------
+WARNING  matplotlib:__init__.py:541 /Users/mg9965/.matplotlib is not a writable directory
+WARNING  matplotlib:__init__.py:554 Matplotlib created a temporary cache directory at /var/folders/zt/vtsl21k13z9bd24ft4trvf140000gq/T/matplotlib-9ial9wpe because there was an issue with the default path (/Users/mg9965/.matplotlib); it is highly recommended to set the MPLCONFIGDIR environment variable to a writable directory, in particular to speed up the import of Matplotlib and to better support multiprocessing.
+WARNING  matplotlib.font_manager:font_manager.py:1095 Matplotlib is building the font cache; this may take a moment.
+WARNING  matplotlib.style.core:core.py:205 In /Users/mg9965/Desktop/abstract-task-feature-space/luna_pairwise_cross_encoder/.pixi/envs/default/lib/python3.11/site-packages/matplotlib/mpl-data/stylelib/classic.mplstyle: 'parseString' deprecated - use 'parse_string'
+WARNING  matplotlib.style.core:core.py:205 In /Users/mg9965/Desktop/abstract-task-feature-space/luna_pairwise_cross_encoder/.pixi/envs/default/lib/python3.11/site-packages/matplotlib/mpl-data/stylelib/classic.mplstyle: 'resetCache' deprecated - use 'reset_cache'
+WARNING  matplotlib.style.core:core.py:205 In /Users/mg9965/Desktop/abstract-task-feature-space/luna_pairwise_cross_encoder/.pixi/envs/default/lib/python3.11/site-packages/matplotlib/mpl-data/stylelib/classic.mplstyle: 'parseString' deprecated - use 'parse_string'
+WARNING  matplotlib.style.core:core.py:205 In /Users/mg9965/Desktop/abstract-task-feature-space/luna_pairwise_cross_encoder/.pixi/envs/default/lib/python3.11/site-packages/matplotlib/mpl-data/stylelib/classic.mplstyle: 'resetCache' deprecated - use 'reset_cache'
+WARNING  matplotlib.style.core:core.py:205 In /Users/mg9965/Desktop/abstract-task-feature-space/luna_pairwise_cross_encoder/.pixi/envs/default/lib/python3.11/site-packages/matplotlib/mpl-data/stylelib/classic.mplstyle: 'parseString' deprecated - use 'parse_string'
+WARNING  matplotlib.style.core:core.py:205 In /Users/mg9965/Desktop/abstract-task-feature-space/luna_pairwise_cross_encoder/.pixi/envs/default/lib/python3.11/site-packages/matplotlib/mpl-data/stylelib/classic.mplstyle: 'resetCache' deprecated - use 'reset_cache'
+WARNING  matplotlib.style.core:core.py:205 In /Users/mg9965/Desktop/abstract-task-feature-space/luna_pairwise_cross_encoder/.pixi/envs/default/lib/python3.11/site-packages/matplotlib/mpl-data/stylelib/classic.mplstyle: 'parseString' deprecated - use 'parse_string'
+WARNING  matplotlib.style.core:core.py:205 In /Users/mg9965/Desktop/abstract-task-feature-space/luna_pairwise_cross_encoder/.pixi/envs/default/lib/python3.11/site-packages/matplotlib/mpl-data/stylelib/classic.mplstyle: 'resetCache' deprecated - use 'reset_cache'
+=============================== warnings summary ===============================
+runpod_cross_recovery_v1/test_report_patch.py::test_real_selection_schema_and_preserved_partial_report
+  /Users/mg9965/Desktop/abstract-task-feature-space/luna_pairwise_cross_encoder/.pixi/envs/default/lib/python3.11/site-packages/matplotlib/_fontconfig_pattern.py:64: PyparsingDeprecationWarning: 'oneOf' deprecated - use 'one_of'
+    prop = Group((name + Suppress("=") + comma_separated(value)) | oneOf(_CONSTANTS))
+
+runpod_cross_recovery_v1/test_report_patch.py::test_real_selection_schema_and_preserved_partial_report
+runpod_cross_recovery_v1/test_report_patch.py::test_real_selection_schema_and_preserved_partial_report
+runpod_cross_recovery_v1/test_report_patch.py::test_real_selection_schema_and_preserved_partial_report
+runpod_cross_recovery_v1/test_report_patch.py::test_real_selection_schema_and_preserved_partial_report
+runpod_cross_recovery_v1/test_report_patch.py::test_real_selection_schema_and_preserved_partial_report
+runpod_cross_recovery_v1/test_report_patch.py::test_real_selection_schema_and_preserved_partial_report
+  /Users/mg9965/Desktop/abstract-task-feature-space/luna_pairwise_cross_encoder/.pixi/envs/default/lib/python3.11/site-packages/matplotlib/_fontconfig_pattern.py:85: PyparsingDeprecationWarning: 'parseString' deprecated - use 'parse_string'
+    parse = parser.parseString(pattern)
+
+runpod_cross_recovery_v1/test_report_patch.py::test_real_selection_schema_and_preserved_partial_report
+runpod_cross_recovery_v1/test_report_patch.py::test_real_selection_schema_and_preserved_partial_report
+runpod_cross_recovery_v1/test_report_patch.py::test_real_selection_schema_and_preserved_partial_report
+runpod_cross_recovery_v1/test_report_patch.py::test_real_selection_schema_and_preserved_partial_report
+runpod_cross_recovery_v1/test_report_patch.py::test_real_selection_schema_and_preserved_partial_report
+runpod_cross_recovery_v1/test_report_patch.py::test_real_selection_schema_and_preserved_partial_report
+  /Users/mg9965/Desktop/abstract-task-feature-space/luna_pairwise_cross_encoder/.pixi/envs/default/lib/python3.11/site-packages/matplotlib/_fontconfig_pattern.py:89: PyparsingDeprecationWarning: 'resetCache' deprecated - use 'reset_cache'
+    parser.resetCache()
+
+runpod_cross_recovery_v1/test_report_patch.py::test_real_selection_schema_and_preserved_partial_report
+  /Users/mg9965/Desktop/abstract-task-feature-space/luna_pairwise_cross_encoder/.pixi/envs/default/lib/python3.11/site-packages/matplotlib/_mathtext.py:45: PyparsingDeprecationWarning: 'enablePackrat' deprecated - use 'enable_packrat'
+    ParserElement.enablePackrat()
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ============================
+FAILED runpod_cross_recovery_v1/test_report_patch.py::test_real_selection_schema_and_preserved_partial_report
+1 failed, 14 warnings in 27.84s

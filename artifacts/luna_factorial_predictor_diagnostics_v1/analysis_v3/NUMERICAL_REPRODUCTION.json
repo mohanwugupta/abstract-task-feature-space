@@ -1,0 +1,10 @@
+{
+  "fingerprint": "da2b753b4c29ec44a9675f5e8f4bbd1c949e3594059ed2efc9b9a68a9b07c40a",
+  "published_metric_rows_reconstituted": 48,
+  "max_logloss_absolute_error": 0.0,
+  "max_brier_absolute_error": 0.0,
+  "tolerance": 1e-12,
+  "pair_rows": 600,
+  "forecasts_recomputed": false,
+  "weights_read": false
+}

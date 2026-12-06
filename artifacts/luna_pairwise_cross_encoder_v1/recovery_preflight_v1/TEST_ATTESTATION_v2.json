@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "files": {
+    "runpod_cross_recovery_v1/worker.py": "d1fbbb00911a138b44e0521cf0aac4ee987f02f58f50569e660a5f47e7d736aa",
+    "runpod_cross_recovery_v1/backup.py": "0d0c636b8b184f8a5c0d19c81068b14ec6b989ac091c13d87e2020b0a929a39e",
+    "runpod_cross_recovery_v1/validation_patch.py": "03547253f007f2f9731ec712d946b5238dcce3b2bcb62b106f94cbecb25db54b",
+    "runpod_cross_recovery_v1/control.py": "ac81878077596208d52563ebea5e9a70dd0e8003f3769c219c7afe6b6400c4a6",
+    "runpod_cross_recovery_v1/test_recovery.py": "058d1933129364da621df6b766bf13f7aa17b98bd10e96dfbbc3a8cebb0cf0ad",
+    "runpod_cross_recovery_v1/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "runpod_cross_recovery_v1/launch.py": "edfb19606740910e5cae8c41fec0266618701fa40b6fdf05f33b4f9768f808b8",
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_preflight_v1/REGRESSION_RED.log": "fac30ae0e104a935eba0a0493c15a3edd957c51a9b6e0434568e780ef100c39e",
+    "artifacts/luna_pairwise_cross_encoder_v1/recovery_preflight_v1/GREEN_capacity_revision.log": "9f6dddbee8b2f65200a99ccfe87b2ae059097d59019c2a12715467dd50493b47"
+  },
+  "tests": 5,
+  "no_preference_labels_used": true
+}

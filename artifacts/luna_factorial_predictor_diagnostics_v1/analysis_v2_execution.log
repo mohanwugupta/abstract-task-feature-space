@@ -1,0 +1,16 @@
+Matplotlib is building the font cache; this may take a moment.
+{
+  "status": "COMPLETE_OFFLINE_EXPLORATORY",
+  "out": "/Users/mg9965/Desktop/abstract-task-feature-space/artifacts/luna_factorial_predictor_diagnostics_v1/analysis_v2",
+  "pairs": 600,
+  "valid_responses": 11988,
+  "models": [
+    "independent",
+    "cross",
+    "R0_dense_L",
+    "R1_dense_L",
+    "R2_dense_L"
+  ],
+  "published_metric_rows_reconstituted": 48,
+  "numerical_fingerprint": "da2b753b4c29ec44a9675f5e8f4bbd1c949e3594059ed2efc9b9a68a9b07c40a"
+}

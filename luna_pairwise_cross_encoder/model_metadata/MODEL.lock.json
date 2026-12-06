@@ -1,0 +1,45 @@
+{
+  "repo_id": "answerdotai/ModernBERT-base",
+  "revision": "8949b909ec900327062f0ebf497f51aef5e6f0c8",
+  "tokenizer_revision": "8949b909ec900327062f0ebf497f51aef5e6f0c8",
+  "license": "apache-2.0",
+  "gated": false,
+  "metadata": {
+    "config.json": {
+      "sha256": "1609d59e627c33eaed524b4f01e546d42e84190a079a5a5ded84b212c41c324f",
+      "bytes": 1193
+    },
+    "tokenizer.json": {
+      "sha256": "9fd55248d51d33976b324fc11592e28071da7d41e0e9401dfb7082e30574b7b1",
+      "bytes": 2132967
+    },
+    "tokenizer_config.json": {
+      "sha256": "3cd2017ff46d0a527e5d39cae39272eccfa1f19bb9f89b05d166aab2e38354e2",
+      "bytes": 20810
+    },
+    "special_tokens_map.json": {
+      "sha256": "ea97ecdbcc73713039d8d64dbb05e3689495c96657fbd9a18f5bed381be81049",
+      "bytes": 694
+    },
+    "README.md": {
+      "sha256": "40539466fa1117be4693b8f1fdfdac81fac3c5db472ff57bc05d013d48eafa82",
+      "bytes": 8427
+    }
+  },
+  "weights": [
+    {
+      "rfilename": "model.safetensors",
+      "blobId": "b9d21dfa84285533ce6b140c6d0944b1b72cd7d1",
+      "size": 598635032,
+      "lfs": {
+        "sha256": "340ac08b74eef0d7bdec2d7981a6a3d4249bf0e6aab60634b72ad02c2b8023a9",
+        "size": 598635032,
+        "pointerSize": 134
+      }
+    }
+  ],
+  "shared_path": "/workspace/hot-cache/models/answerdotai--ModernBERT-base--8949b909ec900327062f0ebf497f51aef5e6f0c8",
+  "registered": false,
+  "shared_installed": "NOT_CHECKED_NO_MOUNT",
+  "download_authorized": false
+}
